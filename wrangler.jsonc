@@ -1,0 +1,11 @@
+// Cloudflare deploy settings: the build (npm run build) writes the finished site to dist/,
+// and Cloudflare serves those files as static assets, including _headers and _redirects.
+{
+  "name": "mrwilsonsroofing",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
