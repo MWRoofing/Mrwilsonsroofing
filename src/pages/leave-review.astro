@@ -1,0 +1,21 @@
+---
+// noindex (as on the old site) and excluded from the sitemap in astro.config.mjs.
+import Base from '../layouts/Base.astro';
+import ImageHero from '../components/ImageHero.astro';
+import ReviewForm from '../components/ReviewForm.astro';
+import page from '../data/pages/leave-review.json';
+const { seo, hero, form } = page;
+---
+<Base title={seo.title} description={seo.description} image={seo.image} heroImage={hero.image} noindex>
+
+  <ImageHero inner image={hero.image} alt={hero.imageAlt} eyebrow={hero.eyebrow} title={hero.heading}>
+    <p class="sub">{hero.intro}</p>
+  </ImageHero>
+
+  <section><div class="wrap" style="max-width:860px">
+    <div class="fpanel">
+      <h2>{form.heading}</h2>
+      <ReviewForm />
+    </div>
+  </div></section>
+</Base>

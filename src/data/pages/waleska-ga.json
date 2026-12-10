@@ -1,0 +1,141 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Waleska, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Roofing Services in Waleska, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Waleska, GA: roof replacement, storm damage repair and insurance claims, and standing-seam metal. Free inspection and written estimate. Call today.",
+    "image": "/images/og/waleska-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Waleska, GA",
+    "image": "/images/projects/storm-damage-roof-restoration-aerial",
+    "imageAlt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing provides roofing in Waleska, GA for homeowners and business owners who need a roof done right the first time. We handle full replacements, storm damage repairs, insurance claims and standing-seam metal roofs. Our licensed and insured crew works out of Jasper, a short drive up the road, so we know how North Georgia weather treats a roof. Waleska property owners get a free inspection, a written estimate and a reply to quote requests within 24 hours."
+    ],
+    "points": [
+      "A free inspection and a written estimate",
+      "A reply to quote requests within 24 hours",
+      "Licensed and insured, based in nearby Jasper",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+    "imageAlt": "New architectural shingle roof on a large stucco home with multiple gables",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Waleska, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We install and repair residential and commercial roofs across Cherokee County. Every job starts with a free on-site inspection. We tell you what the roof needs, what it doesn't and what it will cost.",
+    "items": [
+      {
+        "slug": "roof-replacement-and-installation",
+        "title": "Roof Replacement and Installation",
+        "paragraphs": [
+          "A full replacement makes sense when shingles curl, granules wash into the gutters or leaks keep coming back after repairs. We tear off the old roof down to the deck, replace soft or rotted decking and install new underlayment, flashing and ventilation. We install architectural asphalt shingles, real and synthetic cedar shake and metal systems. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor.",
+          "We also build roofs for new construction, and those warranties transfer to the homeowner. For flat and low-slope commercial roofs, we install TPO membrane systems. Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+        ],
+        "image": "/images/projects/aerial-large-new-construction-home-dark-architectural-shingles",
+        "alt": "Aerial view of a large new construction home with a new dark architectural shingle roof",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair-and-insurance-claims",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "Spring hail and summer thunderstorms hit the foothills hard, and wind damage often goes unnoticed from the ground. We inspect the roof, photograph every damaged area and write up a clear report. Then we meet your insurance adjuster on site so nothing gets missed.",
+          "Once the claim is approved, our crew completes the repair or replacement. You deal with one contractor from the first inspection to the final cleanup. If the damage is minor, we will tell you it's a repair, not a full roof."
+        ],
+        "image": "/images/projects/aerial-brick-home-dormers-synthetic-shake-roof",
+        "alt": "Aerial view of a brick home with dormers during a synthetic shake roof replacement",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal is one of the longest-lasting roofs you can put on a home or shop. Our crew runs its own roll-forming machine and makes custom-length panels on site. Full-length panels mean fewer seams, fewer leak points and a cleaner look.",
+          "We offer 24- and 26-gauge steel panels with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel metal for barns, outbuildings and commercial buildings. Metal works well on lake homes and wooded lots, where pine needles and debris wear down shingles faster."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view",
+        "alt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "award",
+        "title": "Over 30 years in construction",
+        "text": "Our team brings more than three decades of building experience to every roof. More than 500 Georgia homeowners have trusted us with their homes."
+      },
+      {
+        "icon": "chat",
+        "title": "Honest, no-pressure estimates",
+        "text": "We give you a written estimate after a free inspection. We explain the options, the materials and the price, and you decide."
+      },
+      {
+        "icon": "layers",
+        "title": "Our own equipment and crew",
+        "text": "We roll-form standing-seam panels on site instead of waiting on a supplier. That keeps panel lengths exact and projects on schedule. We are licensed and insured, and we stand behind the work with manufacturer and labor warranties."
+      },
+      {
+        "icon": "clock",
+        "title": "Fast response",
+        "text": "We reply to quote requests within 24 hours. After a storm, that speed helps you document damage before your insurance deadline."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Waleska, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Waleska, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacements, storm damage repairs, insurance claims assistance, and standing-seam metal roofing installation. They serve residential and commercial properties throughout Waleska and Cherokee County with free inspections and 24-hour quote responses."
+      },
+      {
+        "q": "When should I replace my roof instead of repairing it?",
+        "a": "Full roof replacement makes sense when shingles curl, granules wash into gutters, or leaks keep recurring. Mr. Wilson's Roofing performs a free inspection to determine whether repair or replacement is needed and most cost-effective for your situation."
+      },
+      {
+        "q": "How long do roofing warranties last?",
+        "a": "Architectural asphalt shingle systems carry manufacturer warranties up to 50 years on materials and 15 years on labor. Metal roofing offers exceptional durability with Kynar PVDF finishes that resist fading and weathering over decades."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing help with insurance claims?",
+        "a": "Yes. They inspect storm damage, photograph affected areas, write clear reports, and meet your insurance adjuster on site to ensure nothing is missed. They handle the entire process from initial inspection through final repairs."
+      },
+      {
+        "q": "What are the benefits of standing-seam metal roofing?",
+        "a": "Standing-seam metal is one of the longest-lasting roofing options available. Mr. Wilson's crew roll-forms custom-length panels on site, reducing seams and leak points. It's ideal for lake homes and wooded areas where debris wears shingles faster."
+      },
+      {
+        "q": "How quickly can I get a free roof inspection in Waleska?",
+        "a": "Mr. Wilson's Roofing replies to inspection requests within 24 hours. They offer free on-site inspections with photos and written estimates. Call (706) 406-6881 or email info@mrwilsonsroofing.com to schedule yours today."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Waleska",
+    "text": "Get a free inspection, a written estimate and a reply to your quote request within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/waleska-ga/"
+}

@@ -1,0 +1,136 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Marble Hill, GA",
+    "type": "Place"
+  },
+  "seo": {
+    "title": "Roofing Services in Marble Hill, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Marble Hill, GA: roof replacement, storm damage repair and standing seam metal for mountain homes. Free inspection and written estimate. Call today.",
+    "image": "/images/og/marble-hill-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Marble Hill, GA",
+    "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+    "imageAlt": "New construction home with a black standing seam metal roof in Jasper, GA",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need roofing in Marble Hill, GA? Mr. Wilson's Roofing replaces worn roofs, repairs storm damage, and installs standing seam metal for homes and businesses across Pickens County. Our office sits on Gateway Drive in Jasper, a short drive from Marble Hill, so we reach your property fast. We typically respond to quote requests within 24 hours. Every job starts with a free inspection and a written estimate, with no pressure to sign."
+    ],
+    "points": [
+      "A free inspection and a written estimate",
+      "No pressure to sign",
+      "Quote responses typically within 24 hours",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+    "imageAlt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Marble Hill, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We are a licensed and insured roofing contractor with more than 30 years of construction experience. We handle residential roofs, new construction, gutters, and commercial TPO membrane systems for flat and low-slope buildings. The three services below are the ones mountain property owners request most.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "paragraphs": [
+          "A roof replacement makes sense when shingles curl, granules collect in the gutters, or leaks keep coming back after repairs. We remove the old roof down to the deck, replace any soft or rotted decking, and install new underlayment, flashing, and ventilation. You can choose architectural asphalt shingles, real or synthetic cedar shake, or metal.",
+          "Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. Flexible financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers. Most homeowners ask about cost first, so our written estimate lists materials, labor, and decking repairs separately."
+        ],
+        "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+        "alt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair",
+        "title": "Storm Damage Repair",
+        "paragraphs": [
+          "North Georgia's spring and summer storms bring hail, high wind, and falling limbs from the pines and hardwoods that cover the area. Wind can lift and crease shingles, and hail can bruise them in ways you can't see from the ground. A professional inspection finds this damage before it turns into a leak.",
+          "We guide you through the full insurance process. We inspect and photograph hail and wind damage, meet your adjuster on site, and complete the repair or replacement once the claim is approved. If you see missing shingles or a ceiling stain after a storm, call us before the next rain."
+        ],
+        "image": "/images/projects/aerial-brick-home-dormers-synthetic-shake-roof",
+        "alt": "Aerial view of a brick home with dormers during a synthetic shake roof replacement",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing Seam Metal Roofing",
+        "paragraphs": [
+          "Standing seam metal roofing uses concealed fasteners and raised interlocking seams, which shed rain and snow well on steep mountain roofs. Our crew runs its own roll-forming machine, so we cut custom-length panels on site. Full-length panels mean a cleaner fit and fewer seams where water could get in.",
+          "We offer panels in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel systems for barns, shops, and outbuildings. Metal is a strong choice for cabins and homes in wooded lots where debris and moisture wear down shingles faster."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "pin",
+        "title": "We are local",
+        "text": "Mr. Wilson's Roofing is based in Jasper, minutes from Marble Hill and Big Canoe. We know how mountain wind, heavy rain, and shaded, wooded lots affect a roof here, and we pick materials and ventilation with those conditions in mind."
+      },
+      {
+        "icon": "layers",
+        "title": "We control the work",
+        "text": "Our own crew installs your roof, and we form standing seam panels on site with our own machine. That means fewer delays from suppliers and a better fit on the roof."
+      },
+      {
+        "icon": "shield",
+        "title": "We are straightforward",
+        "text": "More than 500 Georgia homeowners have trusted us with their roofs. You get a free inspection, a written estimate, and honest advice, including when a repair will do the job instead of a full replacement. We back qualifying systems with strong manufacturer warranties, and warranties on new construction roofs transfer to the homeowner."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Marble Hill, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's offer in Marble Hill, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacement, storm damage repair, standing seam metal roofing, gutters, and commercial TPO systems for homes and businesses throughout Pickens County and Marble Hill. We're a licensed and insured contractor with over 30 years of experience."
+      },
+      {
+        "q": "When should I replace my roof instead of repairing it?",
+        "a": "Replace your roof when shingles curl, granules accumulate in gutters, or leaks persist after repairs. During a free inspection, we assess whether replacement makes sense and explain options. Replacement includes removing old materials, replacing damaged decking, and installing new underlayment and flashing."
+      },
+      {
+        "q": "How does standing seam metal roofing protect mountain homes?",
+        "a": "Standing seam metal roofing uses concealed fasteners and raised interlocking seams that shed rain and snow effectively on steep roofs. Its durability suits wooded lots where debris and moisture wear shingles faster. Our crew forms custom panels on-site for a cleaner fit and fewer water-entry points."
+      },
+      {
+        "q": "What should I do after a storm damages my roof?",
+        "a": "Contact Mr. Wilson's Roofing if you see missing shingles or ceiling stains. We inspect and photograph hail and wind damage, guide you through the insurance process, and work with your adjuster to complete repairs once approved. Quick action prevents further water damage."
+      },
+      {
+        "q": "How quickly can Mr. Wilson's Roofing respond to a roof inspection request?",
+        "a": "We typically respond to quote requests within 24 hours. Our office on Gateway Drive in Jasper is a short drive from Marble Hill, allowing us to reach your property fast. You'll receive a free inspection and written estimate with no obligation to sign."
+      },
+      {
+        "q": "What roofing material options are available for Marble Hill homes?",
+        "a": "Options include architectural asphalt shingles, real or synthetic cedar shake, and standing seam metal. Qualifying shingle systems include manufacturer warranties up to 50 years on materials and 15 years on labor. Flexible financing with Hearth offers promotional rates as low as 0% APR for 24 months for qualified buyers."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Marble Hill",
+    "text": "Every job starts with a free inspection and a written estimate, with no pressure to sign. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/marble-hill-ga/"
+}

@@ -1,0 +1,157 @@
+{
+  "seo": {
+    "title": "Roofing Services in Jasper, GA | Mr. Wilson's Roofing",
+    "description": "Roof replacement, metal roofing, roof repair, storm damage and insurance claims, cedar shake, new construction and commercial roofing in Jasper and North Georgia.",
+    "image": "/images/og/services.jpg"
+  },
+  "hero": {
+    "eyebrow": "What We Offer",
+    "heading": "All Roofing Services",
+    "intro": "Over 30 years of service. Whatever your roof needs, we've got you covered.",
+    "image": "/images/heroes/architectural-shingle-roof-stucco-home-gables",
+    "imageAlt": "New architectural shingle roof on a large stucco home with multiple gables"
+  },
+  "services": {
+    "eyebrow": "Complete Roofing Solutions",
+    "heading": "Our Services",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "copy": "Full tear-off and installation using premium architectural shingle systems, built to last and backed by up to a 15-year labor warranty.",
+        "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+        "alt": "After: new charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+        "items": [
+          "Full tear-off & disposal",
+          "Certified installation",
+          "Premium shingle systems",
+          "Up to 15-year labor warranty"
+        ],
+        "href": "/services/new-roof-installation/",
+        "linkText": "New roof installation in Jasper, GA"
+      },
+      {
+        "slug": "metal-roofs",
+        "title": "Metal Roofs",
+        "copy": "Durable and energy-efficient metal roofing solutions built to withstand harsh weather while enhancing your home\u2019s modern appearance.",
+        "image": "/images/projects/standing-seam-metal-roof-drone-view",
+        "alt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+        "items": [
+          "Standing seam metal roofing",
+          "Kynar coated PVDF metal",
+          "Panels ran onsite - Allowing for custom length panels"
+        ],
+        "href": "/services/metal-roofing/",
+        "linkText": "Metal roofing in Jasper, GA"
+      },
+      {
+        "slug": "roof-repair",
+        "title": "Roof Repair",
+        "copy": "We diagnose the root cause, not just the symptom. Precision repairs that fix leaks, flashing, and damage for lasting performance.",
+        "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+        "alt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+        "items": [
+          "Root-cause diagnosis",
+          "Leak detection & sealing",
+          "Flashing & shingle repair",
+          "Valley and ridge repairs"
+        ],
+        "href": "/services/roof-repair/",
+        "linkText": "Roof repair in Jasper, GA"
+      },
+      {
+        "slug": "storm-damage-insurance",
+        "title": "Storm Damage & Insurance",
+        "copy": "We document damage, meet with your adjuster, and advocate on your behalf so you get the full coverage you're entitled to.",
+        "image": "/images/projects/brick-home-brava-synthetic-cedar-shake-roof",
+        "alt": "Brick home with a completed Brava synthetic cedar shake roof replacement",
+        "items": [
+          "Full damage documentation",
+          "Adjuster meetings",
+          "Claims advocacy",
+          "Restoration to highest standard"
+        ],
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Storm damage roof repair in Jasper, GA"
+      },
+      {
+        "slug": "new-construction",
+        "title": "New Construction",
+        "copy": "Complete roofing installation services for new construction projects, delivered with quality craftsmanship and long-lasting materials.",
+        "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+        "alt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+        "items": [
+          "Custom roofing installations",
+          "Residential & commercial builds",
+          "Code-compliant construction work",
+          "Manufacturer warranty is transferrable to the homeowner"
+        ],
+        "href": "/services/new-construction-roofing/",
+        "linkText": "New construction roofing in Jasper, GA"
+      },
+      {
+        "slug": "cedar-shake",
+        "title": "Cedar Shake",
+        "copy": "Beautiful cedar and synthetic cedar shake roofing that adds natural character, timeless style, and reliable protection to your home.",
+        "image": "/images/projects/aerial-brick-home-dormers-synthetic-shake-roof",
+        "alt": "Aerial view of a brick home with dormers during a synthetic shake roof replacement",
+        "items": [
+          "Natural wood shake roofing",
+          "Synthetic Brava and DaVinci Shake",
+          "Weather-resistant cedar materials",
+          "Expert installation"
+        ],
+        "href": "/services/cedar-shake-roofing/",
+        "linkText": "Cedar shake roofing in Jasper, GA"
+      },
+      {
+        "slug": "commercial-roofing",
+        "title": "Commercial Roofing",
+        "copy": "Complete roofing installation services for all commercial projects, delivered with quality craftsmanship and long-lasting materials.",
+        "image": "/images/projects/roofer-installing-white-tpo-membrane-commercial-roof",
+        "alt": "Roofer rolling out white TPO membrane on a low-slope commercial roof",
+        "items": [
+          "Flat & low-slope systems",
+          "TPO membrane systems",
+          "Minimal disruption",
+          "Code-compliant installs"
+        ],
+        "href": "/services/commercial-roofing/",
+        "linkText": "Commercial roofing in Jasper, GA"
+      }
+    ],
+    "estimate": {
+      "eyebrow": "Free Estimate",
+      "heading": "Not Sure Which Service You Need?",
+      "text": "Our team will assess your property and recommend the right solution. No pressure, no obligation.",
+      "button": "Schedule a Free Consultation"
+    }
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "A Professional Process Centered on You",
+    "items": [
+      {
+        "icon": "shield",
+        "title": "Comprehensive Warranty",
+        "text": "Every roof comes with a minimum of a 10-year manufacturer labor warranty"
+      },
+      {
+        "icon": "users",
+        "title": "Customer-First Process",
+        "text": "From first call to final walk-through, we keep you informed and in control at every step."
+      },
+      {
+        "icon": "award",
+        "title": "Certified & Proven",
+        "text": "Certified installers with over 30 years of hands-on experience in the Southeast."
+      },
+      {
+        "icon": "layers",
+        "title": "Quality Materials Only",
+        "text": "We use only top-rated shingle systems from trusted manufacturers. No cutting corners, ever."
+      }
+    ]
+  },
+  "url": "/services/"
+}

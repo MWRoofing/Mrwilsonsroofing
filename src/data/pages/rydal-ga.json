@@ -1,0 +1,141 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Rydal, GA",
+    "type": "Place"
+  },
+  "seo": {
+    "title": "Roofing Services in Rydal, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Rydal, GA: roof replacement, storm damage repair and standing seam metal. Free roof inspection and written estimate. Call (706) 406-6881.",
+    "image": "/images/og/rydal-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Licensed & Insured \u00b7 Free Inspections",
+    "heading": "Roofing Services in Rydal, GA",
+    "image": "/images/heroes/white-ranch-home-charcoal-shingle-roof-aerial",
+    "imageAlt": "Aerial view of a white ranch home with a new charcoal architectural shingle roof and wraparound porch",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need a new roof, storm repair, or a metal roof that lasts? We provide roofing in Rydal, GA for homeowners, builders, and business owners. Our crews handle full replacements, storm damage claims, and standing-seam metal installs, from farmhouses along US-411 to new builds near Pine Log Mountain. Every job starts with a free inspection and a written estimate. We typically respond to quote requests within 24 hours."
+    ],
+    "points": [
+      "A free inspection and a written estimate",
+      "Photos of what we find",
+      "Honest advice on repair versus replacement",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/new-construction-board-and-batten-farmhouse-shingle-roof",
+    "imageAlt": "New construction board-and-batten farmhouse with a newly installed architectural shingle roof",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Rydal, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We install architectural asphalt shingles, real and synthetic cedar shake, and metal roofing systems. For commercial buildings, we install TPO membrane on flat and low-slope roofs. Each service below starts with an on-site inspection, so you know the roof's condition before you spend anything.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement and New Construction Roofing",
+        "paragraphs": [
+          "A full replacement makes sense when shingles curl, granules wash into the gutters, or leaks keep coming back after repairs. We tear off down to the deck, replace soft or rotted decking, and install new underlayment, flashing, and ventilation before the shingles go on. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor.",
+          "For builders, we roof new homes on schedule and coordinate with your framing and siding crews. Warranties on new construction roofs transfer to the homeowner at closing. We also install gutters, so the roof and drainage system come from one contractor."
+        ],
+        "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+        "alt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "Spring and summer storms in north Georgia bring hail and high wind that can lift shingles and dent metal. We inspect the roof, photograph every damaged area, and document the findings for your insurance company. Then we meet your adjuster on site and point out the damage in person.",
+          "Once the claim is approved, we complete the repair or replacement. You deal with one crew from the first inspection to the final cleanup. If you suspect damage, call before small leaks reach the decking and ceiling."
+        ],
+        "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+        "alt": "Brava synthetic cedar shake roof replacement on a brick home in North Georgia after storm damage",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal is a strong choice for homes, barns, and shops in rural Bartow County. Our crew runs its own roll-forming machine and produces custom-length panels on site. That means fewer seams, a cleaner fit, and less chance of leaks at panel laps.",
+          "We offer panels in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel for outbuildings and agricultural structures."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view",
+        "alt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "award",
+        "title": "Over 30 years in construction",
+        "text": "Our team brings more than three decades of construction experience to every roof. We are licensed and insured, and we have earned the trust of more than 500 Georgia homeowners."
+      },
+      {
+        "icon": "chat",
+        "title": "Honest, no-pressure estimates",
+        "text": "Your free inspection ends with a clear written estimate and photos of what we found. If a repair will do the job, we tell you. We do not push a replacement you do not need."
+      },
+      {
+        "icon": "layers",
+        "title": "Our own equipment and crew",
+        "text": "We roll-form standing-seam panels on site instead of waiting on factory shipments. That keeps metal jobs on schedule and lets us cut each panel to the exact length of your roof."
+      },
+      {
+        "icon": "shield",
+        "title": "Flexible payment options",
+        "text": "Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Rydal, GA",
+    "items": [
+      {
+        "q": "What roofing services do you offer in Rydal, GA?",
+        "a": "We provide roof replacements, new construction roofing, storm damage repair, insurance claims assistance, and standing-seam metal roofing. We also install TPO membrane on commercial flat roofs and offer gutter installation to complete your roof system."
+      },
+      {
+        "q": "How long does a roof replacement take in Rydal, GA?",
+        "a": "Most residential roof replacements take 1\u20133 days depending on roof size and complexity. We coordinate timing with builders and homeowners to minimize disruption. Contact us at (706) 406-6881 to discuss your project timeline."
+      },
+      {
+        "q": "Do you help with roof insurance claims in Rydal, GA?",
+        "a": "Yes. We inspect your roof, photograph damage, document findings for your insurer, and meet your adjuster on site to review the damage. Once approved, we handle the repair or replacement and manage the entire process from start to finish."
+      },
+      {
+        "q": "What is standing-seam metal roofing and why choose it?",
+        "a": "Standing-seam metal features vertical seams that shed water and resist leaks. It's durable, lasts 40+ years, resists fading with Kynar PVDF finish, and suits homes, barns, and rural properties. We roll-form panels on site for custom lengths and fewer seams."
+      },
+      {
+        "q": "How much does a new roof cost in Rydal, GA?",
+        "a": "Roof costs vary by material, roof size, and complexity. We offer a free inspection and written estimate with no obligation. Financing is available through Hearth with rates as low as 0% APR for up to 24 months for qualified buyers."
+      },
+      {
+        "q": "Can I get a free roof inspection before deciding on repairs or replacement?",
+        "a": "Yes. We provide a free on-site inspection, photograph any issues, and deliver a detailed written estimate. Call (706) 406-6881 to schedule. We typically respond to quote requests within 24 hours."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Know Your Options Quickly",
+    "text": "Call (706) 406-6881 for a free roof inspection and a written estimate. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/rydal-ga/"
+}

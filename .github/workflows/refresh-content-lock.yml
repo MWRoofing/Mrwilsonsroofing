@@ -1,0 +1,83 @@
+name: Refresh content lock
+
+# Blesses an intended content change (playbook 3a): rebuilds, re-snapshots tools/content-lock.json
+# and commits it as TradeUp OS to the branch the run was started on. The lock file's diff in that
+# commit is the reviewable record of exactly what changed.
+#
+# It never runs on the production branch: start it from Actions -> Refresh content lock -> Run workflow
+# and pick the pull request's branch. On a repository connected to TradeUp Web the dashboard does this
+# at approval instead, so this workflow is for pull requests a person reviews and merges.
+#
+# A push made by a workflow does not start the pull request's checks by itself, and a pull request is
+# verified against the lock on the production branch, so the run prints the Content-scope line the
+# snapshot blesses: paste it into the pull request description. That edit starts the checks on the new
+# commit and they pass only inside that scope.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-content-lock-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Refuse to run on the production branch
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          PROD="$(node -e 'try{const c=require("./tradeup.site.json");console.log((c.site&&c.site.productionBranch)||"main")}catch{console.log("main")}')"
+          if [ "$BRANCH" = "$PROD" ]; then
+            echo "::error::Refresh content lock must run on the pull request's branch, not on $PROD. $PROD accepts pull requests only; start the run again and choose the branch."
+            exit 1
+          fi
+          case "$BRANCH" in dash/*) echo "::error::$BRANCH is a dashboard branch; TradeUp Web blesses its own content lock there at approval."; exit 1;; esac
+          echo "working branch: $BRANCH (production: $PROD)"
+
+      - run: npm ci
+      - run: npm run build
+      - name: The scope this snapshot blesses (paste the line into the pull request description)
+        run: |
+          PROD="$(node -e 'try{const c=require("./tradeup.site.json");console.log((c.site&&c.site.productionBranch)||"main")}catch{console.log("main")}')"
+          git fetch -q origin "$PROD"
+          node tools/content-lock.mjs --json --base-lock "$PROD" > "$RUNNER_TEMP/lock-diff.json"
+          node -e '
+            const fs = require("fs");
+            const r = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+            const summary = (t) => fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, t);
+            if (r.lockError && /not v2|no [^ ]+ on /.test(r.lockError)) { console.log("first v2 lock: " + r.lockError); summary("## Content lock\n\nThe production branch has no v2 lock yet (" + r.lockError.split(",")[0] + "). This run commits the first v2 snapshot to the branch; the pull request verifies strictly against it, and no Content-scope line is needed.\n"); process.exit(0); }
+            if (r.lockError) { console.log("lock: " + r.lockError); summary("## Content lock\n\n" + r.lockError + "\n"); process.exit(0); }
+            const scope = [...new Set(r.diffs.map((d) => d.url + ":" + d.field))].join(", ");
+            if (!scope) { console.log("the build already matches the lock on " + process.argv[2]); summary("## Content lock\n\nThe build already matches the lock on the production branch; nothing to bless.\n"); process.exit(0); }
+            const line = "Content-scope: " + scope;
+            console.log(line);
+            summary("## Content lock\n\nThis run commits the snapshot to the branch. Add this line to the pull request description; the edit starts the checks on the new commit, and they pass only inside this scope:\n\n" + "```\n" + line + "\n```\n");
+          ' "$RUNNER_TEMP/lock-diff.json" "$PROD"
+      - name: Snapshot the lock
+        run: node tools/content-lock.mjs --write
+
+      - name: Commit the lock as the TradeUp OS identity and push to the working branch only
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "$(node -e 'console.log(require("./tools/identity/identity.json").name)')"
+          git config user.email "$(node -e 'console.log(require("./tools/identity/identity.json").email)')"
+          git config commit.gpgsign false
+          LOCK="$(node -e 'try{const c=require("./tradeup.site.json");console.log((c.paths&&c.paths.lock)||"tools/content-lock.json")}catch{console.log("tools/content-lock.json")}')"
+          git add "$LOCK"
+          if git diff --cached --quiet; then echo "lock already matches the build; nothing to commit"; exit 0; fi
+          git commit -m "Content lock"
+          git push origin "HEAD:$BRANCH"

@@ -1,0 +1,36 @@
+---
+// ============================================================
+// Filterable project gallery: category buttons (aria-pressed) show and hide
+// the photos; every photo carries its own alt text (§14). Without JavaScript
+// every photo shows and the buttons do nothing, which is the honest fallback.
+// ============================================================
+import { photo } from '../lib/images';
+interface Photo { image: string; alt: string; cat: string }
+interface Props { photos: Photo[]; categories: string[] }
+const { photos, categories } = Astro.props;
+const SIZES = '(max-width:560px) 100vw, (max-width:900px) 50vw, 450px';
+---
+<div class="filters" role="group" aria-label="Filter the gallery by project type" data-filters>
+  <button type="button" aria-pressed="true" data-cat="">All</button>
+  {categories.map((c) => <button type="button" aria-pressed="false" data-cat={c}>{c}</button>)}
+</div>
+<ul class="gal" data-gallery>
+  {photos.map((p) => (
+    <li data-cat={p.cat}>
+      <img {...photo(p.image, SIZES)} alt={p.alt} width="800" height="600" loading="lazy" decoding="async" />
+      <span class="g-cat">{p.cat}</span>
+    </li>
+  ))}
+</ul>
+
+<script>
+  const filters = document.querySelector<HTMLElement>('[data-filters]');
+  const items = Array.from(document.querySelectorAll<HTMLElement>('[data-gallery] li'));
+  filters?.addEventListener('click', (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-cat]');
+    if (!btn) return;
+    const cat = btn.dataset.cat || '';
+    filters.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    items.forEach((li) => { li.hidden = Boolean(cat) && li.dataset.cat !== cat; });
+  });
+</script>

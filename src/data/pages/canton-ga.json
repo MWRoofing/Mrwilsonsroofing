@@ -1,0 +1,136 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Canton, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Roofing Services in Canton, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Canton, GA: roof repair and replacement, storm damage and insurance claims, and standing-seam metal. Free inspection and estimate. Call today.",
+    "image": "/images/og/canton-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Canton, GA",
+    "image": "/images/projects/brick-home-brava-synthetic-cedar-shake-roof",
+    "imageAlt": "Brick home with a completed Brava synthetic cedar shake roof replacement",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing provides roofing in Canton, GA for homeowners and business owners who need a roof repaired, replaced, or inspected after a storm. We are a licensed and insured contractor with more than 30 years in the construction industry. We install asphalt shingles, cedar shake, metal, and TPO flat roofing. Every job starts with a free inspection and estimate, and we typically respond to quote requests within 24 hours."
+    ],
+    "points": [
+      "A free inspection and estimate on every job",
+      "Quote responses typically within 24 hours",
+      "Shingle, cedar shake, metal and TPO roofs",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/new-construction-board-and-batten-farmhouse-shingle-roof",
+    "imageAlt": "New construction board-and-batten farmhouse with a newly installed architectural shingle roof",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Canton, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle residential and commercial roofing from the first inspection to final cleanup. These are the services Canton-area property owners ask for most.",
+    "items": [
+      {
+        "slug": "roof-replacement-and-repair",
+        "title": "Roof Replacement and Repair",
+        "paragraphs": [
+          "Many leaks need a targeted repair, not a new roof. We find the source, such as a cracked pipe boot, lifted shingles, or failed chimney flashing, and fix that spot. When a roof has widespread damage or is near the end of its life, replacement usually costs less over time than repeated patches.",
+          "For replacements, we install architectural asphalt shingles, real and synthetic cedar shake, and metal. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. We also install gutters and roof new construction for builders."
+        ],
+        "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+        "alt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+        "href": "/services/roof-repair/",
+        "linkText": "Our roof repair service"
+      },
+      {
+        "slug": "storm-damage-and-insurance-claims",
+        "title": "Storm Damage and Insurance Claims",
+        "paragraphs": [
+          "North Georgia sees hail and high winds, mostly during spring storm season. After a storm, we inspect your roof and photograph and document all hail and wind damage. We meet your insurance adjuster on site so the damage is recorded correctly the first time.",
+          "Once the claim is approved, we complete the repair or replacement. You work with one contractor from inspection to cleanup."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam roofs use raised seams and concealed fasteners, which shed water well and need little maintenance. Our crew runs its own roll-forming machine and makes custom-length panels on site, which means a cleaner fit and fewer seams on long roof runs. Panels come in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering.",
+          "We also install R-Panel and D-Panel systems for barns, shops, and outbuildings. For commercial buildings with flat or low-slope roofs, we install TPO membrane roofing."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "award",
+        "title": "Proven experience",
+        "text": "We are a licensed and insured roofing contractor with more than 30 years in the construction industry. More than 500 Georgia homeowners have trusted us with their roofs."
+      },
+      {
+        "icon": "chat",
+        "title": "Honest, no-pressure estimates",
+        "text": "Your free inspection ends with a clear explanation of what we found. If a repair will solve the problem, we tell you that instead of selling you a new roof."
+      },
+      {
+        "icon": "shield",
+        "title": "Warranties and financing that help",
+        "text": "Warranties on new construction roofs transfer to the homeowner. Flexible financing through Hearth offers promotional rates as low as 0% APR for up to 24 months for qualified buyers, so a needed replacement does not have to wait."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Canton, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing provide in Canton, GA?",
+        "a": "Mr. Wilson's Roofing offers residential and commercial roofing services including roof replacement, repair, inspection, and storm damage restoration. We install asphalt shingles, cedar shake, metal, and TPO flat roofing with free inspections and estimates."
+      },
+      {
+        "q": "How quickly can I get a roofing estimate in Canton, GA?",
+        "a": "Mr. Wilson's Roofing typically responds to quote requests within 24 hours. We provide free roof inspections with photos and a written estimate, with no pressure to proceed if a simple repair will solve your roofing issue."
+      },
+      {
+        "q": "What types of roofing materials are best for North Georgia weather?",
+        "a": "Standing-seam metal roofing performs well in North Georgia's hail and high-wind seasons, requiring minimal maintenance with concealed fasteners. Architectural asphalt shingles with 50-year warranties and TPO flat roofing are also excellent choices for durability."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing handle insurance claims for storm damage?",
+        "a": "Yes. We inspect storm damage, photograph and document hail and wind damage, and meet your insurance adjuster on site to ensure damage is recorded correctly. We manage the repair or replacement from approval through final cleanup."
+      },
+      {
+        "q": "How long have you been providing roofing services in Canton, GA?",
+        "a": "Mr. Wilson's Roofing is a licensed and insured contractor with more than 30 years in the construction industry. We've served over 500 Georgia homeowners and are based in Jasper, serving Canton and surrounding Cherokee County communities."
+      },
+      {
+        "q": "What financing options are available for roof replacement in Canton?",
+        "a": "We offer flexible financing through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers. This makes needed roof replacements affordable and allows you to proceed without delays."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Canton",
+    "text": "Every job starts with a free inspection and estimate. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/canton-ga/"
+}

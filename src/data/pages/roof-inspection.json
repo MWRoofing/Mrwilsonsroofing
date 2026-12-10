@@ -1,0 +1,130 @@
+{
+  "service": "Roof Inspection",
+  "seo": {
+    "title": "Roof Inspection in Jasper, GA | Mr. Wilson's Roofing",
+    "description": "Free roof inspections in Jasper, GA for homes and commercial buildings: shingles, metal, flashing, vents and decking, with photos and a written summary.",
+    "image": "/images/og/roof-inspection.jpg"
+  },
+  "hero": {
+    "eyebrow": "Every Inspection Is Free",
+    "heading": "Roof Inspection in Jasper, GA",
+    "image": "/images/heroes/white-ranch-home-charcoal-shingle-roof-aerial",
+    "imageAlt": "Aerial view of a white ranch home with a new charcoal architectural shingle roof and wraparound porch",
+    "primary_cta": "Book a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need a roof inspection in Jasper, GA? Mr. Wilson's Roofing inspects homes and commercial buildings across North Georgia, and every inspection is free. We check your shingles, metal panels, flashing, vents, gutters, and decking, then give you photos and a written summary of what we found. Call us, and we typically respond to inspection requests within 24 hours. You get a clear answer on whether your roof needs a repair, a replacement, or nothing at all."
+    ],
+    "points": [
+      "On the roof and in the attic",
+      "Dated photos of every issue we find",
+      "What needs attention now and what can wait",
+      "No pressure and no obligation to book repairs"
+    ],
+    "image": "/images/projects/before-worn-shingle-roof-white-farmhouse",
+    "imageAlt": "Before: worn, faded shingle roof on a white farmhouse with a wraparound porch in North Georgia",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Residential \u00b7 Storm \u00b7 Commercial",
+    "heading": "Our Roof Inspection Services",
+    "intro": "The National Roofing Contractors Association (NRCA) recommends a professional roof inspection twice a year, in spring and fall, and after any major storm. Small problems like a lifted shingle or cracked pipe boot are cheap to fix early. Left alone, they turn into rotted decking and interior leaks.",
+    "items": [
+      {
+        "slug": "residential-roof-inspections",
+        "title": "Residential Roof Inspections",
+        "paragraphs": [
+          "A residential inspection starts on the roof and ends in the attic. We check architectural asphalt shingles, cedar shake, and metal roofs for wear, loose fasteners, failed sealant, and damaged flashing around chimneys and skylights. In the attic, we look for water stains, daylight gaps, and poor ventilation, which shortens shingle life in North Georgia's humid summers.",
+          "You get photos of every issue we find. We explain which items need attention now and which can wait. Many home buyers and sellers also book this inspection before closing."
+        ],
+        "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+        "alt": "New architectural shingle roof on a large stucco home with multiple gables",
+        "href": "/services/roof-repair/",
+        "linkText": "Roof repair in Jasper, GA"
+      },
+      {
+        "slug": "storm-damage-inspections",
+        "title": "Storm Damage Inspections",
+        "paragraphs": [
+          "Hail and high winds move through the mountains often in spring and early summer. Storm damage is not always visible from the ground, so we inspect every roof slope for bruised shingles, missing tabs, dented metal, and torn underlayment. We document the damage with dated photos and measurements.",
+          "If you file an insurance claim, we meet your adjuster on site and walk the roof with them. Once the claim is approved, our crew handles the repair or replacement. Most insurance policies set a deadline for reporting storm damage, so schedule your inspection soon after the storm."
+        ],
+        "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+        "alt": "Brava synthetic cedar shake roof replacement on a brick home in North Georgia after storm damage",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Storm damage roof repair in Jasper, GA"
+      },
+      {
+        "slug": "commercial-roof-inspections",
+        "title": "Commercial and Flat Roof Inspections",
+        "paragraphs": [
+          "Flat and low-slope roofs fail differently than pitched roofs. We inspect TPO membranes for seam separation, punctures, and ponding water, and we check metal roofs for loose panels and worn fasteners. We also review drains, scuppers, and rooftop equipment curbs, where most commercial leaks start.",
+          "Business owners receive a written condition report they can use for budgeting and maintenance planning. Regular inspections also help keep manufacturer warranties valid on many commercial roofing systems."
+        ],
+        "image": "/images/projects/roofer-installing-white-tpo-membrane-commercial-roof",
+        "alt": "Roofer rolling out white TPO membrane on a low-slope commercial roof"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "pin",
+        "title": "We are local, licensed, and insured",
+        "text": "Our office sits on Gateway Drive, and our team brings more than 30 years of construction experience to every job. We know how Pickens County's steep lots, tree cover, and mountain weather affect roofs."
+      },
+      {
+        "icon": "chat",
+        "title": "We tell you the truth",
+        "text": "Our inspections are free and come with no pressure. If your roof only needs a small repair, we say so. If replacement is the more logical choice, we tell you that too."
+      },
+      {
+        "icon": "hammer",
+        "title": "We install what we inspect",
+        "text": "Mr. Wilson's Roofing installs asphalt shingles, cedar shake, standing seam and R-Panel metal, and TPO membrane. Our crew runs its own standing seam roll-forming machine on site. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. Financing through Hearth is available, with rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roof Inspections",
+    "items": [
+      {
+        "q": "How often should I get a roof inspection?",
+        "a": "The National Roofing Contractors Association recommends a professional roof inspection twice a year, in spring and fall, and after any major storm. Regular inspections catch small problems like lifted shingles early, preventing costly water damage and interior leaks."
+      },
+      {
+        "q": "What does a residential roof inspection include?",
+        "a": "A residential roof inspection examines shingles, metal panels, flashing around chimneys and skylights, vents, and gutters. Our inspection also includes an attic check for water stains, ventilation issues, and daylight gaps. You receive dated photos and a written summary of findings."
+      },
+      {
+        "q": "How much does a roof inspection cost?",
+        "a": "Mr. Wilson's Roofing offers free roof inspections in Jasper, GA and surrounding areas. We provide no-pressure assessments with photos and a written summary. You're under no obligation to book repairs if you choose not to."
+      },
+      {
+        "q": "What should I do after storm damage occurs?",
+        "a": "Schedule a roof inspection immediately after a storm. We document hail damage, missing shingles, and torn underlayment with dated photos and measurements. If filing an insurance claim, we meet your adjuster on-site and handle repairs once approved."
+      },
+      {
+        "q": "Why are commercial flat roof inspections different from residential inspections?",
+        "a": "Flat and low-slope roofs fail differently than pitched roofs. Commercial inspections examine TPO membranes for seam separation, metal panels for loose fasteners, and drainage systems. Regular inspections help maintain manufacturer warranties and support budgeting."
+      },
+      {
+        "q": "What happens if my roof inspection reveals minor issues?",
+        "a": "We identify which items need immediate attention and which can wait. Small problems fixed early are inexpensive; ignored, they develop into rotted decking and interior water damage. We provide clear recommendations for each finding."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Book Your Free Roof Inspection",
+    "text": "Call (706) 406-6881 or request an inspection online. We typically respond to inspection requests within 24 hours.",
+    "button": "Request a Free Inspection"
+  },
+  "url": "/services/roof-inspection/"
+}

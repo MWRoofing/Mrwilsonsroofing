@@ -1,0 +1,137 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "White, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Roofing Services in White, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in White, GA: roof replacement, storm damage repair and insurance claims, and standing-seam metal. Free inspection and written estimate. Call today.",
+    "image": "/images/og/white-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in White, GA",
+    "image": "/images/projects/aerial-large-new-construction-home-dark-architectural-shingles",
+    "imageAlt": "Aerial view of a large new construction home with a new dark architectural shingle roof",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need roofing in White, GA? Mr. Wilson's Roofing replaces worn roofs, repairs storm damage, and installs standing-seam metal roofs for homes and businesses across north Bartow County. We start every job with a free roof inspection and a written estimate. We typically respond to quote requests within 24 hours. Our licensed and insured crew works out of Jasper and brings more than 30 years of construction experience to every roof."
+    ],
+    "points": [
+      "A free roof inspection and a written estimate",
+      "Photos of the deck, flashing, vents and gutters",
+      "Quote responses typically within 24 hours",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving White, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle residential and commercial roofing from the first inspection to the final cleanup. Every project starts with a free on-site inspection. We photograph the roof deck, flashing, vents, and gutters before we recommend anything.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "paragraphs": [
+          "A roof replacement makes sense when shingles curl, granules wash into the gutters, or leaks keep coming back after repairs. We tear off the old roof down to the decking and replace any soft or rotted boards. Then we install new underlayment, drip edge, flashing, and ventilation before the finished roof goes on.",
+          "We install architectural asphalt shingles, real and synthetic cedar shake, and metal. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. For flat and low-slope commercial roofs, we install TPO membrane systems."
+        ],
+        "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+        "alt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair-and-insurance-claims",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "North Georgia spring storms bring hail and high winds that lift shingles, crack flashing, and dent metal. We inspect the roof, document every sign of hail and wind damage with photos, and give you a written report. We then meet your insurance adjuster on site so the damage is reviewed in person.",
+          "Once the claim is approved, our crew completes the repair or full replacement. You deal with one contractor from the first inspection to the final walkthrough. If a storm passes through, call us before you sign anything with a door-to-door crew."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal roofing uses raised, interlocking seams with hidden fasteners. This design keeps water out and holds up well against wind. Our crew runs its own roll-forming machine and makes custom-length panels on site, so each panel runs from ridge to eave with fewer seams.",
+          "We offer 24- and 26-gauge steel panels with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel metal systems for barns, shops, and outbuildings common on rural Bartow County properties."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "intro": "More than 500 Georgia homeowners have trusted us with their roofs. Three things set our work apart.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "We make our own metal panels",
+        "text": "Our on-site roll-forming machine cuts standing-seam panels to the exact length of your roof. Full-length panels mean fewer seams and fewer places for water to get in."
+      },
+      {
+        "icon": "storm",
+        "title": "We stay with you through the insurance claim",
+        "text": "We document storm damage, meet the adjuster on your property, and complete the work after approval. You don't have to manage the process alone."
+      },
+      {
+        "icon": "shield",
+        "title": "We back the work and make it affordable",
+        "text": "We are licensed and insured in Georgia. Qualifying shingle systems carry up to 50-year material and 15-year labor warranties. Financing through Hearth offers promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in White, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in White, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacements, storm damage repairs, standing-seam metal roofing, and insurance claim assistance for residential and commercial properties in White, GA and north Bartow County. Every project starts with a free inspection and written estimate."
+      },
+      {
+        "q": "How much does a roof replacement cost in White, GA?",
+        "a": "Pricing varies based on roof size, materials, and complexity. Mr. Wilson's Roofing provides free on-site inspections and written estimates within 24 hours. Financing through Hearth offers promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      },
+      {
+        "q": "What is standing-seam metal roofing and why choose it?",
+        "a": "Standing-seam metal roofing features raised, interlocking seams with hidden fasteners that keep water out and resist wind damage. Mr. Wilson's makes custom-length panels on-site, reducing seams and leak points while offering 24- and 26-gauge steel with Kynar PVDF finish for durability."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing help with insurance claims after storm damage?",
+        "a": "Yes. Mr. Wilson's documents storm damage with photos, meets your insurance adjuster on-site, and completes repairs or replacements after approval. You work with one contractor throughout the entire process, eliminating the need to manage it independently."
+      },
+      {
+        "q": "What roofing materials are best for residential homes?",
+        "a": "Architectural asphalt shingles offer affordability and durability with manufacturer warranties up to 50 years on materials. Cedar shake provides classic aesthetics, while standing-seam metal excels in wind and hail resistance. Mr. Wilson's discusses options during your free inspection."
+      },
+      {
+        "q": "How quickly can Mr. Wilson's Roofing schedule an inspection in White, GA?",
+        "a": "Mr. Wilson's typically responds to inspection requests within 24 hours. With an office in Jasper a short drive from White, GA, crews can schedule appointments quickly, especially after storms. Call (706) 406-6881 to book your free inspection today."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in White",
+    "text": "Every job starts with a free roof inspection and a written estimate. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/white-ga/"
+}

@@ -1,0 +1,26 @@
+---
+// Dark "get in touch" panel: phone, email, address, the trust badges.
+// Every value comes from client.json (NAP matches the Google Business Profile).
+import client from '../data/client.json';
+import { svg } from '../lib/icons';
+interface Props { eyebrow?: string; heading: string; text: string; badges?: boolean; level?: 2 | 3 }
+const { eyebrow, heading, text, badges = true, level = 3 } = Astro.props;
+// h2 when the panel is the first heading after the page's h1 (the contact
+// page), h3 when it sits under a section h2 (the home page): levels never skip.
+const H = level === 2 ? 'h2' : 'h3';
+---
+<div class="cpanel">
+  {eyebrow && <span class="eyebrow">{eyebrow}</span>}
+  <H>{heading}</H>
+  <p class="c-lead">{text}</p>
+  <div class="c-rows">
+    <div class="c-row"><Fragment set:html={svg('phone')} /><div><b>Phone</b><a href={`tel:${client.phone.e164}`}>{client.phone.display}</a></div></div>
+    <div class="c-row"><Fragment set:html={svg('mail')} /><div><b>Email</b><a href={`mailto:${client.email}`}>{client.email.split('@')[0]}@<wbr />{client.email.split('@')[1]}</a></div></div>
+    <div class="c-row"><Fragment set:html={svg('pin')} /><div><b>Address</b><span>{client.address.street}, {client.address.city}, {client.address.region} {client.address.zip}</span></div></div>
+  </div>
+  {badges && (
+    <div class="c-badges">
+      {client.trustBadges.map((b: string) => <span><Fragment set:html={svg('check')} />{b}</span>)}
+    </div>
+  )}
+</div>

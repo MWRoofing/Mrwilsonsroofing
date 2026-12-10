@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Rejects commit messages carrying banned trailers or tool/AI names (spec 22.1).
+set -euo pipefail
+MSG_FILE="$1"
+ROOT="$(git rev-parse --show-toplevel)"
+node "$ROOT/tools/identity/check-message.mjs" --commit-msg "$MSG_FILE"

@@ -1,0 +1,70 @@
+---
+// ============================================================
+// Full-bleed background-video hero (playbook §4, §13). Poster first, video
+// second: the poster is a plain <img> with fetchpriority="high" (the LCP
+// element, preloaded from <head>); the <video> has no sources until the page
+// has painted, then walks a Bunny rendition chain (720 → 1080 → 480) so a
+// missing rendition never leaves a black box. Phones, Save-Data and 2g/3g
+// never load it unless `videoOnMobile` is passed. A visible Play/Pause pill
+// satisfies WCAG 2.2.2; prefers-reduced-motion starts paused.
+//
+//   <VideoHero mp4="https://vz-….b-cdn.net/GUID/play_1080p.mp4" image="/images/heroes/name" alt="…" title="…" />
+// ============================================================
+import { hero } from '../lib/images';
+interface Props { mp4: string; image: string; alt: string; title: string; eyebrow?: string; stars?: boolean; minH?: string; videoOnMobile?: boolean }
+const { mp4, image, alt, title, eyebrow, stars = false, minH, videoOnMobile = false } = Astro.props;
+const img = hero(image);
+// 720p leads: behind a 0.70 scrim it is indistinguishable from 1080p at half the bytes.
+const m = mp4.match(/^(.*)\/play_(\d+)p\.mp4(\?.*)?$/);
+const base = m ? m[1] : null;
+const sources = base ? ['720', '1080', '480'].map((r) => `${base}/play_${r}p.mp4`) : [mp4];
+---
+<section class="hero" style={minH ? `min-height:${minH}` : undefined} data-vhero data-sources={JSON.stringify(sources)} data-mobile={videoOnMobile ? '1' : '0'}>
+  <img class="hero-img vh-still" src={img.src} srcset={img.srcset} sizes={img.sizes} alt={alt} width="1920" height="1080" fetchpriority="high" decoding="async" />
+  <video class="vh-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-vhero-video></video>
+  <div class="shade"></div>
+  <div class="wrap in center">
+    {eyebrow && (
+      <span class="eyebrow">{stars && <span class="stars" aria-label="Five stars">★★★★★</span>}{stars && ' '}{eyebrow}</span>
+    )}
+    <h1 class="pg" set:html={title} />
+    <slot />
+  </div>
+  <button class="vhero-toggle" data-vhero-toggle type="button" aria-label="Play background video">
+    <svg class="vhero-icon-pause" viewBox="0 0 16 16" aria-hidden="true" focusable="false" hidden><rect x="3" y="2" width="4" height="12" rx="1"></rect><rect x="9" y="2" width="4" height="12" rx="1"></rect></svg>
+    <svg class="vhero-icon-play" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 2.5v11l9-5.5-9-5.5z"></path></svg>
+    <span class="vhero-toggle-text">Play</span>
+  </button>
+</section>
+
+<script>
+  function whenIdle(fn: () => void) {
+    if ('requestIdleCallback' in window) (window as any).requestIdleCallback(fn, { timeout: 2500 });
+    else setTimeout(fn, 300);
+  }
+  document.querySelectorAll<HTMLElement>('[data-vhero]').forEach((hero) => {
+    const vid = hero.querySelector<HTMLVideoElement>('.vh-video');
+    if (!vid) return;
+    const start = () => {
+      if (vid.querySelector('source')) { vid.play().catch(() => {}); return; }
+      JSON.parse(hero.dataset.sources || '[]').forEach((s: string) => {
+        const el = document.createElement('source');
+        el.src = s; el.type = 'video/mp4';
+        vid.appendChild(el);
+      });
+      vid.preload = 'auto';
+      vid.muted = true;
+      vid.load();
+      vid.play().catch(() => {});
+      vid.addEventListener('playing', () => vid.classList.add('on'), { once: true });
+    };
+    (vid as any).__vheroStart = start;
+    const conn = (navigator as any).connection;
+    const stingy = conn && (conn.saveData || /(^|-)2g|3g/.test(conn.effectiveType || ''));
+    const phone = window.matchMedia('(max-width: 768px)').matches;
+    if (stingy || (phone && hero.dataset.mobile !== '1')) return;
+    const auto = () => { if (vid.dataset.paused !== '1') start(); };
+    if (document.readyState === 'complete') whenIdle(auto);
+    else window.addEventListener('load', () => whenIdle(auto), { once: true });
+  });
+</script>

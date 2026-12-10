@@ -1,0 +1,39 @@
+# Cache lifetimes. The build fingerprints everything in /tradeup_os/, so those files can
+# be cached forever: the filename changes when the contents do. Images and fonts are not
+# fingerprinted, so they get a long-but-not-immutable month with revalidation. HTML is
+# left alone so a deploy is visible immediately.
+
+/tradeup_os/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+# ── Security headers (every response) ─────────────────────────────────────
+# HSTS: browsers that have seen this once refuse plain-HTTP for a year.
+# The frame header (DENY): nobody can wrap the live site in an iframe. The kit's
+# postbuild swaps it for a dashboard-only frame policy on preview builds, so the
+# report-only CSP below leaves framing to that header until the CSP is enforced.
+# nosniff: browsers trust our Content-Type. Referrer-Policy: outbound links get
+# our origin, not the full URL. Permissions-Policy: a roofing site has no reason
+# to ask for camera, mic or location. The `!` line strips a wildcard CORS header
+# if the platform ever adds one.
+#
+# CSP ships REPORT-ONLY first. Google Tag Manager can load anything a tag is
+# configured to load, so an enforced policy written blind would break Trustindex,
+# Turnstile or a tag the moment one of them changes a host. Watch the console on
+# /, /contact/ and /portfolio/ for a couple of weeks after launch, add any
+# legitimate host it names, then rename the header to Content-Security-Policy.
+# media-src keeps https://*.b-cdn.net for a future Bunny Stream hero video.
+/*
+  ! Access-Control-Allow-Origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com https://*.googleadservices.com https://googleads.g.doubleclick.net https://cdn.trustindex.io https://challenges.cloudflare.com https://policies.termageddon.com; style-src 'self' 'unsafe-inline' https://cdn.trustindex.io; img-src 'self' data: blob: https:; font-src 'self' data: https://cdn.trustindex.io; media-src 'self' blob: https://*.b-cdn.net; frame-src https://challenges.cloudflare.com https://www.googletagmanager.com https://td.doubleclick.net https://www.google.com; connect-src 'self' https://forminit.com https://*.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://www.googletagmanager.com https://cdn.trustindex.io https://api.trustindex.io https://challenges.cloudflare.com https://policies.termageddon.com; form-action 'self' https://forminit.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests

@@ -1,0 +1,136 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Nelson, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Roofing Services in Nelson, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Nelson, GA: roof replacement, storm damage repair and standing-seam metal from a licensed crew 15 minutes away in Jasper. Free roof inspection. Call today.",
+    "image": "/images/og/nelson-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Nelson, GA",
+    "image": "/images/projects/aerial-large-new-construction-home-dark-architectural-shingles",
+    "imageAlt": "Aerial view of a large new construction home with a new dark architectural shingle roof",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need roofing in Nelson, GA? We replace, repair, and install residential and commercial roofs throughout the Cherokee and Pickens county line. Our licensed and insured crew is based 15 minutes up the road in Jasper. We bring more than 30 years of construction experience to every job. Call for a free roof inspection, and we typically respond to quote requests within 24 hours."
+    ],
+    "points": [
+      "A free roof inspection with a written estimate",
+      "Quote responses typically within 24 hours",
+      "Licensed and insured, based in nearby Jasper",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/storm-damage-roof-restoration-aerial",
+    "imageAlt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Nelson, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We install architectural asphalt shingles, real and synthetic cedar shake, and metal roofing systems for homes. For commercial buildings with flat or low-slope roofs, we install TPO membrane roofing. We also handle new construction roofing and gutter installation for builders and homeowners.",
+    "items": [
+      {
+        "slug": "roof-replacement-and-installation",
+        "title": "Roof Replacement and Installation",
+        "paragraphs": [
+          "A full replacement makes sense when shingles curl, granules collect in the gutters, or leaks keep returning after repairs. We remove the old roof down to the decking, replace any soft or rotted boards, and install new underlayment, flashing, and shingles. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor.",
+          "Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers. Warranties on new construction roofs transfer to the homeowner."
+        ],
+        "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+        "alt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "roof-repair-and-storm-damage-restoration",
+        "title": "Roof Repair and Storm Damage Restoration",
+        "paragraphs": [
+          "Spring hail and summer thunderstorms in the North Georgia foothills tear off shingles, dent metal, and loosen flashing. We inspect the roof, photograph every point of hail and wind damage, and write up what needs fixing. Small problems like a cracked pipe boot or a missing shingle row get repaired before they turn into ceiling stains.",
+          "If you file an insurance claim, we meet your adjuster on site and walk the roof together. Once the claim is approved, we complete the repair or replacement. You get one point of contact from inspection to final cleanup."
+        ],
+        "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+        "alt": "New architectural shingle roof on a large stucco home with multiple gables",
+        "href": "/services/roof-repair/",
+        "linkText": "Our roof repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal roofing sheds rain and leaves fast, which suits the wooded lots and steep ridgelines around Nelson. Our crew runs its own roll-forming machine and cuts custom-length panels on site. Full-length panels mean fewer seams and a cleaner fit on long roof runs.",
+          "We offer 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel systems for barns, shops, and budget-conscious projects."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view",
+        "alt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "pin",
+        "title": "Local and fast",
+        "text": "Our office sits on Gateway Drive in Jasper, a short drive up Highway 5. We typically answer quote requests within 24 hours, and free inspections come with a written estimate."
+      },
+      {
+        "icon": "award",
+        "title": "Proven experience",
+        "text": "Mr. Wilson's Roofing is licensed and insured and has served more than 500 Georgia homeowners. Our team brings over 30 years in the construction industry to each roof, from a single repair to a new build."
+      },
+      {
+        "icon": "chat",
+        "title": "Honest, no-pressure service",
+        "text": "We show you photos of what we find and explain your options in plain terms. If a repair will solve the problem, we tell you that instead of selling a full replacement. You decide what happens next."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Nelson, GA",
+    "items": [
+      {
+        "q": "What roofing services are available in Nelson, GA?",
+        "a": "Mr. Wilson's Roofing offers roof replacement, repair, storm damage restoration, and new installation in Nelson, GA. Services include architectural asphalt shingles, metal roofing, cedar shake, TPO membrane systems for commercial buildings, and gutter installation."
+      },
+      {
+        "q": "How quickly can I get a roofing quote in Nelson, GA?",
+        "a": "Mr. Wilson's Roofing typically responds to quote requests within 24 hours. Free inspections include photos of findings and a written estimate with no pressure to commit. Call (706) 406-6881 to schedule."
+      },
+      {
+        "q": "When should I replace my roof instead of repair it?",
+        "a": "Consider roof replacement when shingles curl, granules collect in gutters, or leaks keep returning. Mr. Wilson's Roofing removes the old roof, replaces damaged decking, and installs new underlayment and shingles for long-term durability."
+      },
+      {
+        "q": "Does roofing in Nelson, GA come with warranties?",
+        "a": "Yes. Qualifying asphalt shingle systems carry manufacturer warranties up to 50 years on materials and 15 years on labor. New construction roofs come with transferable warranties for homeowners."
+      },
+      {
+        "q": "Can I finance a roof replacement in Nelson, GA?",
+        "a": "Yes. Financing is available through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers. Ask Mr. Wilson's Roofing about financing options during your free inspection."
+      },
+      {
+        "q": "What should I do if my roof has storm damage in Nelson, GA?",
+        "a": "Contact Mr. Wilson's Roofing for a free inspection. We document all hail and wind damage with photos, provide a detailed estimate, and can meet your insurance adjuster on site to walk the roof together before repairs begin."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Nelson",
+    "text": "Free inspections come with photos of what we find and a written estimate. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/nelson-ga/"
+}

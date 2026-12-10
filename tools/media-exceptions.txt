@@ -1,0 +1,7 @@
+# Media files that may stay in a format other than WebP or SVG (tools/media-check.mjs).
+# One per line: <path or glob relative to the repository root> | <reason>
+# A line without a reason is rejected. Globs: ** crosses directories, * stays inside one.
+# The exception covers the format rule only: name, weight and metadata are still checked.
+
+public/images/og/*.jpg | social share cards; link previewers are served JPEG (tools/make-social-cards.mjs)
+public/favicon.ico | browsers request /favicon.ico by name

@@ -1,0 +1,131 @@
+{
+  "service": "Commercial Roofing",
+  "seo": {
+    "title": "Commercial Roofing in Jasper, GA | Mr. Wilson's Roofing",
+    "description": "Commercial roofing in Jasper, GA: TPO flat roofs, standing-seam metal, and leak and storm damage repair for offices, retail, warehouses and churches. Free inspection.",
+    "image": "/images/og/commercial-roofing.jpg"
+  },
+  "hero": {
+    "eyebrow": "Offices · Retail · Warehouses · Churches",
+    "heading": "Commercial Roofing in Jasper, GA",
+    "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+    "imageAlt": "Aerial view of a silver standing seam metal roof installation on a new home",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing provides commercial roofing in Jasper, GA for offices, retail buildings, warehouses, churches, and multi-unit properties. We install TPO flat roofs and standing-seam metal systems, and we repair leaks and storm damage before they shut down your operation. Our crew brings more than 30 years of construction experience to every job. Call us, and we schedule a free roof inspection and typically return your written quote within 24 hours."
+    ],
+    "points": [
+      "A free roof inspection",
+      "A written quote, typically within 24 hours",
+      "TPO flat roofs and standing-seam metal",
+      "Permits and inspections handled"
+    ],
+    "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+    "imageAlt": "New construction home with a black standing seam metal roof in Jasper, GA",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "TPO · Metal · Repairs",
+    "heading": "Our Commercial Roofing Services",
+    "intro": "Commercial roofs carry more weight, cover more square footage, and face stricter code requirements than residential roofs. We match the roof system to your building's slope, use, and budget. Below are the three services our commercial clients request most.",
+    "items": [
+      {
+        "slug": "flat-and-low-slope-roof-installation",
+        "title": "Flat and Low-Slope Roof Installation",
+        "paragraphs": [
+          "We install TPO (thermoplastic polyolefin) membrane on flat and low-slope commercial roofs. TPO seams are heat-welded, not glued, so the seams fuse into one continuous sheet that resists leaks. The white surface reflects sunlight, which helps reduce cooling loads during hot Georgia summers.",
+          "We start every installation with a deck inspection. We replace damaged decking, correct drainage problems, and add tapered insulation where water ponds. A flat roof fails fastest at standing water, so drainage is the first problem we solve."
+        ],
+        "image": "/images/projects/roofer-installing-white-tpo-membrane-commercial-roof",
+        "alt": "Roofer rolling out white TPO membrane on a low-slope commercial roof"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal works well on sloped commercial buildings, storefronts, and church roofs. We own a standing-seam roll-forming machine and produce custom-length panels on site. On-site panels run the full length of the roof, which means fewer seams and fewer leak points.",
+          "We offer panels in 24- and 26-gauge steel with a Kynar PVDF finish. This finish resists fading, chalking, and weathering. We also install R-Panel and D-Panel systems for warehouses, shops, and agricultural buildings."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view",
+        "alt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      },
+      {
+        "slug": "commercial-roof-repair-and-storm-damage-restoration",
+        "title": "Commercial Roof Repair and Storm Damage Restoration",
+        "paragraphs": [
+          "North Georgia storms bring hail, high wind, and heavy rain off the mountains. We inspect your roof, document hail and wind damage with photos, and meet your insurance adjuster on site. Once the claim is approved, we complete the repair or replacement.",
+          "We also fix everyday leaks at flashing, penetrations, HVAC curbs, and failed seams. Repair scope matters for code compliance. Many building codes follow what roofers call the \"25% rule\": if repairs cover a large share of the roof within a set period, the whole roof may need to meet current code. We explain where your roof stands before you spend money."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Business Owners Choose Mr. Wilson's Roofing",
+    "intro": "Business owners need a roofer who answers the phone, shows up, and finishes on schedule. Mr. Wilson's Roofing is licensed and insured, and our team brings more than 30 years of construction industry experience.",
+    "items": [
+      {
+        "icon": "file",
+        "title": "Fast, honest quotes",
+        "text": "We provide free inspections and typically respond to quote requests within 24 hours. You get a written estimate that explains the problem, the fix, and the cost, with no pressure to sign."
+      },
+      {
+        "icon": "layers",
+        "title": "Our own equipment",
+        "text": "Our roll-forming machine lets us produce standing-seam panels on your site. That cuts shipping delays and gives you panels sized to your building."
+      },
+      {
+        "icon": "shield",
+        "title": "Permits and insurance handled",
+        "text": "Georgia enforces the State Minimum Standard Codes, and commercial roof replacements generally require a permit from the local building department. We pull permits, schedule inspections, and work directly with your insurance adjuster after storm damage."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Commercial Roofing FAQs",
+    "items": [
+      {
+        "q": "What types of commercial roofing systems does Mr. Wilson's Roofing install in Jasper, GA?",
+        "a": "Mr. Wilson's Roofing specializes in TPO flat and low-slope roof installations with heat-welded seams, and standing-seam metal roofing systems. Both options are customized to match your building's slope, use, and budget while meeting Georgia's strict commercial code requirements."
+      },
+      {
+        "q": "How long does a commercial roof inspection and quote take?",
+        "a": "Mr. Wilson's Roofing provides free roof inspections and typically delivers written quotes within 24 hours. The inspection includes a deck assessment, damage documentation, and identification of drainage or flashing issues affecting roof performance."
+      },
+      {
+        "q": "What is the benefit of TPO roofing for commercial buildings?",
+        "a": "TPO membranes feature heat-welded seams that create one continuous sheet, reducing leak points. The white surface reflects Georgia's intense summer sun, lowering cooling costs. TPO is also durable and provides excellent protection for flat and low-slope commercial roofs."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing handle insurance claims for storm damage?",
+        "a": "Yes. Mr. Wilson's Roofing inspects storm damage, documents issues with photos, and meets directly with your insurance adjuster. Once approved, they complete repairs or replacements while ensuring compliance with Georgia's State Minimum Standard Codes."
+      },
+      {
+        "q": "What is the 25% rule in commercial roofing repairs?",
+        "a": "Georgia's building codes include the 25% rule: if repairs cover a large portion of your roof within a set period, the entire roof may need to meet current code standards. Mr. Wilson's Roofing explains your roof's compliance status before recommending repairs or replacement."
+      },
+      {
+        "q": "What areas does Mr. Wilson's Roofing serve near Jasper, GA?",
+        "a": "Located at 26 Gateway Dr in Jasper, GA, they serve Pickens County and surrounding North Georgia areas including Tate, Talking Rock, Nelson, Marble Hill, Big Canoe, Ball Ground, and Ellijay. Most local properties are reached the same day you call."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule a Free Commercial Roof Inspection",
+    "text": "We typically return your written quote within 24 hours, with the problem, the fix and the cost spelled out.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/services/commercial-roofing/"
+}

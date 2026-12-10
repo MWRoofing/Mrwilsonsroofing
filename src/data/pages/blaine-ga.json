@@ -1,0 +1,135 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Blaine, GA",
+    "type": "Place"
+  },
+  "seo": {
+    "title": "Roofing Services in Blaine, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Blaine, GA: roof repair and replacement, storm damage claims and standing-seam metal. Free roof inspection. Call (706) 406-6881.",
+    "image": "/images/og/blaine-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Serving Pickens County",
+    "heading": "Roofing Services in Blaine, GA",
+    "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+    "imageAlt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need roofing in Blaine, GA? We inspect, repair, and replace roofs on homes and commercial buildings across Pickens County. Our licensed and insured crew works out of Jasper, a short drive from your property, and brings more than 30 years of construction experience to every job. Call for a free roof inspection, and we typically respond to quote requests within 24 hours."
+    ],
+    "points": [
+      "Leaks, flashing and full replacements",
+      "Storm photos and notes your insurer can use",
+      "One contractor from inspection to final cleanup",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+    "imageAlt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Blaine, GA",
+    "heading": "Our Roofing Services",
+    "items": [
+      {
+        "slug": "roof-replacement-and-repair",
+        "title": "Roof Replacement and Repair",
+        "paragraphs": [
+          "We repair leaks, replace damaged shingles, and fix failed flashing around chimneys, vents, and skylights. When a roof is past saving, we tear it off to the deck and install a new system. We install architectural asphalt shingles, real and synthetic cedar shake, and full metal systems.",
+          "Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. For commercial buildings with flat or low-slope roofs, we install TPO membrane roofing. We also handle new construction roofing for builders and gutter installation for homes and businesses."
+        ],
+        "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+        "alt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+        "href": "/services/roof-repair/",
+        "linkText": "Our roof repair service"
+      },
+      {
+        "slug": "storm-damage-and-insurance-claims",
+        "title": "Storm Damage and Insurance Claim Support",
+        "paragraphs": [
+          "North Georgia storms bring hail, high wind, and falling limbs from the area's hardwood and pine cover. After a storm, we inspect your roof and document hail and wind damage with photos and notes your insurer can use.",
+          "We meet your adjuster on site and walk the roof with them. Once the claim is approved, our crew completes the repair or replacement. You deal with one roofing contractor from the first inspection to the final cleanup."
+        ],
+        "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+        "alt": "Brava synthetic cedar shake roof replacement on a brick home in North Georgia after storm damage",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal is a strong choice for mountain homes, barns, and commercial buildings. Our crew runs its own roll-forming machine and produces custom-length panels on site. Full-length panels mean fewer seams, a cleaner fit, and fewer places for water to get in.",
+          "We offer panels in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel systems for outbuildings, shops, and budget-focused projects."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "pin",
+        "title": "Local and close by",
+        "text": "Our office sits in Jasper, so we reach your property quickly for inspections, repairs, and follow-up visits. We know the steep lots, wooded properties, and weather patterns in this part of North Georgia."
+      },
+      {
+        "icon": "chat",
+        "title": "Honest, no-pressure estimates",
+        "text": "Every inspection and estimate is free. We show you what we found, explain your options, and let you decide. More than 500 Georgia homeowners have trusted us with their roofs."
+      },
+      {
+        "icon": "shield",
+        "title": "Warranties and financing",
+        "text": "Qualifying shingle systems come with strong manufacturer warranties, and warranties on new construction roofs transfer to the homeowner. Flexible financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Blaine, GA",
+    "items": [
+      {
+        "q": "What roofing services are available in Blaine, GA?",
+        "a": "Mr. Wilson's Roofing offers roof replacement, repair, standing-seam metal roofing, TPO membrane systems for commercial buildings, gutter installation, and new construction roofing. We handle storm damage assessment and insurance claim support across Pickens County."
+      },
+      {
+        "q": "How quickly can I get a roof inspection in Blaine, GA?",
+        "a": "We typically respond to inspection requests within 24 hours. Since our office is based in Jasper, we reach Blaine properties quickly for inspections, repairs, and follow-up visits. Inspections are always free with no obligation."
+      },
+      {
+        "q": "What warranty coverage do roofing shingles have?",
+        "a": "Qualifying asphalt shingle systems carry manufacturer warranties up to 50 years on materials and 15 years on labor. Warranties on new construction roofs transfer to the homeowner, providing long-term protection."
+      },
+      {
+        "q": "Do you help with storm damage claims and roof insurance?",
+        "a": "Yes, we inspect roofs after storms, document hail and wind damage with photos, and meet your insurance adjuster on site. We handle the entire process from initial inspection through final repair or replacement."
+      },
+      {
+        "q": "What makes standing-seam metal roofing a good choice?",
+        "a": "Standing-seam metal is durable for mountain homes and commercial buildings. We fabricate custom-length panels on site with fewer seams, reducing water infiltration. Our 24- and 26-gauge steel panels have Kynar PVDF finish for fade and weather resistance."
+      },
+      {
+        "q": "What financing options are available for roofing projects?",
+        "a": "We offer flexible financing through Hearth with promotional rates as low as 0% APR for qualified buyers for up to 24 months. Ask about payment plans when you call for your free roof inspection."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Call for a Free Roof Inspection",
+    "text": "Call (706) 406-6881 or request an estimate online. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/blaine-ga/"
+}

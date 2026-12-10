@@ -1,0 +1,357 @@
+{
+  "legalName": "Mr. Wilson's Roofing",
+  "displayName": "Mr. Wilson's Roofing",
+  "tagline": "Raising the Standard in Roofing",
+  "domain": "mrwilsonsroofing.com",
+  "url": "https://mrwilsonsroofing.com",
+  "phone": {
+    "e164": "+17064066881",
+    "display": "(706) 406-6881"
+  },
+  "email": "info@mrwilsonsroofing.com",
+  "address": {
+    "street": "26 Gateway Dr",
+    "city": "Jasper",
+    "region": "GA",
+    "zip": "30143",
+    "country": "US"
+  },
+  "geo": null,
+  "hours": [
+    {
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "07:00",
+      "closes": "18:00",
+      "label": "7:00 AM – 6:00 PM"
+    },
+    {
+      "days": [
+        "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "16:00",
+      "label": "8:00 AM – 4:00 PM"
+    },
+    {
+      "days": [
+        "Sunday"
+      ],
+      "label": "By Appointment"
+    }
+  ],
+  "hoursSummary": "Mon – Fri: 7:00 AM – 6:00 PM, Sat: 8:00 AM – 4:00 PM, Sun: by appointment",
+  "founded": null,
+  "yearsExperience": 30,
+  "owners": [
+    "David Wilson"
+  ],
+  "licenses": [],
+  "insurance": "Licensed & Insured",
+  "trustBadges": [
+    "Licensed & Insured",
+    "Certified Contractor",
+    "Certified Installers"
+  ],
+  "schemaType": "RoofingContractor",
+  "services": [
+    {
+      "name": "Roof Replacement",
+      "slug": "roof-replacement",
+      "page": "/services/new-roof-installation/"
+    },
+    {
+      "name": "Metal Roofs",
+      "slug": "metal-roofs",
+      "page": "/services/metal-roofing/"
+    },
+    {
+      "name": "Roof Repair",
+      "slug": "roof-repair",
+      "page": "/services/roof-repair/"
+    },
+    {
+      "name": "Roof Inspection",
+      "slug": "roof-inspection",
+      "page": "/services/roof-inspection/"
+    },
+    {
+      "name": "Storm Damage & Insurance Claims",
+      "slug": "storm-damage-insurance",
+      "page": "/services/storm-damage-roof-repair/"
+    },
+    {
+      "name": "New Construction",
+      "slug": "new-construction",
+      "page": "/services/new-construction-roofing/"
+    },
+    {
+      "name": "Cedar Shake",
+      "slug": "cedar-shake",
+      "page": "/services/cedar-shake-roofing/"
+    },
+    {
+      "name": "Commercial Roofing",
+      "slug": "commercial-roofing",
+      "page": "/services/commercial-roofing/"
+    }
+  ],
+  "serviceAreas": [
+    {
+      "name": "Jasper, GA",
+      "slug": "jasper-ga",
+      "type": "City",
+      "listed": false
+    },
+    {
+      "name": "North Georgia",
+      "slug": "north-georgia",
+      "type": "Place",
+      "listed": false
+    },
+    {
+      "name": "Tate, GA",
+      "slug": "tate-ga",
+      "type": "Place",
+      "page": "/service-areas/tate-ga/"
+    },
+    {
+      "name": "Talking Rock, GA",
+      "slug": "talking-rock-ga",
+      "type": "City",
+      "page": "/service-areas/talking-rock-ga/"
+    },
+    {
+      "name": "Nelson, GA",
+      "slug": "nelson-ga",
+      "type": "City",
+      "page": "/service-areas/nelson-ga/"
+    },
+    {
+      "name": "Marble Hill, GA",
+      "slug": "marble-hill-ga",
+      "type": "Place",
+      "page": "/service-areas/marble-hill-ga/"
+    },
+    {
+      "name": "Ball Ground, GA",
+      "slug": "ball-ground-ga",
+      "type": "City",
+      "page": "/service-areas/ball-ground-ga/"
+    },
+    {
+      "name": "Waleska, GA",
+      "slug": "waleska-ga",
+      "type": "City",
+      "page": "/service-areas/waleska-ga/"
+    },
+    {
+      "name": "Ellijay, GA",
+      "slug": "ellijay-ga",
+      "type": "City",
+      "page": "/service-areas/ellijay-ga/"
+    },
+    {
+      "name": "Canton, GA",
+      "slug": "canton-ga",
+      "type": "City",
+      "page": "/service-areas/canton-ga/"
+    },
+    {
+      "name": "Fairmount, GA",
+      "slug": "fairmount-ga",
+      "type": "City"
+    },
+    {
+      "name": "Dawsonville, GA",
+      "slug": "dawsonville-ga",
+      "type": "City",
+      "page": "/service-areas/dawsonville-ga/"
+    },
+    {
+      "name": "Oakman, GA",
+      "slug": "oakman-ga",
+      "type": "Place",
+      "page": "/service-areas/oakman-ga/"
+    },
+    {
+      "name": "Ranger, GA",
+      "slug": "ranger-ga",
+      "type": "City",
+      "page": "/service-areas/ranger-ga/"
+    },
+    {
+      "name": "Hickory Flat, GA",
+      "slug": "hickory-flat-ga",
+      "type": "Place",
+      "page": "/service-areas/hickory-flat-ga/"
+    },
+    {
+      "name": "Cumming, GA",
+      "slug": "cumming-ga",
+      "type": "City",
+      "page": "/service-areas/cumming-ga/"
+    },
+    {
+      "name": "Rydal, GA",
+      "slug": "rydal-ga",
+      "type": "Place",
+      "page": "/service-areas/rydal-ga/"
+    },
+    {
+      "name": "Holly Springs, GA",
+      "slug": "holly-springs-ga",
+      "type": "City",
+      "page": "/service-areas/holly-springs-ga/"
+    },
+    {
+      "name": "Cherry Log, GA",
+      "slug": "cherry-log-ga",
+      "type": "Place",
+      "page": "/service-areas/cherry-log-ga/"
+    },
+    {
+      "name": "White, GA",
+      "slug": "white-ga",
+      "type": "City",
+      "page": "/service-areas/white-ga/"
+    },
+    {
+      "name": "Woodstock, GA",
+      "slug": "woodstock-ga",
+      "type": "City"
+    },
+    {
+      "name": "Alpharetta, GA",
+      "slug": "alpharetta-ga",
+      "type": "City"
+    },
+    {
+      "name": "Dahlonega, GA",
+      "slug": "dahlonega-ga",
+      "type": "City"
+    },
+    {
+      "name": "Cartersville, GA",
+      "slug": "cartersville-ga",
+      "type": "City"
+    },
+    {
+      "name": "Blue Ridge, GA",
+      "slug": "blue-ridge-ga",
+      "type": "City",
+      "page": "/service-areas/blue-ridge-ga/"
+    },
+    {
+      "name": "Suches, GA",
+      "slug": "suches-ga",
+      "type": "Place"
+    },
+    {
+      "name": "Cassville, GA",
+      "slug": "cassville-ga",
+      "type": "Place"
+    },
+    {
+      "name": "Resaca, GA",
+      "slug": "resaca-ga",
+      "type": "City"
+    },
+    {
+      "name": "Gainesville, GA",
+      "slug": "gainesville-ga",
+      "type": "City"
+    },
+    {
+      "name": "Adairsville, GA",
+      "slug": "adairsville-ga",
+      "type": "City"
+    },
+    {
+      "name": "Acworth, GA",
+      "slug": "acworth-ga",
+      "type": "City"
+    },
+    {
+      "name": "Calhoun, GA",
+      "slug": "calhoun-ga",
+      "type": "City"
+    },
+    {
+      "name": "Chatsworth, GA",
+      "slug": "chatsworth-ga",
+      "type": "City"
+    },
+    {
+      "name": "Roswell, GA",
+      "slug": "roswell-ga",
+      "type": "City"
+    },
+    {
+      "name": "Marietta, GA",
+      "slug": "marietta-ga",
+      "type": "City"
+    },
+    {
+      "name": "Big Canoe, GA",
+      "slug": "big-canoe-ga",
+      "type": "Place"
+    },
+    {
+      "name": "Blaine, GA",
+      "slug": "blaine-ga",
+      "type": "Place",
+      "page": "/service-areas/blaine-ga/"
+    },
+    {
+      "name": "Ludville, GA",
+      "slug": "ludville-ga",
+      "type": "Place",
+      "page": "/service-areas/ludville-ga/"
+    },
+    {
+      "name": "Whitestone, GA",
+      "slug": "whitestone-ga",
+      "type": "Place",
+      "page": "/service-areas/whitestone-ga/"
+    },
+    {
+      "name": "West Brook, GA",
+      "slug": "west-brook-ga",
+      "type": "Place"
+    }
+  ],
+  "gbpUrl": "",
+  "reviewUrl": "",
+  "sameAs": [
+    "https://www.facebook.com/profile.php?id=61586902615332"
+  ],
+  "team": [
+    {
+      "name": "David Wilson",
+      "slug": "david-wilson",
+      "role": "Owner",
+      "photo": "",
+      "credentials": [
+        "More than three decades of roofing experience",
+        "Founder of Southern Residential Installations, acquired by TopBuild in 2022"
+      ],
+      "bio": "David founded Southern Residential Installations and led its growth into a highly respected company before its acquisition by TopBuild in 2022. Retaining the roofing division, he re-established it as Mr. Wilson's Roofing, bringing the same leadership, expertise, and commitment to excellence under a more focused vision.",
+      "sameAs": []
+    }
+  ],
+  "brandVoice": "Plain-spoken and confident. Thirty-plus years of craftsmanship, integrity, and precision, written for North Georgia homeowners. No hype, no slang, concrete claims only.",
+  "integrations": {
+    "forminitContactFormId": "8hyvlp61odo",
+    "forminitReviewFormId": "",
+    "turnstileSiteKey": "0x4AAAAAAEQqnll952ZI8K1f",
+    "gtmId": "GTM-MVCWM7G5",
+    "trustindexBadgeId": "",
+    "trustindexReviewsId": ""
+  }
+}

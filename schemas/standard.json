@@ -1,0 +1,114 @@
+{
+  "type": "standard",
+  "label": "Standard page",
+  "fields": [
+    {
+      "path": "/url",
+      "label": "Existing page URL",
+      "type": "url",
+      "required": true,
+      "editable": false,
+      "builderWritable": false,
+      "help": "The exact existing Astro route. A URL change needs a reviewed code change and redirect."
+    },
+    {
+      "path": "/seo/title",
+      "label": "Title tag",
+      "type": "string",
+      "required": true,
+      "maxLength": 70,
+      "lock": [
+        "title"
+      ],
+      "help": "Shown in search results and the browser tab. Carried verbatim from the migrated site."
+    },
+    {
+      "path": "/seo/description",
+      "label": "Meta description",
+      "type": "text",
+      "required": true,
+      "maxLength": 180,
+      "lock": [
+        "meta"
+      ]
+    },
+    {
+      "path": "/seo/image",
+      "label": "Social share card",
+      "type": "image",
+      "help": "1200x630 JPEG in public/images/og/"
+    },
+    {
+      "path": "/hero/eyebrow",
+      "label": "Hero eyebrow",
+      "type": "string",
+      "maxLength": 60,
+      "lock": [
+        "main"
+      ]
+    },
+    {
+      "path": "/hero/heading",
+      "label": "Headline (H1)",
+      "type": "string",
+      "required": true,
+      "maxLength": 90,
+      "lock": [
+        "h1"
+      ]
+    },
+    {
+      "path": "/hero/intro",
+      "label": "Hero introduction",
+      "type": "text",
+      "maxLength": 400,
+      "lock": [
+        "main"
+      ]
+    },
+    {
+      "path": "/hero/image",
+      "label": "Hero background photo",
+      "type": "image",
+      "slot": "hero"
+    },
+    {
+      "path": "/hero/imageAlt",
+      "label": "Hero photo description",
+      "type": "string",
+      "maxLength": 200
+    },
+    {
+      "path": "/cta/heading",
+      "label": "Closing heading",
+      "type": "string",
+      "maxLength": 90,
+      "lock": [
+        "main"
+      ]
+    },
+    {
+      "path": "/cta/text",
+      "label": "Closing text",
+      "type": "text",
+      "maxLength": 240,
+      "lock": [
+        "main"
+      ]
+    },
+    {
+      "path": "/cta/button",
+      "label": "Closing button",
+      "type": "string",
+      "maxLength": 40,
+      "lock": [
+        "main"
+      ]
+    }
+  ],
+  "checklist": [
+    "Every fact comes from the migrated site or client.json",
+    "No placeholder text",
+    "Titles and meta descriptions stay identical to the migrated site unless a person approves a change"
+  ]
+}

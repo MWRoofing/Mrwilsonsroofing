@@ -1,0 +1,131 @@
+{
+  "service": "Cedar Shake Roofing",
+  "seo": {
+    "title": "Cedar Shake Roofing in Jasper, GA | Mr. Wilson's Roofing",
+    "description": "Cedar shake roofing in Jasper, GA: real and synthetic shake installation, repair and restoration. Free inspection and an itemized written estimate.",
+    "image": "/images/og/cedar-shake-roofing.jpg"
+  },
+  "hero": {
+    "eyebrow": "Real & Synthetic Cedar Shake",
+    "heading": "Cedar Shake Roofing in Jasper, GA",
+    "image": "/images/projects/brick-home-brava-synthetic-cedar-shake-roof",
+    "imageAlt": "Brick home with a completed Brava synthetic cedar shake roof replacement",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need a cedar shake roof in Jasper, GA installed, repaired, or restored? Our crew installs and services real and synthetic cedar shake on homes and businesses across the North Georgia mountains. Every project starts with a free inspection and a written estimate. We typically respond to quote requests within 24 hours, so you get a clear scope and honest pricing fast."
+    ],
+    "points": [
+      "Real and synthetic cedar shake",
+      "Stainless steel fasteners and felt interlayment",
+      "Every line item in your written estimate",
+      "Maintenance visits to clear moss and debris"
+    ],
+    "image": "/images/projects/brick-home-dormers-completed-cedar-shake-roof",
+    "imageAlt": "Brick home with dormers and a completed cedar shake roof by Mr. Wilson's Roofing",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Install \u00b7 Repair \u00b7 Restore",
+    "heading": "Our Cedar Shake Roof Services",
+    "items": [
+      {
+        "slug": "cedar-shake-roof-installation",
+        "title": "Cedar Shake Roof Installation",
+        "paragraphs": [
+          "A new cedar roof starts with a full tear-off and a deck inspection. We replace soft or rotted sheathing. Then we install underlayment, felt interlayment between courses, and stainless steel fasteners.",
+          "You can choose real cedar or synthetic cedar shake. Synthetic shake gives the same rustic look with less upkeep. Cost depends on roof size, pitch, and material grade, and your free estimate lists each line item."
+        ],
+        "image": "/images/projects/aerial-brick-home-dormers-synthetic-shake-roof",
+        "alt": "Aerial view of a brick home with dormers during a synthetic shake roof replacement",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "cedar-shake-roof-repair",
+        "title": "Cedar Shake Roof Repair",
+        "paragraphs": [
+          "Most cedar repairs involve split, cupped, or missing shakes and worn flashing at valleys, chimneys, and skylights. We replace damaged shakes one at a time and match width and color as closely as possible. Early repairs keep water out of the roof deck and stop small leaks from becoming rot.",
+          "After hail or high winds, we inspect and photograph the damage. We meet your insurance adjuster on site and complete the repair once the claim is approved."
+        ],
+        "image": "/images/projects/before-weathered-cedar-shake-roof-brick-home",
+        "alt": "Before: heavily weathered cedar shake roof on a brick home in a wooded North Georgia neighborhood",
+        "href": "/services/roof-repair/",
+        "linkText": "Our roof repair service"
+      },
+      {
+        "slug": "cedar-shake-roof-restoration",
+        "title": "Cedar Shake Roof Restoration & Maintenance",
+        "paragraphs": [
+          "Cedar roofs in the mountains stay damp under hardwood and pine shade. That moisture feeds moss, lichen, and rot. Our maintenance visits clear needles and leaves from keyways and valleys, remove growth with low-pressure cleaning, and replace failed shakes.",
+          "We can then apply a preservative treatment to slow weathering. Routine care helps a cedar shake roof reach its full service life, which often runs 30 years or more."
+        ],
+        "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+        "alt": "Brava synthetic cedar shake roof replacement on a brick home in North Georgia after storm damage",
+        "href": "/services/roof-inspection/",
+        "linkText": "Our roof inspection service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "award",
+        "title": "Experience you can check",
+        "text": "Our team brings more than 30 years of construction experience. We are licensed and insured, and more than 500 Georgia homeowners trust us with their roofs."
+      },
+      {
+        "icon": "chat",
+        "title": "Honest material advice",
+        "text": "We install both real and synthetic cedar shake, so we have no reason to push one over the other. If your lot sits under heavy shade, we explain how that affects real cedar and when synthetic shake makes more sense."
+      },
+      {
+        "icon": "file",
+        "title": "No-pressure process",
+        "text": "Your quote shows materials, labor, and any deck repairs before work starts, so you know the full cost up front. We also serve commercial properties with the same clear, written scope."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Cedar Shake Roofs",
+    "items": [
+      {
+        "q": "What is the average lifespan of a cedar shake roof?",
+        "a": "A well-maintained cedar shake roof typically lasts 30 years or more. Routine maintenance\u2014clearing debris, removing moss and lichen, and replacing failed shakes\u2014helps extend the roof's service life and protect against water damage."
+      },
+      {
+        "q": "How much does it cost to install a cedar shake roof?",
+        "a": "Cedar shake roof installation cost depends on roof size, pitch, and material grade. You can choose real Western red cedar or synthetic cedar shake, which offers the same rustic look with less maintenance. A free written estimate breaks down all materials, labor, and deck repairs."
+      },
+      {
+        "q": "What's the difference between real and synthetic cedar shake?",
+        "a": "Real Western red cedar offers authentic aesthetics but requires more maintenance in shaded, damp areas. Synthetic cedar shake provides the same rustic appearance with significantly less upkeep, making it ideal for wooded lots where moisture feeds moss and rot."
+      },
+      {
+        "q": "Can a cedar shake roof be repaired, or does it need replacement?",
+        "a": "Most cedar shake roof damage can be repaired. Common issues include split, cupped, or missing shakes and worn flashing. Early repairs prevent leaks from becoming structural rot. A professional inspection determines whether repair or full replacement is best."
+      },
+      {
+        "q": "Why does moss and lichen grow on cedar shake roofs?",
+        "a": "Cedar roofs in shaded, mountainous areas stay damp under tree coverage, creating ideal conditions for moss, lichen, and rot. Regular low-pressure cleaning and maintenance visits remove growth and debris, slowing weathering and protecting the cedar shake roof structure."
+      },
+      {
+        "q": "Is cedar shake roof restoration necessary for older roofs?",
+        "a": "Yes, restoration and maintenance help older cedar shake roofs reach their full lifespan. Services include clearing debris, removing moss and lichen, replacing failed shakes, and applying preservative treatments to slow weathering and prevent costly water damage."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Get a Free Cedar Shake Roof Estimate",
+    "text": "Your quote shows materials, labor and any deck repairs before work starts. We typically respond to quote requests within 24 hours.",
+    "button": "Request a Free Estimate"
+  },
+  "url": "/services/cedar-shake-roofing/"
+}

@@ -1,0 +1,155 @@
+{
+  "seo": {
+    "title": "Roofing Project Gallery | Before & After Roof Replacements",
+    "description": "Our roofing project gallery: before-and-after photos of roof replacements, standing seam metal roofs, cedar shake and storm damage restorations across North GA.",
+    "image": "/images/og/portfolio.jpg"
+  },
+  "hero": {
+    "eyebrow": "Our Work",
+    "heading": "Before & After<br />Transformations",
+    "intro": "Every project tells a story. Browse our roofing project gallery to see the quality and craftsmanship we bring to every roof across Jasper and North Georgia.",
+    "image": "/images/heroes/standing-seam-metal-roof-aerial",
+    "imageAlt": "Aerial view of a standing seam metal roof installed by Mr. Wilson's Roofing"
+  },
+  "pairs": {
+    "items": [
+      {
+        "cat": "Replacement",
+        "title": "Full Roof Replacement",
+        "text": "Complete tear-off and replacement with premium architectural shingles.",
+        "before": {
+          "image": "/images/projects/before-worn-shingle-roof-white-farmhouse",
+          "alt": "Before: worn, faded shingle roof on a white farmhouse with a wraparound porch in North Georgia"
+        },
+        "after": {
+          "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+          "alt": "After: new charcoal architectural shingle roof on a white farmhouse with a wraparound porch"
+        }
+      },
+      {
+        "cat": "Storm Damage",
+        "title": "Storm Damage Restoration",
+        "text": "Full storm damage assessment, insurance claim management, and complete roof restoration after hail damage. We replaced cedar shake with Brava synthetic cedar shake on this property.",
+        "before": {
+          "image": "/images/projects/before-weathered-cedar-shake-roof-brick-home",
+          "alt": "Before: heavily weathered cedar shake roof on a brick home in a wooded North Georgia neighborhood"
+        },
+        "after": {
+          "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+          "alt": "After: Brava synthetic cedar shake roof replacement on a brick home in North Georgia"
+        }
+      },
+      {
+        "cat": "Replacement",
+        "title": "Architectural Shingle Upgrade",
+        "text": "Upgraded from 3-tab to architectural shingles with enhanced ridge cap for a premium finish.",
+        "before": {
+          "image": "/images/projects/before-aging-gray-shingle-roof-stucco-home",
+          "alt": "Before: aging gray shingle roof on a large stucco home with multiple gables"
+        },
+        "after": {
+          "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+          "alt": "After: new architectural shingle roof on a large stucco home with multiple gables"
+        }
+      }
+    ]
+  },
+  "gallery": {
+    "categories": [
+      "Metal Roofs",
+      "Roof Replacement",
+      "Storm Damage",
+      "New Construction",
+      "Cedar Shake"
+    ],
+    "photos": [
+      {
+        "cat": "Metal Roofs",
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-mountain-lot",
+        "alt": "New construction home with a black standing seam metal roof on a wooded North Georgia mountain lot"
+      },
+      {
+        "cat": "Metal Roofs",
+        "image": "/images/projects/standing-seam-metal-roof-drone-view",
+        "alt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing"
+      },
+      {
+        "cat": "Metal Roofs",
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home"
+      },
+      {
+        "cat": "Metal Roofs",
+        "image": "/images/heroes/standing-seam-metal-roof-jasper-ga",
+        "alt": "Standing seam metal roof installed by a certified roofing contractor in Jasper, GA"
+      },
+      {
+        "cat": "Roof Replacement",
+        "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+        "alt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch"
+      },
+      {
+        "cat": "Roof Replacement",
+        "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+        "alt": "New architectural shingle roof on a large stucco home with multiple gables"
+      },
+      {
+        "cat": "Roof Replacement",
+        "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+        "alt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home"
+      },
+      {
+        "cat": "Storm Damage",
+        "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+        "alt": "Brava synthetic cedar shake roof replacement on a brick home in North Georgia after storm damage"
+      },
+      {
+        "cat": "Storm Damage",
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration"
+      },
+      {
+        "cat": "New Construction",
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+        "alt": "Roofing project gallery: new construction home with a black standing seam metal roof in Jasper, GA"
+      },
+      {
+        "cat": "New Construction",
+        "image": "/images/projects/aerial-large-new-construction-home-dark-architectural-shingles",
+        "alt": "Aerial view of a large new construction home with a new dark architectural shingle roof"
+      },
+      {
+        "cat": "New Construction",
+        "image": "/images/projects/new-construction-board-and-batten-farmhouse-shingle-roof",
+        "alt": "New construction board-and-batten farmhouse with a newly installed architectural shingle roof"
+      },
+      {
+        "cat": "New Construction",
+        "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+        "alt": "New construction home with steep gables and a freshly installed architectural shingle roof"
+      },
+      {
+        "cat": "New Construction",
+        "image": "/images/projects/white-farmhouse-new-roof-aerial-drone-still",
+        "alt": "Drone still of a white farmhouse with a new charcoal shingle roof and wraparound porch"
+      },
+      {
+        "cat": "Roof Replacement",
+        "image": "/images/heroes/white-ranch-home-charcoal-shingle-roof-aerial",
+        "alt": "Aerial view of a white ranch home with a new charcoal architectural shingle roof and wraparound porch",
+        "hero": true
+      },
+      {
+        "cat": "Cedar Shake",
+        "image": "/images/projects/brick-home-dormers-completed-cedar-shake-roof",
+        "alt": "Brick home with dormers and a completed cedar shake roof by Mr. Wilson's Roofing"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready for Your Transformation?",
+    "text": "Join hundreds of satisfied homeowners who trusted Mr. Wilson's Roofing to protect their most important investment.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/portfolio/"
+}

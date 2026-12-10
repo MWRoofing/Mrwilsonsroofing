@@ -1,0 +1,19 @@
+---
+// Post-submission landing page for the no-JS form path: Forminit's
+// "Redirect to" URL is https://mrwilsonsroofing.com/thank-you/. noindex and
+// excluded from the sitemap (astro.config.mjs).
+import Base from '../layouts/Base.astro';
+import ImageHero from '../components/ImageHero.astro';
+import client from '../data/client.json';
+import { svg } from '../lib/icons';
+---
+<Base image="/images/og/thank-you.jpg" title="Message Received | Mr. Wilson's Roofing" description="Thanks for reaching out to Mr. Wilson's Roofing. We'll be in touch shortly to schedule your free estimate." noindex>
+  <ImageHero inner image="/images/heroes/white-farmhouse-charcoal-shingle-roof" alt="New charcoal architectural shingle roof on a white farmhouse with a wraparound porch" eyebrow="Message Received" title="We're on it." minH="70vh">
+    <p class="sub">Thanks for reaching out. Our team will get back to you shortly to schedule your free, no-obligation estimate. Need us sooner? Give us a call.</p>
+    <div class="btn-row">
+      <a class="btn-g" href={`tel:${client.phone.e164}`}><Fragment set:html={svg('phone')} />Call {client.phone.display}</a>
+      <a class="btn-o light" href="/">Back to the homepage</a>
+      {client.reviewUrl && <a class="btn-o light" href={client.reviewUrl} target="_blank" rel="noopener">Review us on Google</a>}
+    </div>
+  </ImageHero>
+</Base>

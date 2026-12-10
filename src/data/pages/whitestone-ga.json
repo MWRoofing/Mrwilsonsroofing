@@ -1,0 +1,135 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Whitestone, GA",
+    "type": "Place"
+  },
+  "seo": {
+    "title": "Roofing Services in Whitestone, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Whitestone, GA: storm repairs, full replacements and standing-seam metal roofs. Free inspection and written estimate. Call (706) 406-6881.",
+    "image": "/images/og/whitestone-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections \u00b7 No Pressure to Sign",
+    "heading": "Roofing Services in Whitestone, GA",
+    "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+    "imageAlt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "A leak, missing shingles or an aging roof needs a clear answer fast. Mr. Wilson's Roofing provides roofing in Whitestone, GA for homeowners and business owners, from storm repairs to full replacements and standing-seam metal roofs. We're based just down the road in Jasper, and we usually respond to quote requests within 24 hours. Call for a free inspection, and you'll get a written estimate with no pressure to sign."
+    ],
+    "points": [
+      "Storm repairs to full replacements",
+      "Photos of what we find",
+      "Your options explained in plain terms",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+    "imageAlt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Whitestone, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle residential and commercial roofing across North Georgia. Every job starts with a free inspection, so you know what your roof needs before you spend money.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "paragraphs": [
+          "A full replacement makes sense when shingles are curling, granules are washing into the gutters or leaks keep coming back. We tear off the old roof down to the decking, replace any rotted wood and install new underlayment, flashing and ventilation. You can choose architectural asphalt shingles, real or synthetic cedar shake, or metal. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor.",
+          "For commercial buildings with flat or low-slope roofs, we install TPO membrane systems. TPO reflects heat and holds up well through hot Georgia summers."
+        ],
+        "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+        "alt": "New architectural shingle roof on a large stucco home with multiple gables",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "roof-repair-and-storm-damage",
+        "title": "Roof Repair and Storm Damage",
+        "paragraphs": [
+          "Mountain storms in this part of North Georgia bring hail, high wind and falling limbs. We find the source of the leak, fix the damaged area and check the surrounding flashing, so the problem doesn't move to a new spot. Small repairs often add years to a roof that still has life left.",
+          "After a storm, we help you through the insurance process. We inspect and photograph hail and wind damage, meet your adjuster on site and complete the repair or replacement once the claim is approved."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/roof-repair/",
+        "linkText": "Our roof repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal is a strong choice for wooded lots and mountain homes because it sheds leaves, snow and rain well. Our crew runs its own roll-forming machine and makes custom-length panels on site. That means a cleaner fit and fewer seams that can leak. Panels come in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel metal for barns, shops and outbuildings."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "award",
+        "title": "Local and experienced",
+        "text": "Mr. Wilson's Roofing is licensed and insured, and our team brings more than 30 years of construction experience. More than 500 Georgia homeowners have trusted us with their roofs."
+      },
+      {
+        "icon": "chat",
+        "title": "Straight answers, no pressure",
+        "text": "Our inspections and estimates are free. We show you photos of what we find and explain your options in plain terms, whether that's a repair or a replacement."
+      },
+      {
+        "icon": "shield",
+        "title": "Warranties and financing",
+        "text": "Qualifying shingle systems include up to 50-year material and 15-year labor warranties, and new construction roof warranties transfer to the homeowner. Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Whitestone, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing provide in Whitestone, GA?",
+        "a": "Mr. Wilson's Roofing offers roof replacement, repairs, storm damage restoration, and standing-seam metal roofing for residential and commercial properties in Whitestone and North Georgia. All services start with a free inspection to determine your roof's needs."
+      },
+      {
+        "q": "How quickly can I get a roofing estimate in Whitestone?",
+        "a": "Mr. Wilson's Roofing typically responds to quote requests within 24 hours of your call or email. A free inspection is performed first, and you'll receive a written estimate with no pressure to proceed with work."
+      },
+      {
+        "q": "What types of roofing materials are available for replacement?",
+        "a": "Options include architectural asphalt shingles, real or synthetic cedar shake, standing-seam metal, and TPO membrane systems for flat roofs. Qualifying shingle systems come with warranties up to 50 years on materials and 15 years on labor."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing handle storm damage and insurance claims?",
+        "a": "Yes, Mr. Wilson's Roofing inspects and documents hail and wind damage, meets with your insurance adjuster on-site, and completes repairs or replacements after claim approval. This service helps Whitestone homeowners navigate the insurance process efficiently."
+      },
+      {
+        "q": "Why choose standing-seam metal roofing for a home in North Georgia?",
+        "a": "Standing-seam metal roofing is ideal for wooded areas because it sheds leaves, snow, and rain effectively. Mr. Wilson's custom on-site panel fabrication ensures a cleaner fit with fewer leak-prone seams, offering durability through Georgia's mountain weather."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing offer financing options for roof replacement?",
+        "a": "Yes, financing is available through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers. Contact Mr. Wilson's Roofing at (706) 406-6881 to discuss payment options for your roofing project."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Get a Clear Answer on Your Roof",
+    "text": "Call (706) 406-6881 for a free inspection and a written estimate, with no pressure to sign.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/whitestone-ga/"
+}

@@ -1,0 +1,109 @@
+---
+// ============================================================
+// Service page shell (/services/<slug>/ and /service-areas/<town>/): photo
+// hero with the H1 and both calls to action, the opening paragraph beside a
+// project photo, the service breakdown as cards, "why us" tiles on the navy
+// band, the FAQ, the towns we serve beside a map, and the closing CTA band. Each page file passes its own data
+// file:
+//
+//   <ServicePage page={page} />   (page = src/data/pages/<slug>.json)
+//
+// The Service node and the FAQPage are built from the same data the page
+// renders, and the Service @id is this page's own URL (§7). A service-area
+// page sets `area` so the Service names that town as its areaServed.
+// ============================================================
+import Base from '../layouts/Base.astro';
+import ImageHero from './ImageHero.astro';
+import ServiceCard from './ServiceCard.astro';
+import Feature from './Feature.astro';
+import Faq from './Faq.astro';
+import CtaBand from './CtaBand.astro';
+import ServiceAreas from './ServiceAreas.astro';
+import client from '../data/client.json';
+import { serviceNode, faqNode } from '../lib/schema';
+import { svg } from '../lib/icons';
+import { photo } from '../lib/images';
+
+interface Card { slug: string; title: string; paragraphs: string[]; image: string; alt: string; href?: string; linkText?: string }
+interface Props {
+  page: {
+    service: string;
+    area?: { name: string; type?: string };
+    seo: { title: string; description: string; image: string };
+    hero: { eyebrow: string; heading: string; image: string; imageAlt: string; primary_cta: string };
+    intro: { paragraphs: string[]; points: string[]; image: string; imageAlt: string; years: { value: string; label: string } };
+    services: { eyebrow: string; heading: string; intro?: string; items: Card[]; outro?: string; more: string };
+    why: { eyebrow: string; heading: string; intro?: string; items: { icon: string; title: string; text: string }[]; outro?: string };
+    faq: { heading: string; items: { q: string; a: string }[] };
+    cta: { heading: string; text: string; button: string };
+  };
+}
+const { page } = Astro.props;
+const { seo, hero, intro, services, why, faq, cta } = page;
+const schema = [serviceNode(page.service, seo.description, Astro.url.pathname, page.area), faqNode(faq.items)];
+const tel = `tel:${client.phone.e164}`;
+---
+<Base title={seo.title} description={seo.description} image={seo.image} heroImage={hero.image} schema={schema}>
+
+  <ImageHero inner image={hero.image} alt={hero.imageAlt} eyebrow={hero.eyebrow} title={hero.heading}>
+    <div class="btn-row">
+      <a class="btn-g" href="/contact/">{hero.primary_cta}<Fragment set:html={svg('arrow')} /></a>
+      <a class="btn-o light" href={tel}><Fragment set:html={svg('phone')} />Call {client.phone.display}</a>
+    </div>
+  </ImageHero>
+
+  {/* ===== OPENING ===== */}
+  <section><div class="wrap split">
+    <div class="s-photo">
+      <img {...photo(intro.image, '(max-width:960px) 100vw, 620px')} alt={intro.imageAlt} width="1200" height="900" loading="lazy" decoding="async" />
+      <div class="years"><b>{intro.years.value}</b><span>{intro.years.label}</span></div>
+    </div>
+    <div>
+      <div class="prose">
+        {intro.paragraphs.map((p) => <p>{p}</p>)}
+      </div>
+      <ul class="checks">
+        {intro.points.map((p) => <li><Fragment set:html={svg('check')} />{p}</li>)}
+      </ul>
+    </div>
+  </div></section>
+
+  {/* ===== THE SERVICE, SECTION BY SECTION ===== */}
+  <section class="lightband"><div class="wrap center">
+    <span class="eyebrow">{services.eyebrow}</span>
+    <h2 class="sec">{services.heading}</h2>
+    {services.intro && <p class="sub">{services.intro}</p>}
+    <div class="cards3" style="text-align:left">
+      {services.items.map((s) => (
+        <ServiceCard id={s.slug} title={s.title} copy={s.paragraphs} image={s.image} alt={s.alt} href={s.href} linkText={s.linkText}
+          sizes="(max-width:640px) 100vw, (max-width:1000px) 50vw, 450px" />
+      ))}
+    </div>
+    {services.outro && <p class="sub" style="margin-top:36px">{services.outro}</p>}
+    <div class="btn-row"><a class="btn-o" href="/services/">{services.more}</a></div>
+  </div></section>
+
+  {/* ===== WHY US ===== */}
+  <section class="on-dark"><div class="wrap center">
+    <span class="eyebrow">{why.eyebrow}</span>
+    <h2 class="sec">{why.heading}</h2>
+    {why.intro && <p class="sub">{why.intro}</p>}
+    <div class={why.items.length === 4 ? 'feats four' : 'feats'}>
+      {why.items.map((w) => <Feature icon={w.icon} title={w.title} text={w.text} />)}
+    </div>
+    {why.outro && <p class="sub" style="margin-top:36px">{why.outro}</p>}
+  </div></section>
+
+  {/* ===== FAQ ===== */}
+  <section><div class="wrap" style="max-width:960px">
+    <div class="center">
+      <h2 class="sec">{faq.heading}</h2>
+    </div>
+    <Faq items={faq.items} />
+  </div></section>
+
+  {/* ===== AREAS WE SERVE + MAP ===== */}
+  <ServiceAreas />
+
+  <CtaBand heading={cta.heading} text={cta.text} button={cta.button} />
+</Base>

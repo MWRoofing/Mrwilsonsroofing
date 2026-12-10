@@ -1,0 +1,15 @@
+---
+// FAQ accordion on native <details>: keyboard-accessible with no JavaScript.
+// The FAQPage schema is built from the same array by the page (faqNode), so
+// every question and answer in the markup is visible on the page verbatim.
+interface Props { items: { q: string; a: string }[] }
+const { items } = Astro.props;
+---
+<div class="faq">
+  {items.map((i) => (
+    <details>
+      <summary>{i.q}</summary>
+      <p>{i.a}</p>
+    </details>
+  ))}
+</div>

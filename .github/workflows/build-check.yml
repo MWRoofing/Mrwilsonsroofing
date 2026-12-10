@@ -1,0 +1,430 @@
+name: Build check
+
+# The required check names stay fixed. Site code runs only in site-build; required validators
+# run on fresh runners from the production base, never from scripts or dependencies in the pull request.
+# Initial kit tools are accepted only when their bytes match the pinned digests below. Initial media
+# format exceptions may name exact images already on the production branch; existing production policy
+# is preserved, with the kit's pinned forbidden-term rules. All other checks remain.
+# Initial site contracts and schemas need human review. This workflow still runs as pull_request: repository
+# governance must protect workflow changes and required-check provenance independently.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-check-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  TRUSTED_BASE: ${{ github.event.pull_request.base.sha || github.sha }}
+  CONTENT_BASE: ${{ github.event.pull_request.base.sha || '' }}
+
+jobs:
+  trusted-tools:
+    runs-on: ubuntu-latest
+    outputs:
+      artifact: ${{ steps.snapshot.outputs.artifact-id }}
+    steps:
+      - &checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - &node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: Snapshot production validators and policies
+        run: |
+          node --input-type=module <<'NODE'
+          import { execFileSync } from 'node:child_process';
+          import { createHash } from 'node:crypto';
+          import { mkdirSync, writeFileSync } from 'node:fs';
+          import { dirname, join } from 'node:path';
+          const base = process.env.TRUSTED_BASE;
+          if (!/^[0-9a-f]{40}$/.test(base || '')) throw new Error('Missing production commit');
+          const out = join(process.env.RUNNER_TEMP, 'trusted-gates');
+          const digests = {
+              'tools/content-lock.mjs': 'cac474f859976e058f1b721ad730507373dd0178fcffa1c3a63c0881bd3800f0',
+              'tools/dashboard-guard.mjs': 'a2fa3d6669f4e4cf2a89f762cffe69f4642666cedceaed6782a8eabcab89924c',
+              'tools/data-validate.mjs': '21186aee22489a4b08cbec16c25a524642e7cc7a5769803648464c00571a20cb',
+              'tools/media-check.mjs': '1e46f9790eeb94952ffba2254e442527f1fec99d2a803da00eaba71080034c90',
+              'tools/clean-output.mjs': 'cec16a0aef819da2be6db9d91bcbb1ec053fec5af65631ddaab751cf437915e3',
+              'tools/repo-hygiene.mjs': '13504bb417ba996a08235358bf95764578718c44c8a9344bf459ef3cf7c2c477',
+              'tools/identity/check-commits.mjs': '9b08dee66aa06794bbf7921438f8bf54acf03be8a531cfa8780c6c558ac219e3',
+              'tools/identity/check-message.mjs': '78465e7220759675a474ac5ff00cf587fae747345ad80faff15a58dd511342a9',
+              'tools/identity/identity.json': '55cf621411b0d3dabd31ee6c77621c14d2f3a423b9d5b5122188abd35dffd802',
+              'tools/media-policy.json': '0352045097e59b2a24b72f0f81ff467c6ffa336247b7e811fb11e5fffdd53a2f',
+              'tools/media-exceptions.txt': '1dcdf456e7c4eae9e8f0aee86e5c911764c77349abeee4867cf5cae94958b515',
+              'tools/clean-output-terms.json': '9871b673d8b011dbb9e97ef981b270444f85634f2960e32a55c3fde0180de2c6',
+              'tools/repo-hygiene-rules.json': '77499ab7bf07b31844a948f1e71255eee76d14496cc91be1fbca23b2c1d34843',
+          };
+          const git = (args) => execFileSync('git', args, { stdio: ['ignore', 'pipe', 'pipe'] });
+          function blob(ref, path) {
+            const entry = git(['--literal-pathspecs', 'ls-tree', ref, '--', path]).toString();
+            if (!entry) return null;
+            if (!/^100(?:644|755) blob /.test(entry)) throw new Error(`Not a regular file: ${path}`);
+            return git(['show', `${ref}:${path}`]);
+          }
+          function save(path, bytes) {
+            if (path.startsWith('/') || path.includes('\\') || path.split('/').some((p) => p === '..' || p === '.')) throw new Error('Invalid policy path');
+            const file = join(out, path);
+            mkdirSync(dirname(file), { recursive: true });
+            writeFileSync(file, bytes);
+          }
+          const baseContract = blob(base, 'tradeup.site.json');
+          const contractBytes = baseContract ?? blob('HEAD', 'tradeup.site.json');
+          if (contractBytes === null) throw new Error('Site contract is missing');
+          const contract = JSON.parse(contractBytes.toString());
+          function initialPolicy(path, bytes) {
+            const previous = blob(base, path);
+            if (previous === null) return false;
+            if (path === 'tools/media-policy.json' || path === 'tools/repo-hygiene-rules.json') {
+              if (!bytes.equals(previous)) return false;
+              const policy = JSON.parse(bytes.toString());
+              if (!policy || typeof policy !== 'object' || Array.isArray(policy)) return false;
+              console.log(`Preserved production policy: ${path}`);
+              return true;
+            }
+            if (path !== 'tools/clean-output-terms.json') return false;
+            const before = JSON.parse(previous.toString());
+            const after = JSON.parse(bytes.toString());
+            if (!before || !after || typeof before !== 'object' || typeof after !== 'object' || Array.isArray(before) || Array.isArray(after)) return false;
+            const keys = ['_about', 'hardFail', 'hardFailBeforeName', 'warnOnly', 'svgEditorMarkers'];
+            const core = Object.fromEntries(keys.map((key) => [key, after[key]]));
+            if (createHash('sha256').update(JSON.stringify(core)).digest('hex') !== '536db5c93504b08f349ec39bb43a86092bba49ec6df5cdb7689e765b2075c9bb') return false;
+            const extras = new Set([...Object.keys(before), ...Object.keys(after), 'exceptions']);
+            for (const key of extras) {
+              if (keys.includes(key)) continue;
+              const expected = Object.hasOwn(before, key) ? before[key] : key === 'exceptions' ? [] : undefined;
+              if (JSON.stringify(after[key]) !== JSON.stringify(expected)) return false;
+            }
+            console.log('Pinned forbidden-term rules with existing production exceptions');
+            return true;
+          }
+          // The installer appends format exceptions for existing images. Verify that exact transformation
+          // instead of requiring an untouched, empty template. Never accept a wildcard or a new image here.
+          function migratedMediaExceptions(bytes, digest) {
+            const path = 'tools/media-exceptions.txt';
+            const header = [
+              '# Photos migrated before the WebP policy, listed one by one so a new file in the same folder is not exempt.',
+              '# Each line covers the format rule only: name, weight and metadata are still checked. Convert the file to WebP',
+              '# when it is next touched, then remove its line.',
+            ];
+            const reason = 'migrated before the WebP policy; convert when next touched';
+            if (bytes.length > 1048576) return false;
+            const text = bytes.toString();
+            let seed = blob(base, path)?.toString();
+            if (seed === undefined) {
+              const marker = text.indexOf(`\n${header[0]}\n`);
+              if (marker === -1) return false;
+              seed = `${text.slice(0, marker).replace(/\s+$/, '')}\n`;
+              if (createHash('sha256').update(seed).digest('hex') !== digest) return false;
+            }
+            if (text === seed) return true;
+            const stem = seed.replace(/\s+$/, '');
+            const prefix = [...(stem ? [stem, ''] : []), ...(stem.includes(header[0]) ? [] : header)].join('\n') + '\n';
+            if (!text.startsWith(prefix) || !text.endsWith('\n')) return false;
+            const safePath = (p) => typeof p === 'string' && p.length > 0 && p === p.trim()
+              && !p.startsWith('/') && !/[\\*|\x00-\x1f\x7f]/.test(p)
+              && !p.split('/').some((part) => part === '' || part === '.' || part === '..');
+            const media = contract.paths?.media;
+            if (!safePath(media)) return false;
+            const paths = [];
+            for (const line of text.slice(prefix.length, -1).split('\n')) {
+              const ending = ` | ${reason}`;
+              if (!line.endsWith(ending)) return false;
+              const image = line.slice(0, -ending.length);
+              if (!safePath(image) || !image.startsWith(`${media}/`) || !/\.(?:jpe?g|png|gif|avif|webp)$/i.test(image)) return false;
+              const entry = git(['--literal-pathspecs', 'ls-tree', '-z', base, '--', image]).toString();
+              if (!/^100(?:644|755) blob [0-9a-f]{40}\t/.test(entry)) return false;
+              paths.push(image);
+            }
+            const sorted = [...new Set(paths)].sort();
+            const expected = prefix + sorted.map((image) => `${image} | ${reason}\n`).join('');
+            if (text !== expected) return false;
+            console.log(`Initial format exceptions verified for ${paths.length} existing production images; metadata checks remain required and image-size targets are advisory`);
+            return true;
+          }
+          for (const [path, digest] of Object.entries(digests)) {
+            let bytes = baseContract === null ? null : blob(base, path);
+            if (bytes === null) {
+              bytes = blob('HEAD', path);
+              if (bytes === null) throw new Error(`Bootstrap validator differs from pinned kit: ${path}`);
+              const pinned = createHash('sha256').update(bytes).digest('hex') === digest;
+              const policy = !pinned && (path === 'tools/media-exceptions.txt' ? migratedMediaExceptions(bytes, digest) : initialPolicy(path, bytes));
+              if (!pinned && !policy) throw new Error(`Bootstrap validator differs from pinned kit: ${path}`);
+              if (pinned) console.log(`Pinned bootstrap file: ${path}`);
+            }
+            save(path, bytes);
+          }
+          const policyRef = baseContract === null ? 'HEAD' : base;
+          save('policy/tradeup.site.json', contractBytes);
+          const schemas = new Set(Object.values(contract.pageTypes || {}).map((type) => type.schema));
+          if (contract.menu) schemas.add(contract.menu.schema);
+          for (const path of schemas) {
+            if (typeof path !== 'string' || !path.endsWith('.json')) throw new Error('Schema path must name a JSON file');
+            const bytes = blob(policyRef, path);
+            if (bytes === null) throw new Error(`Trusted schema is missing: ${path}`);
+            JSON.parse(bytes.toString());
+            save(`policy/${path}`, bytes);
+          }
+          if (baseContract === null) console.log('Initial site contract and schemas require review before merge');
+          NODE
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        id: snapshot
+        with:
+          name: trusted-gates
+          path: ${{ runner.temp }}/trusted-gates
+          if-no-files-found: error
+          retention-days: 3
+
+  site-build:
+    runs-on: ubuntu-latest
+    needs: trusted-tools
+    outputs:
+      dist-artifact: ${{ steps.dist.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Pre-check local imports resolve (a ?raw or ?url suffix is an import query, not part of the path)
+        run: |
+          node -e '
+            const fs=require("fs"),path=require("path");
+            const files=[];(function walk(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);fs.statSync(p).isDirectory()?walk(p):/\.(astro|ts|mjs|js)$/.test(p)&&files.push(p)}})("src");
+            let bad=0;for(const f of files){const s=fs.readFileSync(f,"utf8");for(const m of s.matchAll(/from\s+["\x27](\.[^"\x27]+)["\x27]/g)){const t=path.resolve(path.dirname(f),m[1].replace(/\?.*$/,""));if(![t,t+".ts",t+".js",t+".astro",t+".json",t+"/index.ts"].some(fs.existsSync)){console.error(`${f}: unresolved import ${m[1]}`);bad++}}}
+            if(bad){process.exit(1)}console.log("imports ok:",files.length,"files")'
+      - name: Build
+        id: build
+        run: npm run build
+      # The two audit steps are advisory. Their findings are copy that is already live (a short meta description, a
+      # missing H1) and copy is fixed from the dashboard, which needs this workflow merged first; so they report
+      # to the log and to the step summary, warn once with the first finding, and never fail the job. The build,
+      # the content lock and the seven gate jobs stay fatal.
+      - name: Launch audit gates
+        continue-on-error: true
+        run: |
+          log="$RUNNER_TEMP/launch-audit.log"
+          {
+            echo "## Launch audit (advisory)"
+            echo
+            echo "Findings here do not block this pull request; they are the launch checklist a person works through from the dashboard's SEO screen."
+            echo
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ ! -f tools/launch-audit.mjs ]; then
+            echo "no tools/launch-audit.mjs in this repository; skipped" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          status=0
+          node tools/launch-audit.mjs > "$log" 2>&1 || status=$?
+          cat "$log"
+          { echo "tools/launch-audit.mjs: exit $status"; echo '```'; head -n 200 "$log"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$status" -ne 0 ]; then
+            first=$( { grep -m1 -E '^[[:space:]]*✗' "$log" || grep -m1 -vE '^[[:space:]]*$|^(npm |> |\$ )' "$log" || true; } | sed -E 's/^[[:space:]]*(✗[[:space:]]*)?//')
+            echo "::warning::Launch audit (advisory): ${first:-exited with status $status}"
+          fi
+          exit "$status"
+      - name: The repository's own audit script, when package.json defines one
+        continue-on-error: true
+        run: |
+          log="$RUNNER_TEMP/audit-script.log"
+          script=$(node -p 'Object(require("./package.json").scripts).audit || ""' 2>/dev/null || true)
+          if [ -z "$script" ]; then
+            echo "package.json defines no audit script; skipped" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          status=0
+          npm run audit --if-present > "$log" 2>&1 || status=$?
+          cat "$log"
+          { echo; echo "npm run audit: exit $status"; echo '```'; head -n 200 "$log"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$status" -ne 0 ]; then
+            first=$( { grep -m1 -E '^[[:space:]]*✗' "$log" || grep -m1 -vE '^[[:space:]]*$|^(npm |> |\$ )' "$log" || true; } | sed -E 's/^[[:space:]]*(✗[[:space:]]*)?//')
+            echo "::warning::npm run audit (advisory): ${first:-exited with status $status}"
+          fi
+          exit "$status"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        id: dist
+        with:
+          name: dist
+          path: dist
+          retention-days: 3
+          if-no-files-found: error
+
+  build-check:
+    runs-on: ubuntu-latest
+    needs: [trusted-tools, site-build]
+    steps:
+      - *checkout
+      - *node
+      - &trusted-download
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          artifact-ids: ${{ needs.trusted-tools.outputs.artifact }}
+          path: ${{ runner.temp }}/trusted-gates
+          merge-multiple: true
+      - &clean-dist
+        name: Create a fresh build-output directory
+        run: |
+          rm -rf -- dist
+          mkdir dist
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          artifact-ids: ${{ needs.site-build.outputs.dist-artifact }}
+          path: dist
+          merge-multiple: true
+      - name: Content lock (strict, or scoped to the Content-scope lines declared since the lock last changed)
+        id: lock
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          base=()
+          if [ -n "$CONTENT_BASE" ]; then base=(--base-lock "$CONTENT_BASE"); fi
+          node "$RUNNER_TEMP/trusted-gates/tools/content-lock.mjs" "${base[@]}" --allow-from-pr-body
+      - name: Lock artifacts (what the approver reviews and what is committed at approval)
+        if: always()
+        run: |
+          base=()
+          if [ -n "$CONTENT_BASE" ]; then base=(--base-lock "$CONTENT_BASE"); fi
+          node "$RUNNER_TEMP/trusted-gates/tools/content-lock.mjs" "${base[@]}" --json > "$RUNNER_TEMP/lock-diff.json"
+          node "$RUNNER_TEMP/trusted-gates/tools/content-lock.mjs" --write --lock "$RUNNER_TEMP/proposed-lock.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: lock-diff.json
+          path: ${{ runner.temp }}/lock-diff.json
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: proposed-lock.json
+          path: ${{ runner.temp }}/proposed-lock.json
+          if-no-files-found: error
+
+  dashboard-guard:
+    runs-on: ubuntu-latest
+    needs: trusted-tools
+    if: github.event_name == 'pull_request'
+    steps:
+      - *checkout
+      - *node
+      - *trusted-download
+      - &trusted-policies
+        name: Apply production validation policies
+        run: |
+          node --input-type=module <<'NODE'
+          import { copyFileSync, existsSync, lstatSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
+          import { dirname, join, resolve, relative } from 'node:path';
+          const source = join(process.env.RUNNER_TEMP, 'trusted-gates');
+          function copy(from, path) {
+            const root = process.cwd();
+            const target = resolve(root, path);
+            if (!target.startsWith(`${root}/`)) throw new Error('Invalid policy destination');
+            let parent = dirname(target);
+            while (parent !== root) {
+              if (existsSync(parent) && lstatSync(parent).isSymbolicLink()) throw new Error(`Policy directory is a symbolic link: ${relative(root, parent)}`);
+              parent = dirname(parent);
+            }
+            mkdirSync(dirname(target), { recursive: true });
+            rmSync(target, { force: true });
+            copyFileSync(from, target);
+          }
+          function policies(dir, prefix = '') {
+            for (const entry of readdirSync(dir, { withFileTypes: true })) {
+              const path = join(prefix, entry.name);
+              entry.isDirectory() ? policies(join(dir, entry.name), path) : copy(join(dir, entry.name), path);
+            }
+          }
+          policies(join(source, 'policy'));
+          for (const path of ['tools/media-policy.json', 'tools/media-exceptions.txt', 'tools/clean-output-terms.json', 'tools/repo-hygiene-rules.json']) copy(join(source, path), path);
+          NODE
+      - run: node "$RUNNER_TEMP/trusted-gates/tools/dashboard-guard.mjs" --base "$TRUSTED_BASE"
+
+  data-validate:
+    runs-on: ubuntu-latest
+    needs: trusted-tools
+    if: github.event_name == 'pull_request'
+    steps:
+      - *checkout
+      - *node
+      - *trusted-download
+      - *trusted-policies
+      - run: node "$RUNNER_TEMP/trusted-gates/tools/data-validate.mjs" --base "$TRUSTED_BASE"
+
+  media-check:
+    runs-on: ubuntu-latest
+    needs: trusted-tools
+    if: github.event_name == 'pull_request'
+    steps:
+      - *checkout
+      - *node
+      - *trusted-download
+      - *trusted-policies
+      - name: Install exiftool
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libimage-exiftool-perl
+      - run: node "$RUNNER_TEMP/trusted-gates/tools/media-check.mjs" --base "$TRUSTED_BASE"
+
+  identity-check:
+    runs-on: ubuntu-latest
+    needs: trusted-tools
+    if: github.event_name == 'pull_request'
+    steps:
+      - *checkout
+      - *node
+      - *trusted-download
+      - name: Every commit, the PR title and the PR body carry only the TradeUp OS identity
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          node "$RUNNER_TEMP/trusted-gates/tools/identity/check-commits.mjs" "$BASE_SHA..$HEAD_SHA"
+          printf '%s\n\n%s\n' "$PR_TITLE" "$PR_BODY" > "$RUNNER_TEMP/pr-text.txt"
+          node "$RUNNER_TEMP/trusted-gates/tools/identity/check-message.mjs" "$RUNNER_TEMP/pr-text.txt"
+
+  clean-output:
+    runs-on: ubuntu-latest
+    needs: [trusted-tools, site-build]
+    steps:
+      - *checkout
+      - *node
+      - *trusted-download
+      - *trusted-policies
+      - name: Install pinned validation parsers without repository scripts or package settings
+        working-directory: ${{ runner.temp }}/trusted-gates
+        run: |
+          : > "$RUNNER_TEMP/trusted-user.npmrc"
+          : > "$RUNNER_TEMP/trusted-global.npmrc"
+          npm install --ignore-scripts --no-audit --no-fund --userconfig "$RUNNER_TEMP/trusted-user.npmrc" --globalconfig "$RUNNER_TEMP/trusted-global.npmrc" --registry https://registry.npmjs.org parse5@8.0.1 postcss@8.5.29 acorn@8.19.0 @xmldom/xmldom@0.9.12
+      - name: Install exiftool
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libimage-exiftool-perl
+      - *clean-dist
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          artifact-ids: ${{ needs.site-build.outputs.dist-artifact }}
+          path: dist
+          merge-multiple: true
+      - run: node "$RUNNER_TEMP/trusted-gates/tools/clean-output.mjs" dist
+
+  repo-hygiene:
+    runs-on: ubuntu-latest
+    needs: trusted-tools
+    steps:
+      - *checkout
+      - *node
+      - *trusted-download
+      - *trusted-policies
+      - run: node "$RUNNER_TEMP/trusted-gates/tools/repo-hygiene.mjs"

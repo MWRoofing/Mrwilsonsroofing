@@ -1,0 +1,30 @@
+---
+// ============================================================
+// Before/after comparer. Both photos are real <img> elements with their own
+// alt text; a transparent range input over the frame drives the divider, so
+// it works with a mouse, a finger and the arrow keys. Each label lives inside
+// its photo's layer, so the divider clips the label along with the photo and
+// a label never floats over the other side. Without JavaScript the frame
+// shows the two photos split down the middle.
+// ============================================================
+import { photo } from '../lib/images';
+interface Img { image: string; alt: string }
+interface Props { before: Img; after: Img }
+const { before, after } = Astro.props;
+const src = (i: Img) => photo(i.image, '(max-width:1100px) 100vw, 450px');
+---
+<div class="ba" data-ba>
+  <div class="ba-before"><img {...src(before)} alt={before.alt} width="800" height="600" loading="lazy" decoding="async" /><span class="ba-tag ba-tag-b">Before</span></div>
+  <div class="ba-after"><img {...src(after)} alt={after.alt} width="800" height="600" loading="lazy" decoding="async" /><span class="ba-tag ba-tag-a">After</span></div>
+  <span class="ba-handle" aria-hidden="true"></span>
+  <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Slide to compare the before and after photos" data-ba-range />
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-ba]').forEach((box) => {
+    const range = box.querySelector<HTMLInputElement>('[data-ba-range]')!;
+    const sync = () => box.style.setProperty('--pos', `${range.value}%`);
+    range.addEventListener('input', sync);
+    sync();
+  });
+</script>

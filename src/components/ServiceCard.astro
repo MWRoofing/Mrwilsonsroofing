@@ -1,0 +1,25 @@
+---
+// One service: photo on top, title, copy (one paragraph or several), optional
+// checklist and link. The card is an <article>; the anchor id lets the footer
+// and the home page deep-link into /services/#slug. `sizes` defaults to the
+// four-up .cards4 grid; a .cards3 grid passes its own. Copy may carry an
+// inline [text](url) link (lib/cms.ts → links).
+import { photo } from '../lib/images';
+import { links } from '../lib/cms';
+interface Props { title: string; copy: string | string[]; image: string; alt: string; id?: string; items?: string[]; href?: string; linkText?: string; sizes?: string }
+const { title, copy, image, alt, id, items, href, linkText, sizes = '(max-width:640px) 100vw, (max-width:1180px) 50vw, 340px' } = Astro.props;
+const img = photo(image, sizes);
+---
+<article class="kard" id={id}>
+  <div class="k-img">
+    <img src={img.src} srcset={img.srcset} sizes={img.sizes} alt={alt} width="800" height="500" loading="lazy" decoding="async" />
+  </div>
+  <div class="k-body">
+    <h3>{title}</h3>
+    {[copy].flat().map((p) => <p set:html={links(p)} />)}
+    {items && items.length > 0 && (
+      <ul class="k-list">{items.map((i) => <li>{i}</li>)}</ul>
+    )}
+    {href && <a class="k-link" href={href}>{linkText || `Learn about ${title.toLowerCase()}`} →</a>}
+  </div>
+</article>

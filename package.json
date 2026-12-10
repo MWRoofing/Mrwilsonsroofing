@@ -1,0 +1,27 @@
+{
+  "name": "mrwilsonroofing",
+  "type": "module",
+  "version": "1.0.0",
+  "author": "TradeUp OS",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node tools/postbuild.mjs && node tools/tradeup-postbuild.mjs",
+    "preview": "astro preview",
+    "gates": "node tools/dashboard-guard.mjs && node tools/data-validate.mjs --all && node tools/media-check.mjs --all && node tools/repo-hygiene.mjs && node tools/preview-headers.mjs --self-test",
+    "audit": "node tools/launch-audit.mjs",
+    "lock": "node tools/content-lock.mjs",
+    "lock:write": "node tools/content-lock.mjs --write",
+    "clean-output": "node tools/clean-output.mjs dist"
+  },
+  "dependencies": {
+    "astro": "^5.0.0",
+    "@astrojs/sitemap": "^3.0.0"
+  },
+  "devDependencies": {
+    "parse5": "8.0.1",
+    "postcss": "8.5.29",
+    "acorn": "8.19.0",
+    "@xmldom/xmldom": "0.9.12"
+  }
+}

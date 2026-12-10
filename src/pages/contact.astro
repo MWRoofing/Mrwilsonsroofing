@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import ImageHero from '../components/ImageHero.astro';
+import ContactForm from '../components/ContactForm.astro';
+import ContactPanel from '../components/ContactPanel.astro';
+import page from '../data/pages/contact.json';
+const { seo, hero, panel, form } = page;
+---
+<Base title={seo.title} description={seo.description} image={seo.image} heroImage={hero.image}>
+
+  <ImageHero inner image={hero.image} alt={hero.imageAlt} eyebrow={hero.eyebrow} title={hero.heading}>
+    <p class="sub">{hero.intro}</p>
+  </ImageHero>
+
+  <section><div class="wrap">
+    <div class="contact-grid" style="margin-top:0">
+      <div>
+        <ContactPanel eyebrow={panel.eyebrow} heading={panel.heading} text={panel.text} level={2} />
+      </div>
+      <div class="fpanel">
+        <h2>{form.heading}</h2>
+        <ContactForm button={form.button} messageLabel={form.messageLabel} messagePlaceholder={form.messagePlaceholder} />
+        <p class="f-note">{form.note}</p>
+      </div>
+    </div>
+  </div></section>
+</Base>

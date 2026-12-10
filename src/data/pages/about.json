@@ -1,0 +1,98 @@
+{
+  "seo": {
+    "title": "About Our Roofing Company in Jasper, GA | Mr. Wilson's",
+    "description": "Mr. Wilson's Roofing is a roofing company in Jasper, GA with 30+ years of experience. Built on craftsmanship, integrity and proven performance across North Georgia.",
+    "image": "/images/og/about.jpg"
+  },
+  "hero": {
+    "eyebrow": "Our Story",
+    "heading": "Driven by Excellence.",
+    "intro": "Three decades of roofing expertise",
+    "image": "/images/heroes/new-construction-board-and-batten-farmhouse",
+    "imageAlt": "New construction board-and-batten farmhouse with a newly installed architectural shingle roof"
+  },
+  "founder": {
+    "eyebrow": "Meet Our Founder",
+    "heading": "The Man Behind the Mission",
+    "paragraphs": [
+      "Mr. Wilson's Roofing is a roofing company in Jasper, GA, built on more than three decades of craftsmanship, integrity, and proven performance. Our owner, David, founded Southern Residential Installations and led its growth into a highly respected company before its acquisition by TopBuild in 2022.",
+      "Retaining the roofing division, he re-established it as Mr. Wilson's Roofing, bringing the same leadership, expertise, and commitment to excellence under a more focused vision.",
+      "Today, we specialize in delivering high-quality roofing systems with an emphasis on precision, durability, and long-term value. Every project is executed with meticulous attention to detail, reflecting our confidence in both our process and our people."
+    ],
+    "quote": "At Mr. Wilson's Roofing, we don't just install roofs. We deliver lasting protection, elevated standards, and peace of mind.",
+    "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    },
+    "warranties": [
+      {
+        "title": "Extended Coverage\u00ae Warranty",
+        "lines": [
+          "15 year labor warranty",
+          "50 year material warranty"
+        ]
+      },
+      {
+        "title": "Standard Coverage\u00ae Warranty",
+        "lines": [
+          "10 year labor warranty",
+          "30 year material warranty"
+        ]
+      }
+    ]
+  },
+  "values": {
+    "eyebrow": "What Guides Us",
+    "heading": "Our Core Values",
+    "items": [
+      {
+        "icon": "shield",
+        "title": "Integrity First",
+        "text": "We operate with complete transparency: honest assessments, fair pricing, and no shortcuts on any job."
+      },
+      {
+        "icon": "hammer",
+        "title": "Proven Craftsmanship",
+        "text": "Three decades of hands-on experience means every installation meets the highest standard of quality."
+      },
+      {
+        "icon": "heart",
+        "title": "Client-Centered",
+        "text": "Your satisfaction and long-term protection are at the core of every decision we make on your project."
+      }
+    ]
+  },
+  "warranty": {
+    "eyebrow": "Peace of Mind",
+    "heading": "Our Warranty Commitment",
+    "intro": "Your selected roofing system determines which manufacturer warranty applies. Our team will guide you through each option to ensure the best fit for your property.",
+    "items": [
+      {
+        "icon": "award",
+        "title": "Extended Coverage\u00ae",
+        "sub": "15-Year workmanship warranty",
+        "text": "Premium protection from one of the most trusted names in roofing."
+      },
+      {
+        "icon": "badge",
+        "title": "Standard Coverage\u00ae",
+        "sub": "10-Year workmanship warranty",
+        "text": "Superior material warranty backed by decades of manufacturing excellence."
+      },
+      {
+        "icon": "shield",
+        "title": "Certified & Proven",
+        "sub": "Workmanship warranty",
+        "text": "Backed by a manufacturer-backed workmanship warranty"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Work With Us?",
+    "text": "Experience the difference that 30+ years of expertise makes. Contact us for your free estimate today.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/about/"
+}

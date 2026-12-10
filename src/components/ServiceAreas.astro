@@ -1,0 +1,54 @@
+---
+// ============================================================
+// Areas we serve, 50/50: every town in client.json → serviceAreas (in that
+// order) on one side, a map of the address the footer shows on the other.
+// A town with its own page (serviceAreas[].page) links there by its name; the
+// rest are listed as plain text. Entries marked "listed": false (the home
+// city, the region) stay in the schema's areaServed but not in this list.
+// Both halves read client.json, so a new town page or a changed address lands
+// here, in the footer and in the schema at once. On a town's own page that
+// town is marked aria-current.
+// The map is Google's keyless embed (frame-src www.google.com is already in
+// public/_headers), zoomed out to show the region around the office and
+// lazy-loaded so nothing is fetched until it nears view.
+// ============================================================
+import client from '../data/client.json';
+import { svg } from '../lib/icons';
+interface Props { eyebrow?: string; heading?: string; text?: string; band?: boolean }
+const {
+  eyebrow = 'Areas We Serve',
+  heading = 'Roofing Across North Georgia',
+  text = 'From our office in Jasper, our crew works on homes and businesses throughout North Georgia. Find your town below; the linked towns have their own page.',
+  band = true,
+} = Astro.props;
+const path = Astro.url.pathname;
+// Every entry is in Georgia and the heading says so, so the list shows the bare town name.
+const towns = client.serviceAreas.filter((a: any) => a.listed !== false).map((a: any) => ({ ...a, label: a.name.replace(/, GA$/, '') }));
+const address = `${client.address.street}, ${client.address.city}, ${client.address.region} ${client.address.zip}`;
+const q = encodeURIComponent(address);
+---
+<section class={band ? 'lightband' : undefined} id="service-areas"><div class="wrap split even areas-split">
+  <div>
+    <span class="eyebrow">{eyebrow}</span>
+    <h2 class="sec">{heading}</h2>
+    <p class="sub">{text}</p>
+    <ul class="areas">
+      {towns.map((a: any) => a.page ? (
+        <li><a href={a.page} aria-current={path === a.page ? 'page' : undefined}><Fragment set:html={svg('pin')} />{a.label}</a></li>
+      ) : (
+        <li><span><Fragment set:html={svg('pin')} />{a.label}</span></li>
+      ))}
+    </ul>
+  </div>
+  <div class="map-col">
+    <div class="map-frame">
+      <iframe src={`https://www.google.com/maps?q=${q}&z=9&output=embed`} title={`Map of the North Georgia area around ${client.displayName} at ${address}`}
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+    <p class="map-addr">
+      <Fragment set:html={svg('pin')} />
+      <span>{client.address.street}, {client.address.city}, {client.address.region} {client.address.zip}</span>
+      <a href={`https://www.google.com/maps/dir/?api=1&destination=${q}`} target="_blank" rel="noopener">Get directions →</a>
+    </p>
+  </div>
+</div></section>

@@ -1,0 +1,137 @@
+{
+  "service": "Metal Roofing",
+  "area": {
+    "name": "Dawsonville, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Metal Roofing in Dawsonville, GA | Mr. Wilson's Roofing",
+    "description": "Metal roofing in Dawsonville, GA: standing-seam panels roll-formed on your property, plus R-Panel and D-Panel. Free inspection. Call (706) 406-6881.",
+    "image": "/images/og/dawsonville-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Panels Roll-Formed On Your Property",
+    "heading": "Metal Roofing in Dawsonville, GA",
+    "image": "/images/heroes/standing-seam-metal-roof-aerial",
+    "imageAlt": "Aerial view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing installs, replaces, and repairs metal roofing in Dawsonville, GA for homeowners and business owners. We roll-form standing-seam panels on site, so each panel runs the full length of your roof with no splices. You call, we inspect for free, and you get a written quote, usually within 24 hours. Our crew has worked on mountain cabins near Amicalola Falls and on shops along GA-400, so we know how North Georgia weather treats a roof."
+    ],
+    "points": [
+      "Full-length panels with no end laps",
+      "24- and 26-gauge steel with a Kynar PVDF finish",
+      "Fasteners hidden under the seams",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/heroes/standing-seam-metal-roof-jasper-ga",
+    "imageAlt": "White farmhouse with a silver standing seam metal roof and a wraparound porch in Jasper, GA",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Dawsonville, GA",
+    "heading": "Our Metal Roofing Services",
+    "intro": "We install three metal panel systems: standing seam, R-Panel, and D-Panel. Each system uses 24- or 26-gauge steel with a Kynar PVDF finish. This finish resists fading, chalking, and weathering under strong Georgia sun. We help you choose the system that fits your building, your budget, and your roof pitch.",
+    "items": [
+      {
+        "slug": "standing-seam-installation",
+        "title": "Standing-Seam Metal Roof Installation",
+        "paragraphs": [
+          "Standing seam is our most requested metal roof for homes. The panels lock together with raised seams, and concealed fasteners sit under the seams instead of through the face of the panel. Fewer exposed screws means fewer leak points over time.",
+          "We run our own roll-forming machine and cut custom-length panels on your property. A 40-foot roof run gets one 40-foot panel, not two shorter pieces lapped together."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      },
+      {
+        "slug": "metal-roof-replacement",
+        "title": "Metal Roof Replacement",
+        "paragraphs": [
+          "Old exposed-fastener roofs often leak once the rubber washers on the screws dry out and crack. We replace worn metal roofs and convert shingle roofs to metal. Every replacement starts with a full deck inspection. We replace soft or rotted decking before new panels go on.",
+          "For barns, workshops, and commercial buildings, R-Panel and D-Panel give strong coverage at a lower cost per square foot. For flat and low-slope commercial roofs, we also install TPO membrane systems. Qualified buyers can use financing through Hearth, with promotional rates as low as 0% APR for up to 24 months."
+        ],
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+        "alt": "New construction home with a black standing seam metal roof in Jasper, GA",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "Spring storms in Dawson County bring hail, high wind, and falling limbs from tall pines. Wind can lift panel edges and trim, and hail can dent panels or crack skylights and vents. We inspect the roof, photograph every damaged area, and write up the findings.",
+          "We meet your insurance adjuster on site and walk the roof with them. Once the claim is approved, we handle the repair or full replacement. You deal with one contractor from the first inspection to the final cleanup."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      }
+    ],
+    "more": "See All Roofing Services",
+    "outro": "Not sure if you need repair or replacement? Call us. We will tell you what the roof actually needs, even if the answer is a small repair."
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "We make the panels on site",
+        "text": "Our in-house roll-former produces exact-length panels for your roof. This gives a cleaner fit, fewer seams, and no waiting on factory panel orders."
+      },
+      {
+        "icon": "hammer",
+        "title": "We bring real experience",
+        "text": "Our team has more than 30 years in the construction industry. We are licensed and insured, and more than 500 Georgia homeowners have trusted us with their roofs. We install metal, architectural shingles, and real and synthetic cedar shake, so we recommend metal only when it fits your home."
+      },
+      {
+        "icon": "chat",
+        "title": "We give straight answers, fast",
+        "text": "Inspections and estimates are free. We usually respond to quote requests within 24 hours. You get a clear written quote with the panel type, gauge, and finish listed, and there is no pressure to sign on the spot."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Metal Roofing in Dawsonville, GA",
+    "items": [
+      {
+        "q": "What is standing-seam metal roofing and why is it popular in Dawsonville, GA?",
+        "a": "Standing-seam metal roofing features panels that lock together with raised seams and concealed fasteners underneath, reducing leak points. It's popular in Dawsonville because Mr. Wilson's Roofing roll-forms custom-length panels on-site with no splices, ensuring a cleaner fit. These roofs typically last 40\u201370 years, making them ideal for North Georgia's weather."
+      },
+      {
+        "q": "How long does a metal roof last compared to asphalt shingles?",
+        "a": "A quality metal roof lasts 40\u201370 years, roughly two to three times longer than a typical asphalt shingle roof. This longevity makes metal roofing a cost-effective investment for Dawsonville homeowners, especially in areas exposed to mountain weather and strong Georgia sun."
+      },
+      {
+        "q": "Can Mr. Wilson's Roofing help with storm damage claims and hail damage repairs?",
+        "a": "Yes. Mr. Wilson's Roofing inspects storm-damaged roofs, photographs all damage, and meets your insurance adjuster on-site. They walk the roof together, and once approved, handle the full repair or replacement, so you work with one contractor from start to finish."
+      },
+      {
+        "q": "What metal roofing panel systems does Mr. Wilson's Roofing install?",
+        "a": "Mr. Wilson's Roofing installs three systems: standing-seam, R-Panel, and D-Panel. All use 24- or 26-gauge steel with Kynar PVDF finish for fade and weather resistance. Standing-seam suits homes, while R-Panel and D-Panel work well for barns and commercial buildings at lower cost."
+      },
+      {
+        "q": "How do I schedule a free metal roof inspection in Dawsonville, GA?",
+        "a": "Call Mr. Wilson's Roofing at (706) 406-6881 to book a free inspection. The team measures your roof, checks the decking, discusses panel and color options, and delivers a written estimate, usually within 24 hours."
+      },
+      {
+        "q": "What areas near Dawsonville does Mr. Wilson's Roofing serve?",
+        "a": "Mr. Wilson's Roofing serves Dawsonville and all of Dawson County, including Big Canoe, Amicalola Falls, and areas along GA-400. From their Jasper office, they also cover Dahlonega, Marble Hill, Cumming, and surrounding North Georgia communities."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Book a Free Metal Roof Inspection",
+    "text": "Call (706) 406-6881. We typically respond to quote requests within 24 hours, with a written estimate and clear pricing.",
+    "button": "Request a Free Inspection"
+  },
+  "url": "/service-areas/dawsonville-ga/"
+}

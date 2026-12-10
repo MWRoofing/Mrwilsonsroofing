@@ -1,0 +1,29 @@
+---
+// ============================================================
+// Full-bleed photo hero with a black scrim at 0.70. The photo is a plain
+// <img> with fetchpriority="high" so it is the LCP element and starts
+// downloading from the HTML; Base.astro preloads the same file. Two widths
+// (1200 / 1920) so a phone never fetches the desktop file.
+//
+//   <ImageHero image="/images/heroes/name" alt="…" title="…" eyebrow="…" />
+//
+// `image` is the path WITHOUT extension: the robot writes name.webp (1920)
+// and name-1200.webp. Pass `stars` to put the five stars before the eyebrow.
+// ============================================================
+import { hero } from '../lib/images';
+interface Props { image: string; alt: string; title: string; eyebrow?: string; stars?: boolean; minH?: string; inner?: boolean }
+const { image, alt, title, eyebrow, stars = false, minH, inner = false } = Astro.props;
+const img = hero(image);
+---
+<section class={inner ? 'phero' : 'hero'} style={minH ? `min-height:${minH}` : undefined}>
+  <img class="hero-img" src={img.src} srcset={img.srcset} sizes={img.sizes}
+       alt={alt} width="1920" height="1080" fetchpriority="high" decoding="async" />
+  <div class="shade"></div>
+  <div class={inner ? 'wrap in' : 'wrap in center'}>
+    {eyebrow && (
+      <span class="eyebrow">{stars && <span class="stars" aria-label="Five stars">★★★★★</span>}{stars && ' '}{eyebrow}</span>
+    )}
+    <h1 class="pg" set:html={title} />
+    <slot />
+  </div>
+</section>

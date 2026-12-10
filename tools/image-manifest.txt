@@ -1,0 +1,41 @@
+# TradeUp OS image manifest for mrwilsonsroofing.com (playbook §14)
+# Format:  source URL | destination path in repo
+# The "Fetch images" workflow downloads anything on this list that is not already in the repo
+# (a .webp with the same basename counts as present), converts it to WebP at display size with
+# tools/optimize-images.mjs (sizes in tools/image-sizes.json), makes the social cards, then commits.
+# Every photo below is one the old WordPress site actually displayed; names describe the subject
+# and come from the media-library alt text where the old site had one.
+
+# ── Hero backgrounds (full-bleed) ────────────────────────────────────────────────────────────────
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/34003d_e098e6c9157148d3a99204bb7ab668a6mv2.avif | public/images/heroes/standing-seam-metal-roof-jasper-ga.avif
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0005.JPG-scaled.jpeg | public/images/heroes/white-farmhouse-charcoal-shingle-roof.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0001-1.JPG-scaled.jpeg | public/images/heroes/architectural-shingle-roof-stucco-home-gables.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/04/Josh-Reroof-pic-Norton-scaled.jpeg | public/images/heroes/white-ranch-home-charcoal-shingle-roof-aerial.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/New-Construction-Josh-scaled.jpeg | public/images/heroes/new-construction-board-and-batten-farmhouse.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/dji_fly_20260828_075702_153_1787918298478_photo_optimized-scaled.jpg | public/images/heroes/standing-seam-metal-roof-aerial.jpg
+
+# ── Project photos: before/after pairs, service cards, gallery ───────────────────────────────────
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0006.JPG-scaled.jpeg | public/images/projects/before-worn-shingle-roof-white-farmhouse.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0005.JPG-scaled.jpeg | public/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0004.JPG-scaled.jpeg | public/images/projects/before-weathered-cedar-shake-roof-brick-home.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0003-1.JPG-scaled.jpeg | public/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0002-1.JPG-scaled.jpeg | public/images/projects/before-aging-gray-shingle-roof-stucco-home.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0001-1.JPG-scaled.jpeg | public/images/projects/after-architectural-shingle-roof-stucco-home.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0008.jpg.jpeg | public/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/dji_fly_20260828_075702_153_1787918298478_photo_optimized-scaled.jpg | public/images/projects/standing-seam-metal-roof-drone-view.jpg
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/dji_fly_20260828_075544_148_1787918299910_photo_optimized-scaled.jpg | public/images/projects/standing-seam-metal-roof-drone-view-second-angle.jpg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0003-2-scaled.jpg | public/images/projects/brick-home-brava-synthetic-cedar-shake-roof.jpg
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/New-Construction-Tab-Change-scaled.jpeg | public/images/projects/new-construction-home-steep-gables-architectural-shingles.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0007.jpg.jpeg | public/images/projects/aerial-brick-home-dormers-synthetic-shake-roof.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-11-at-9.31.45-PM.jpeg | public/images/projects/roofer-installing-white-tpo-membrane-commercial-roof.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/05/IMG_0016.jpg.jpeg | public/images/projects/new-construction-black-standing-seam-metal-roof-mountain-lot.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/04/IMG_0025.jpg | public/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga.jpg
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/New-Construction-scaled.jpeg | public/images/projects/aerial-large-new-construction-home-dark-architectural-shingles.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/New-Construction-Josh-scaled.jpeg | public/images/projects/new-construction-board-and-batten-farmhouse-shingle-roof.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/Cedar-Shake-Pic-scaled.jpeg | public/images/projects/brick-home-dormers-completed-cedar-shake-roof.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/Josh-Reroof-scaled.jpeg | public/images/projects/storm-damage-roof-restoration-aerial.jpeg
+https://mrwilsonroofing.com/wp-content/uploads/2026/09/Screenshot-2026-09-03-at-3.14.33-PM-scaled.png | public/images/projects/white-farmhouse-new-roof-aerial-drone-still.png
+
+# ── Partner and certification badges (transparent PNG → WebP with alpha) ─────────────────────────
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/Hearth_Financing_best-one.png | public/images/badges/hearth-financing-partner.png
+https://mrwilsonroofing.com/wp-content/uploads/2026/08/GAF-Silver-TRans.png | public/images/badges/gaf-certified-contractor-silver.png

@@ -1,0 +1,139 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Cumming, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Roofing Services in Cumming, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Cumming, GA: roof replacement, storm damage claims, standing-seam metal and TPO commercial roofs. Free inspection, reply within 24 hours. Call today.",
+    "image": "/images/og/cumming-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Cumming, GA",
+    "image": "/images/projects/new-construction-board-and-batten-farmhouse-shingle-roof",
+    "imageAlt": "New construction board-and-batten farmhouse with a newly installed architectural shingle roof",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing provides roofing in Cumming, GA for homeowners and business owners who want a solid roof and a straight answer. We replace shingle roofs, repair storm damage, install standing-seam metal, and put TPO membrane on flat commercial roofs. Every job starts with a free inspection, and we typically answer quote requests within 24 hours. Our licensed and insured crew brings more than 30 years of construction experience to each project."
+    ],
+    "points": [
+      "A free inspection on every job",
+      "Quote responses typically within 24 hours",
+      "Shingle, cedar shake, metal and TPO roofs",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/aerial-brick-home-dormers-synthetic-shake-roof",
+    "imageAlt": "Aerial view of a brick home with dormers during a synthetic shake roof replacement",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Cumming, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle residential and commercial roofs from the first inspection to the final cleanup. Below are the three services Forsyth County property owners ask us about most.",
+    "items": [
+      {
+        "slug": "roof-replacement-and-new-installation",
+        "title": "Roof Replacement and New Installation",
+        "paragraphs": [
+          "A roof replacement starts with a full tear-off down to the decking. We replace soft or rotted wood, install new underlayment and flashing, and then lay the new roof. We install architectural asphalt shingles, real and synthetic cedar shake, and metal systems.",
+          "Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. We also build roofs for new construction, and those warranties transfer to the homeowner. Flexible financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers.",
+          "For businesses, we install TPO membrane on flat and low-slope roofs. TPO reflects heat, which helps during North Georgia summers, and it gives long-lasting protection for retail, office, and warehouse buildings."
+        ],
+        "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+        "alt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair-and-insurance-claims",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "Spring hail and summer thunderstorms are the most common causes of roof damage in North Georgia. After a storm, we inspect your roof and document hail strikes, lifted shingles, and wind damage with photos. That record gives your insurance company clear evidence of the loss.",
+          "We meet your adjuster on site and walk the roof with them. Once the claim is approved, we complete the repair or replacement. You deal with one roofing contractor from inspection to final invoice.",
+          "Call us soon after a storm. Small leaks spread into decking, insulation, and drywall if they sit for weeks."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal is one of the longest-lasting roofing options for homes and commercial buildings. Our crew runs its own standing-seam roll-forming machine. We produce custom-length panels on site, so each panel runs the full length of the roof with fewer seams and a cleaner fit.",
+          "We offer panels in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel systems for barns, shops, and lower-cost commercial projects."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "intro": "More than 500 Georgia homeowners trust Mr. Wilson's Roofing with their roofs. Here is what sets our work apart.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "We make our own metal panels",
+        "text": "Our on-site roll former cuts panels to the exact length of your roof. That means fewer seams, fewer leak points, and no waiting on factory orders."
+      },
+      {
+        "icon": "storm",
+        "title": "We stay with your insurance claim",
+        "text": "We document the damage, meet the adjuster, and complete the work after approval. You get one point of contact for the whole process."
+      },
+      {
+        "icon": "chat",
+        "title": "We give honest, no-pressure estimates",
+        "text": "Our inspections are free. If your roof needs a repair instead of a replacement, we tell you. We are licensed and insured, and we back qualifying systems with manufacturer warranties of up to 50 years on materials."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Cumming, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's offer in Cumming, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacement, new installation, storm damage repair, and standing-seam metal roofing for residential and commercial properties in Cumming, GA. We also install TPO membrane on flat commercial roofs and handle insurance claims from inspection through completion."
+      },
+      {
+        "q": "How long do roof warranties last on new installations?",
+        "a": "Qualifying architectural shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. These warranties transfer to homeowners on new construction projects, providing long-term protection and peace of mind."
+      },
+      {
+        "q": "What should I do immediately after storm damage to my roof?",
+        "a": "Call a roofing contractor like Mr. Wilson's immediately after a storm. We inspect your roof, document damage with photos for insurance claims, and prevent small leaks from spreading into decking, insulation, and drywall. Quick action saves significant repair costs."
+      },
+      {
+        "q": "What is standing-seam metal roofing and why choose it?",
+        "a": "Standing-seam metal roofing is one of the longest-lasting options for homes and commercial buildings. Mr. Wilson's manufactures custom-length panels on-site using its own roll-forming machine, resulting in fewer seams, cleaner fits, and better protection against leaks."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing help with insurance claims?",
+        "a": "Yes. We document damage, meet with your insurance adjuster on site, and complete the repair or replacement after approval. You have one point of contact throughout the entire process, simplifying the claims experience."
+      },
+      {
+        "q": "How quickly can I get a free roofing estimate in Cumming, GA?",
+        "a": "Mr. Wilson's Roofing typically responds to quote requests within 24 hours and schedules free inspections across the Cumming and Forsyth County area. Our home office in Jasper allows quick scheduling and honest, no-pressure estimates."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Cumming",
+    "text": "Every job starts with a free inspection, and we typically answer quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/cumming-ga/"
+}

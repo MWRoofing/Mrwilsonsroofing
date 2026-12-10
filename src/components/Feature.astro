@@ -1,0 +1,11 @@
+---
+// Icon + title + copy tile (core values, "why us", warranty commitment).
+import { svg } from '../lib/icons';
+interface Props { icon: string; title: string; text: string }
+const { icon, title, text } = Astro.props;
+---
+<div class="feat">
+  <div class="f-ico"><Fragment set:html={svg(icon)} /></div>
+  <h3 set:html={title} />
+  <p>{text}</p>
+</div>

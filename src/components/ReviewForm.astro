@@ -1,0 +1,55 @@
+---
+// ============================================================
+// The "Leave a Review" form (the old site's testimonial form, rebuilt on the
+// same Forminit stack as the estimate form: same field contract, same submit
+// path, same Turnstile rule). Posts to the review form ID when one exists,
+// otherwise to the estimate form with fi-text-form marking it as a review.
+// When client.json carries the direct Google review link, a "Review us on
+// Google" button is shown above the form (playbook §8).
+// ============================================================
+import client from '../data/client.json';
+import { svg } from '../lib/icons';
+const formId = client.integrations.forminitReviewFormId || client.integrations.forminitContactFormId;
+const siteKey = client.integrations.turnstileSiteKey;
+const ACTION = `https://forminit.com/f/${formId}`;
+---
+{client.reviewUrl && (
+  <p class="btn-row" style="margin-top:0;margin-bottom:26px">
+    <a class="btn-g" href={client.reviewUrl} target="_blank" rel="noopener"><Fragment set:html={svg('google')} />Review us on Google</a>
+  </p>
+)}
+<form class="cform" action={ACTION} method="POST" data-cform data-form-name="review" novalidate>
+  <input type="hidden" name="fi-text-form" value="Customer review" />
+  <fieldset class="rating">
+    <legend>Your Rating</legend>
+    {[5, 4, 3, 2, 1].map((n) => (
+      <>
+        <input type="radio" id={`star-${n}`} name="fi-text-rating" value={`${n} star${n > 1 ? 's' : ''}`} required />
+        <label for={`star-${n}`} aria-label={`${n} star${n > 1 ? 's' : ''}`}>★</label>
+      </>
+    ))}
+  </fieldset>
+  <div class="cf-row">
+    <label class="cf-field">
+      <span>Full Name</span>
+      <input type="text" name="fi-sender-fullName" autocomplete="name" placeholder="John Smith" required maxlength="120" />
+    </label>
+    <label class="cf-field">
+      <span>Email Address</span>
+      <input type="email" name="fi-sender-email" autocomplete="email" inputmode="email" placeholder="john@email.com" required maxlength="200" />
+    </label>
+  </div>
+  <label class="cf-field">
+    <span>Your Review</span>
+    <textarea name="fi-text-message" rows="6" required maxlength="4000" placeholder="Tell us about your experience with our roofing team..."></textarea>
+  </label>
+  {siteKey && <div class="cf-turnstile" data-turnstile data-sitekey={siteKey} data-theme="light"></div>}
+  <button type="submit" class="btn-g cf-send">Submit Review</button>
+  <p class="cf-ok" data-cform-ok hidden role="status">
+    <b>Thank you!</b> Your review has been submitted and is pending verification. We appreciate your feedback.
+  </p>
+  <p class="cf-err" data-cform-err hidden role="alert">
+    Your submission failed because of an error. Please try again, or call us at
+    <a href={`tel:${client.phone.e164}`}>{client.phone.display}</a>.
+  </p>
+</form>

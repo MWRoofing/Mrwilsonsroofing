@@ -1,0 +1,14 @@
+# Code owners (dashboard spec 9.1): the super admin is notified of every change to the structural
+# surface. This is for visibility; enforcement comes from the ruleset and the tradeup-os/approval check.
+# Replace @tradeupmarketing with the GitHub handle or team, for example @tradeupmarketing-os/super-admin.
+.github/ @tradeupmarketing
+astro.config.mjs @tradeupmarketing
+package.json @tradeupmarketing
+package-lock.json @tradeupmarketing
+src/layouts/ @tradeupmarketing
+src/components/ @tradeupmarketing
+src/lib/ @tradeupmarketing
+src/pages/ @tradeupmarketing
+tools/ @tradeupmarketing
+schemas/ @tradeupmarketing
+tradeup.site.json @tradeupmarketing

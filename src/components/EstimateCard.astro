@@ -1,0 +1,13 @@
+---
+// The dark "free estimate" tile that completes a service grid (8 tiles = even rows).
+import { svg } from '../lib/icons';
+interface Props { eyebrow: string; heading: string; text: string; button: string; href?: string }
+const { eyebrow, heading, text, button, href = '/contact/' } = Astro.props;
+---
+<div class="kard dark">
+  <div class="k-icon"><Fragment set:html={svg('file')} /></div>
+  <span class="eyebrow">{eyebrow}</span>
+  <h3>{heading}</h3>
+  <p>{text}</p>
+  <a class="btn-g" href={href}>{button}<Fragment set:html={svg('arrow')} /></a>
+</div>

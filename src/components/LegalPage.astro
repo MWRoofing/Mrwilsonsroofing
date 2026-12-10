@@ -1,0 +1,25 @@
+---
+// ============================================================
+// Legal page shell: hero with the page's H1, then the policy band where the
+// Termageddon embed goes once the client supplies it. Until then the band is
+// not rendered at all (no placeholder text ships, playbook §18). To add the
+// policy, drop the embed as this component's child:
+//
+//   <LegalPage title="…" h1="Privacy Policy" description="…">
+//     <div id="…" class="policy_embed_div" aria-live="polite" aria-busy="true">…</div>
+//     <script is:inline src="https://policies.termageddon.com/api/embed/….js"></script>
+//   </LegalPage>
+// ============================================================
+import Base from '../layouts/Base.astro';
+import ImageHero from './ImageHero.astro';
+interface Props { title: string; h1: string; description: string; image: string }
+const { title, h1, description, image } = Astro.props;
+const HERO = '/images/heroes/white-ranch-home-charcoal-shingle-roof-aerial';
+const HERO_ALT = 'Aerial view of a white ranch home with a new charcoal architectural shingle roof and wraparound porch';
+---
+<Base title={title} description={description} image={image} heroImage={HERO}>
+  <ImageHero inner image={HERO} alt={HERO_ALT} eyebrow="Legal" title={h1} minH="48vh" />
+  {Astro.slots.has('default') && (
+    <section class="policy-band"><div class="wrap policy"><slot /></div></section>
+  )}
+</Base>

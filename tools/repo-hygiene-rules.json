@@ -1,0 +1,25 @@
+{
+  "_about": "Rules for tools/repo-hygiene.mjs (dashboard spec 22.3, playbook 10b). forbiddenPaths are files or directories (trailing slash) that must not exist anywhere in the repository: assistant instruction files and editor-agent configuration. Names ending in a slash match directories; other entries match a file or directory with exactly that name in any folder. Workflow names are also checked against the hardFail terms in tools/clean-output-terms.json.",
+  "forbiddenPaths": [
+    "CLAUDE.md",
+    "AGENTS.md",
+    "GEMINI.md",
+    ".claude/",
+    ".cursor/",
+    ".cursorrules",
+    ".cursorignore",
+    ".codex/",
+    ".github/copilot-instructions.md",
+    ".windsurf/",
+    ".windsurfrules",
+    ".aider.conf.yml",
+    ".aiderignore",
+    ".continue/",
+    ".clinerules",
+    ".roo/",
+    ".roomodes"
+  ],
+  "packageAuthor": "TradeUp OS",
+  "readmeFirstLinePrefix": "TradeUp OS site:",
+  "ignoreDirectories": ["node_modules", "dist", ".git", ".astro", ".wrangler", "incoming"]
+}

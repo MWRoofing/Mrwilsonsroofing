@@ -1,0 +1,137 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Oakman, GA",
+    "type": "Place"
+  },
+  "seo": {
+    "title": "Roofing Services in Oakman, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Oakman, GA: roof replacement, storm damage repair and insurance claims, and standing-seam metal. Free inspection and written estimate. Call today.",
+    "image": "/images/og/oakman-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Oakman, GA",
+    "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+    "imageAlt": "New architectural shingle roof on a large stucco home with multiple gables",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing provides residential and commercial roofing in Oakman, GA, from full roof replacements to storm damage repair and metal roofing. Our licensed and insured crew works out of nearby Jasper and brings more than 30 years of construction experience to every job. Every project starts with a free roof inspection. We document what we find with photos and give you a written estimate. We typically respond to quote requests within 24 hours."
+    ],
+    "points": [
+      "A free roof inspection on every project",
+      "Photos of what we find",
+      "A written estimate",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Oakman, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle roof repair, roof replacement, new construction roofing, and gutter installation for homes. For businesses, we install TPO membrane systems on flat and low-slope roofs. The three services below are the ones homeowners in the area ask about most.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "paragraphs": [
+          "A roof replacement makes sense when shingles curl, granules collect in the gutters, or leaks keep coming back after repairs. Most architectural asphalt shingle roofs last about 20 to 30 years in North Georgia's heat and humidity. We tear off the old roof down to the deck, replace any rotted decking, and install new underlayment, flashing, and ventilation.",
+          "We install architectural asphalt shingles, real and synthetic cedar shake, and metal roofing. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. Georgia follows the International Residential Code as adopted by the [Georgia Department of Community Affairs](https://dca.georgia.gov/), and Gordon County handles local building permits. We confirm permit requirements before work begins."
+        ],
+        "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+        "alt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair-and-insurance-claims",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "Hail and high winds from spring and summer storms can lift shingles, crack flashing, and dent metal without obvious signs from the ground. We inspect the roof, photograph every damaged area, and write up a clear report you can send to your insurer. You do not need to sort out the claim on your own.",
+          "We meet your adjuster on site so the damage gets measured correctly the first time. Once the claim is approved, we handle the repair or full replacement. If you have a leak right after a storm, call us first so we can limit water damage inside the home."
+        ],
+        "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+        "alt": "Brava synthetic cedar shake roof replacement on a brick home in North Georgia after storm damage",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal roofing uses concealed fasteners and raised seams, which keeps water out and reduces maintenance. We run our own roll-forming machine and produce custom-length panels on site. Panels run the full length of the roof slope, so you get a cleaner fit and fewer seams.",
+          "We offer 24- and 26-gauge steel panels with a Kynar PVDF finish that resists fading and weathering. Metal works well for homes near Carters Lake and on wooded lots where falling limbs and debris are common. We also install R-Panel and D-Panel systems for barns, shops, and outbuildings."
+        ],
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+        "alt": "New construction home with a black standing seam metal roof in Jasper, GA",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "intro": "More than 500 Georgia homeowners have trusted Mr. Wilson's Roofing with their roofs. Here is what sets our work apart.",
+    "items": [
+      {
+        "icon": "chat",
+        "title": "Honest, no-pressure inspections",
+        "text": "We show you photos of your roof and explain what needs work now and what can wait. If a repair will solve the problem, we tell you so instead of selling a full replacement."
+      },
+      {
+        "icon": "layers",
+        "title": "In-house metal fabrication",
+        "text": "Our crew rolls standing-seam panels on site to the exact length of your roof. That gives you fewer seams and a tighter fit than stock panels."
+      },
+      {
+        "icon": "shield",
+        "title": "Strong warranties and financing",
+        "text": "Qualifying shingle systems carry warranties of up to 50 years on materials and 15 years on labor. Warranties on new construction roofs transfer to the homeowner. Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Oakman, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Oakman, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacement, roof repair, storm damage repair, metal roofing installation, and gutter services for residential properties in Oakman, GA. For commercial clients, they install TPO membrane systems on flat and low-slope roofs. All projects begin with a free roof inspection and written estimate."
+      },
+      {
+        "q": "How often should a roof be replaced in North Georgia?",
+        "a": "Most architectural asphalt shingle roofs last 20 to 30 years in North Georgia's climate. You should consider replacement when shingles curl, granules collect in gutters, or leaks keep recurring after repairs. Mr. Wilson's Roofing inspects your roof to determine if repair or replacement is needed."
+      },
+      {
+        "q": "What types of metal roofing does Mr. Wilson's offer?",
+        "a": "Mr. Wilson's installs standing-seam metal roofing with 24- and 26-gauge steel panels featuring a Kynar PVDF finish for durability. They fabricate custom-length panels on-site, reducing seams and ensuring a tighter fit. They also install R-Panel and D-Panel systems for barns and outbuildings."
+      },
+      {
+        "q": "Can Mr. Wilson's Roofing help with insurance claims after storm damage?",
+        "a": "Yes, Mr. Wilson's inspects storm-damaged roofs, photographs all damage areas, and provides a detailed report for your insurer. They meet your adjuster on-site to ensure damage is measured correctly and handle repairs or full replacement once the claim is approved, minimizing water damage risk."
+      },
+      {
+        "q": "What areas does Mr. Wilson's Roofing serve?",
+        "a": "Mr. Wilson's serves Oakman, GA and eastern Gordon County, including Fairmount, Ranger, Calhoun, Resaca, Plainville, Carters Lake properties, and neighboring Pickens County areas like Talking Rock and Jasper. Call (706) 406-6881 to confirm service availability for your address."
+      },
+      {
+        "q": "What warranty do roofing systems from Mr. Wilson's carry?",
+        "a": "Qualifying architectural shingle systems include warranties up to 50 years on materials and 15 years on labor. Warranties on new construction roofs transfer to the homeowner. Financing is available through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Oakman",
+    "text": "Every project starts with a free roof inspection, photos of what we find and a written estimate. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/oakman-ga/"
+}

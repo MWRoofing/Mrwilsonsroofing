@@ -1,0 +1,134 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Blue Ridge, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Roofing Services in Blue Ridge, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Blue Ridge, GA: shingle replacement and repair, standing-seam metal and storm damage claims. Free roof inspection. Call (706) 406-6881.",
+    "image": "/images/og/blue-ridge-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Homeowners, Builders & Businesses",
+    "heading": "Roofing Services in Blue Ridge, GA",
+    "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+    "imageAlt": "Aerial view of a silver standing seam metal roof installation on a new home",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing provides roofing in Blue Ridge, GA for homeowners, builders, and business owners who need a roof done right. We replace and repair shingle roofs, install standing-seam metal, and handle storm damage claims from inspection to final nail. Our licensed and insured crew works out of Jasper, a short drive up GA-515. Call for a free inspection, and we will typically respond to your quote request within 24 hours."
+    ],
+    "points": [
+      "Shingle, cedar shake and standing-seam metal",
+      "Decking, flashing and ventilation checked before we quote",
+      "Gutters and new construction for local builders",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/aerial-large-new-construction-home-dark-architectural-shingles",
+    "imageAlt": "Aerial view of a large new construction home with a new dark architectural shingle roof",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Blue Ridge, GA",
+    "heading": "Our Roofing Services",
+    "intro": "Mountain roofs take more abuse than most. Steep pitches, heavy rain, ice, wind, and falling limbs all shorten a roof's life. We match the material and installation method to the house, the slope, and how you plan to use the property.",
+    "items": [
+      {
+        "slug": "roof-replacement-and-repair",
+        "title": "Roof Replacement and Repair",
+        "paragraphs": [
+          "We replace worn roofs with architectural asphalt shingles, real cedar shake, synthetic cedar shake, or metal. Every replacement starts with a free inspection. We check the decking, flashing, and ventilation before we quote, so the estimate reflects the actual condition of your roof.",
+          "For repairs, we fix leaks, replace missing or lifted shingles, and reseal flashing around chimneys, skylights, and vents. Small repairs done early can prevent rotted decking and interior water damage. We also install gutters and roof new construction for local builders.",
+          "Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. Warranties on new construction roofs transfer to the homeowner."
+        ],
+        "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+        "alt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal is a popular choice for cabins and mountain homes. It sheds snow and rain quickly and holds up well against wind. We also install R-Panel and D-Panel systems for barns, shops, and outbuildings.",
+          "Our crew runs its own standing-seam roll-forming machine. We produce custom-length panels on site, which gives a cleaner fit and fewer seams on long runs. Panels come in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering."
+        ],
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+        "alt": "New construction home with a black standing seam metal roof in Jasper, GA",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      },
+      {
+        "slug": "storm-damage-and-insurance-claims",
+        "title": "Storm Damage and Insurance Claims",
+        "paragraphs": [
+          "Hail and high wind can damage a roof without leaving obvious signs from the ground. We inspect the roof, document hail and wind damage with photos, and give you a clear report of what we find.",
+          "We meet your insurance adjuster on site and walk the roof with them. Once your claim is approved, we complete the repair or replacement. You deal with one contractor from the first inspection to the final cleanup."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "intro": "Our team brings more than 30 years of construction industry experience to every job. We are licensed and insured, and more than 500 Georgia homeowners have trusted us with their roofs.",
+    "items": [
+      {
+        "icon": "chat",
+        "title": "Honest, no-pressure estimates",
+        "text": "We inspect first and quote second. You get a written estimate that explains what your roof needs and why, with no sales pressure."
+      },
+      {
+        "icon": "layers",
+        "title": "Metal made on site",
+        "text": "Our roll-forming machine lets us cut standing-seam panels to exact length at your property. That means fewer seams and a cleaner finish than stock panels."
+      },
+      {
+        "icon": "clock",
+        "title": "Fast response and flexible payment",
+        "text": "We typically respond to quote requests within 24 hours. Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Blue Ridge, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Blue Ridge, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacement, repair, and new construction installation for homeowners and businesses in Blue Ridge, GA. Services include asphalt shingle roofing, cedar shake, standing-seam metal roofing, TPO membrane for commercial properties, and storm damage inspections for insurance claims."
+      },
+      {
+        "q": "How much does roofing cost in Blue Ridge, GA?",
+        "a": "Roofing costs vary based on material, roof size, and condition. Mr. Wilson's Roofing offers free inspections and written estimates with no sales pressure. Financing is available through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      },
+      {
+        "q": "What is standing-seam metal roofing, and why is it popular in Blue Ridge?",
+        "a": "Standing-seam metal roofing features vertical metal panels that shed snow and rain quickly while resisting wind damage. It's popular in mountain areas like Blue Ridge for durability and performance. Mr. Wilson's forms custom panels on-site, reducing seams and ensuring a cleaner finish than pre-cut options."
+      },
+      {
+        "q": "How quickly can Mr. Wilson's Roofing respond to roof damage claims in Blue Ridge?",
+        "a": "Mr. Wilson's Roofing typically responds to quote requests within 24 hours. For storm damage, they inspect, document damage with photos, meet with insurance adjusters, and handle the complete repair or replacement process from start to finish."
+      },
+      {
+        "q": "What warranty is offered on shingle roofing in Blue Ridge, GA?",
+        "a": "Qualifying asphalt shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. Warranties on new construction roofs transfer to the homeowner, providing long-term protection and peace of mind."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Get Your Free Roof Inspection in Blue Ridge",
+    "text": "We inspect first and quote second. Call (706) 406-6881, and we typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/blue-ridge-ga/"
+}

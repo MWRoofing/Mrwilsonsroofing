@@ -1,0 +1,95 @@
+---
+// ============================================================
+// Footer: brand + blurb + phone, quick links, services, business hours with
+// today's row highlighted, contact rows. Every fact comes from client.json.
+// A service with its own page (client.json → services[].page) links there;
+// the rest deep-link to their card on /services/.
+// The "today" highlight is set by a tiny inline script from the visitor's
+// clock in the business's time zone; without JavaScript no row is marked.
+// ============================================================
+import client from '../data/client.json';
+import { svg } from '../lib/icons';
+
+const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const hoursFor = (day: string) => client.hours.find((h: any) => h.days.includes(day))?.label || 'Closed';
+const tel = `tel:${client.phone.e164}`;
+const year = new Date().getFullYear();
+const socials = (client.sameAs || []).map((href: string) => {
+  const icon = /facebook/.test(href) ? 'facebook' : /instagram/.test(href) ? 'instagram' : /google/.test(href) ? 'google' : 'star';
+  const label = /facebook/.test(href) ? 'Facebook' : /instagram/.test(href) ? 'Instagram' : /google/.test(href) ? 'Google' : 'Profile';
+  return { href, icon, label };
+});
+---
+<footer>
+  <div class="wrap f-grid">
+    <div class="f-brand">
+      <img src="/images/logo-mr-wilsons-roofing-contracting-white.webp" alt={client.displayName} width="210" height="114" loading="lazy" />
+      <p>Lasting protection, elevated standards, and peace of mind, for over 30 years.</p>
+      <a class="f-tel" href={tel}>{client.phone.display}</a>
+      {socials.length > 0 && (
+        <div class="f-soc">
+          {socials.map((s) => (
+            <a href={s.href} target="_blank" rel="noopener" aria-label={s.label}><Fragment set:html={svg(s.icon, 'width="20" height="20" fill="currentColor" stroke="none"')} /></a>
+          ))}
+        </div>
+      )}
+    </div>
+    <div>
+      <h2>Quick Links</h2>
+      <ul class="f-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/portfolio/">Portfolio</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/leave-review/">Leave a Review</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul class="f-menu">
+        {client.services.map((s: any) => (
+          <li><a href={s.page || `/services/#${s.slug}`}>{s.name}</a></li>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h2>Business Hours</h2>
+      <ul class="f-hours" data-hours>
+        {DAYS.map((d) => (
+          <li data-day={d}><span class="f-day"><abbr title={d}>{d.slice(0, 3)}</abbr></span><b>{hoursFor(d)}</b></li>
+        ))}
+      </ul>
+      <a class="f-pill" href="/contact/"><Fragment set:html={svg('file', 'width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"')} />Free Estimates</a>
+    </div>
+    <div>
+      <h2>Get in Touch</h2>
+      <ul class="f-rows">
+        <li><Fragment set:html={svg('pin')} /><span>{client.address.street},<br />{client.address.city}, {client.address.region} {client.address.zip}</span></li>
+        <li><Fragment set:html={svg('phone')} /><a href={tel}>{client.phone.display}</a></li>
+        <li><Fragment set:html={svg('mail')} /><a href={`mailto:${client.email}`}>{client.email.split('@')[0]}@<wbr />{client.email.split('@')[1]}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="base">
+    <span>© {year} {client.displayName} · {client.insurance}</span>
+    <span class="legal-links">
+      <a href="/privacy-policy/">Privacy Policy</a>
+      <a href="/terms-of-service/">Terms of Service</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </span>
+  </div>
+</footer>
+
+<script is:inline>
+  (function () {
+    var day = new Intl.DateTimeFormat('en-US', { weekday: 'long', timeZone: 'America/New_York' }).format(new Date());
+    var row = document.querySelector('[data-hours] [data-day="' + day + '"]');
+    if (!row) return;
+    row.classList.add('today');
+    var pill = document.createElement('span');
+    pill.className = 'f-today';
+    pill.textContent = 'Today';
+    row.querySelector('.f-day').appendChild(pill);
+  })();
+</script>

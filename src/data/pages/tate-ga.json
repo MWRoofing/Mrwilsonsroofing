@@ -1,0 +1,137 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Tate, GA",
+    "type": "Place"
+  },
+  "seo": {
+    "title": "Roofing Services in Tate, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Tate, GA: roof replacement, storm damage repair and standing-seam metal. Free inspection, written estimate, no sales pressure. Call today.",
+    "image": "/images/og/tate-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Tate, GA",
+    "image": "/images/heroes/white-farmhouse-charcoal-shingle-roof",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch, installed by Mr. Wilson's Roofing",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need roofing in Tate, GA? Mr. Wilson's Roofing replaces worn roofs, repairs storm damage, and installs standing-seam metal roofs for homes and businesses across Pickens County. Our crew works out of Jasper, a short drive up Highway 53, so we reach most Tate properties the same day you call. Every project starts with a free inspection and a written estimate. We typically respond to quote requests within 24 hours."
+    ],
+    "points": [
+      "A free inspection on every project",
+      "A written estimate with no sales pressure",
+      "Help with storm damage insurance claims",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/new-construction-board-and-batten-farmhouse-shingle-roof",
+    "imageAlt": "New construction board-and-batten farmhouse with a newly installed architectural shingle roof",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Tate, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle residential and commercial roofs from first inspection to final cleanup. Our main services cover full replacement, storm repair, and metal roofing. We also install gutters, roof new construction for local builders, and put TPO membrane on flat and low-slope commercial roofs.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "paragraphs": [
+          "A roof replacement makes sense when shingles curl, granules collect in the gutters, or leaks keep coming back after repairs. We tear off the old roof down to the deck, replace any soft or rotted decking, and install new underlayment, flashing, and ventilation.",
+          "Material choices include architectural asphalt shingles, real or synthetic cedar shake, and metal. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor."
+        ],
+        "image": "/images/projects/aerial-large-new-construction-home-dark-architectural-shingles",
+        "alt": "Aerial view of a large new construction home with a new dark architectural shingle roof",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "North Georgia gets spring hail and summer wind storms that lift shingles and crack flashing. We inspect the roof, photograph and document the hail and wind damage, and meet your insurance adjuster on site.",
+          "Once the claim is approved, we complete the repair or replacement. You get one contact from the first inspection to the final nail."
+        ],
+        "image": "/images/projects/brick-home-brava-synthetic-cedar-shake-roof",
+        "alt": "Brick home with a completed Brava synthetic cedar shake roof replacement",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal sheds rain fast and handles the heavy leaf fall common on wooded Pickens County lots. Our crew runs its own roll-forming machine, so we cut panels to exact length on your property. Custom-length panels mean a cleaner fit and fewer seams where water can enter.",
+          "We offer 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel systems for barns, shops, and commercial buildings."
+        ],
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+        "alt": "New construction home with a black standing seam metal roof in Jasper, GA",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "intro": "Mr. Wilson's Roofing brings more than 30 years of construction experience to every job. More than 500 Georgia homeowners have trusted us with their roofs. We are licensed and insured, and we give honest, no-pressure estimates.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "We control quality on site",
+        "text": "Rolling our own standing-seam panels means we do not wait on factory lengths or piece together short sections. Your metal roof fits the actual measurements of your home."
+      },
+      {
+        "icon": "storm",
+        "title": "We stay with you through the claim",
+        "text": "We document storm damage and meet the adjuster in person. That step helps your insurer see the same damage we see."
+      },
+      {
+        "icon": "shield",
+        "title": "We make payment manageable",
+        "text": "Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers. Warranties on new construction roofs transfer to the homeowner."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Tate, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Tate, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacement, storm damage repair, standing-seam metal roofing, gutter installation, and TPO membrane systems for flat roofs. We serve residential and commercial properties throughout Pickens County, including Tate, Jasper, and nearby communities."
+      },
+      {
+        "q": "How quickly can Mr. Wilson's Roofing respond to a roofing emergency in Tate?",
+        "a": "We typically respond to quote requests within 24 hours and can reach most Tate properties the same day you call, since our crew operates out of Jasper, just a short drive up Highway 53. Emergency storm damage assessments are prioritized."
+      },
+      {
+        "q": "What are the benefits of standing-seam metal roofing?",
+        "a": "Standing-seam metal roofs shed rain quickly and withstand heavy leaf fall common in wooded areas. Mr. Wilson's Roofing runs its own roll-forming machine to cut custom-length panels, reducing seams where water can enter and ensuring a cleaner fit for your property."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing help with insurance claims for storm damage?",
+        "a": "Yes. We inspect damage, document it with photos, and meet your insurance adjuster on site to ensure your claim is processed fairly. You receive one dedicated contact from initial inspection through final repair completion."
+      },
+      {
+        "q": "What roofing materials are available for a roof replacement in Tate?",
+        "a": "We offer architectural asphalt shingles, real or synthetic cedar shake, and metal roofing. Qualifying shingle systems include manufacturer warranties of up to 50 years on materials and 15 years on labor, providing long-term protection."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing offer financing for roofing projects?",
+        "a": "Yes. We offer financing through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers. This makes roof replacement more affordable and manageable for homeowners and businesses in Tate."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Tate",
+    "text": "Get a free inspection and a written estimate, with no sales pressure. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/tate-ga/"
+}

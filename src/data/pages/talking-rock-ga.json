@@ -1,0 +1,136 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Talking Rock, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Roofing Services in Talking Rock, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Talking Rock, GA, from leak repairs to full metal roof installs. Free roof inspection and written estimate. Call (706) 406-6881.",
+    "image": "/images/og/talking-rock-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections & Written Estimates",
+    "heading": "Roofing Services in Talking Rock, GA",
+    "image": "/images/heroes/architectural-shingle-roof-stucco-home-gables",
+    "imageAlt": "New architectural shingle roof on a large stucco home with multiple gables",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing provides residential and commercial roofing in Talking Rock, GA, from full replacements to storm repairs and standing seam metal roofs. We're a licensed and insured contractor based in nearby Jasper. Our crew brings more than 30 years of construction experience to every job. Call for a free roof inspection, and we'll typically respond to your quote request within 24 hours."
+    ],
+    "points": [
+      "Full replacements, storm repairs and standing seam metal",
+      "Photos of what we find",
+      "A straight answer when a repair will do",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/heroes/standing-seam-metal-roof-jasper-ga",
+    "imageAlt": "White farmhouse with a silver standing seam metal roof and a wraparound porch in Jasper, GA",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Talking Rock, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle houses, barns, cabins, and commercial buildings across Pickens County. For flat and low-slope commercial roofs, we install TPO membrane systems. Most homeowners call us for one of the three services below.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "paragraphs": [
+          "A roof replacement makes sense when shingles are curling, granules collect in the gutters, or leaks keep coming back after repairs. We tear off the old roof down to the decking and replace any soft or rotted wood. Then we install new underlayment, flashing, and your choice of architectural asphalt shingles, real or synthetic cedar shake, or metal.",
+          "Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+        ],
+        "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+        "alt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair",
+        "title": "Storm Damage Repair",
+        "paragraphs": [
+          "Spring and summer storms in the North Georgia foothills bring hail, high wind, and falling limbs. Wind can lift shingles and break the seal strip, which lets water in even when the damage is hard to see from the ground. We inspect the roof, photograph every damaged area, and document it for your insurance claim.",
+          "We meet your adjuster on site so nothing gets missed. Once the claim is approved, we complete the repair or replacement. If a storm leaves an active leak, call us first so we can stop further water damage."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing Seam Metal Roofing",
+        "paragraphs": [
+          "Standing seam metal roofing uses vertical panels with raised, interlocking seams and concealed fasteners. With no exposed screws, the system has fewer points where water can enter. It sheds leaves and pine needles well, which matters on wooded mountain lots.",
+          "Our crew runs its own standing seam roll-forming machine. We produce custom-length panels on site, so each panel runs from ridge to eave without a seam. Panels come in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel metal for barns, shops, and outbuildings."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "pin",
+        "title": "We're local",
+        "text": "Our office sits on Gateway Drive in Jasper, a short drive down Highway 515. We know the steep pitches, heavy tree cover, and storm patterns of Pickens County homes because we work on them every week."
+      },
+      {
+        "icon": "layers",
+        "title": "We control the quality of the work",
+        "text": "Our crew installs every roof itself, and we make our standing seam panels on site. That gives you a better fit and fewer seams than pre-cut panels shipped from a warehouse."
+      },
+      {
+        "icon": "chat",
+        "title": "We keep the process honest",
+        "text": "Mr. Wilson's Roofing has earned the trust of more than 500 Georgia homeowners with no-pressure estimates. Your free inspection includes photos of what we find and a clear explanation of what needs attention now and what can wait. If a repair will solve the problem, we'll tell you."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Talking Rock, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Talking Rock, GA?",
+        "a": "Mr. Wilson's Roofing provides residential and commercial roofing services in Talking Rock, GA, including full roof replacements, storm damage repairs, standing seam metal roofing, and TPO membrane systems for commercial buildings. All work is performed by our licensed and insured crew with over 30 years of construction experience."
+      },
+      {
+        "q": "When should I consider a roof replacement instead of repairs?",
+        "a": "You should consider a roof replacement when shingles are curling, granules are collecting in gutters, or leaks keep returning after repairs. Replacement involves tearing off the old roof, replacing any rotted wood, and installing new underlayment, flashing, and roofing materials of your choice."
+      },
+      {
+        "q": "How does Mr. Wilson's Roofing handle storm damage claims?",
+        "a": "We inspect storm damage, photograph every affected area, and document it for your insurance claim. We meet your adjuster on site to ensure nothing is missed, then complete repairs or replacement once the claim is approved. For active leaks, call immediately to prevent further water damage."
+      },
+      {
+        "q": "What are the advantages of standing seam metal roofing?",
+        "a": "Standing seam metal roofing features vertical panels with interlocking seams and concealed fasteners, reducing water entry points. It sheds leaves and pine needles effectively, which makes it ideal for wooded properties. Mr. Wilson's runs its own roll-forming machine to create custom panels without seams from ridge to eave."
+      },
+      {
+        "q": "How long do roof warranties typically last?",
+        "a": "Qualifying shingle systems from Mr. Wilson's Roofing carry manufacturer warranties up to 50 years on materials and 15 years on labor. Metal roofing with Kynar PVDF finish resists fading and weathering. Specific warranty details depend on the material and system you choose."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing offer financing options for roof replacement?",
+        "a": "Yes, financing is available through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers. Contact Mr. Wilson's Roofing at (706) 406-6881 or info@mrwilsonsroofing.com to discuss financing options for your project."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Don't Wait While a Leak Gets Worse",
+    "text": "Call (706) 406-6881 for a free roof inspection and a written estimate. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/talking-rock-ga/"
+}

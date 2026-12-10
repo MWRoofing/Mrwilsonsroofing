@@ -1,0 +1,18 @@
+{
+  "seo": {
+    "title": "Leave a Review | Mr. Wilson's Roofing",
+    "description": "Share your experience with Mr. Wilson's Roofing. Your feedback helps other North Georgia homeowners choose a roofer they can trust.",
+    "image": "/images/og/leave-review.jpg",
+    "noindex": true
+  },
+  "hero": {
+    "heading": "Leave a Review",
+    "intro": "We value your feedback. Share your experience with our roofing team and let others know about the quality service and craftsmanship you received.",
+    "image": "/images/heroes/white-farmhouse-charcoal-shingle-roof",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch"
+  },
+  "form": {
+    "heading": "Leave Review"
+  },
+  "url": "/leave-review/"
+}

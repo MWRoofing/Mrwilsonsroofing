@@ -1,0 +1,11 @@
+---
+import { svg } from '../lib/icons';
+interface Props { eyebrow?: string; heading: string; text?: string; button?: string; href?: string }
+const { eyebrow, heading, text, button = 'Get a Free Estimate', href = '/contact/' } = Astro.props;
+---
+<div class="cta-band"><div class="wrap">
+  {eyebrow && <span class="eyebrow">{eyebrow}</span>}
+  <h2 set:html={heading} />
+  {text && <p>{text}</p>}
+  <div class="btn-row"><a class="btn-g" href={href}>{button}<Fragment set:html={svg('arrow')} /></a></div>
+</div></div>

@@ -1,0 +1,6 @@
+{
+  "_about": "Policy for tools/media-check.mjs (dashboard spec 9.2, playbook 14). maxBytes is the per-file weight cap; allowedExtensions are the formats a new or changed media file may use unless tools/media-exceptions.txt lists it; svgEditorMarkers are namespace or prefix fragments that identify an editor's metadata in SVG files.",
+  "maxBytes": 307200,
+  "allowedExtensions": [".webp", ".svg"],
+  "svgEditorMarkers": ["inkscape", "sodipodi", "adobe.com/adobeillustrator", "ns.adobe.com/xap", "ns.adobe.com/illustrator", "sketchapp.com", "figma.com"]
+}

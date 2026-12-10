@@ -1,0 +1,36 @@
+{
+  "_about": "Display-size caps for tools/optimize-images.mjs (playbook \u00a714): the first width is the default file (<name>.webp), every further width is written as <name>-<width>.webp. Widths are the CSS display width doubled for retina, derived from global.css at the 1376px content column. The longest matching path prefix wins. Quality steps down automatically until the file is under tools/media-policy.json maxBytes.",
+  "rules": [
+    {
+      "prefix": "public/images/heroes/",
+      "widths": [
+        1920,
+        1200
+      ],
+      "quality": 62
+    },
+    {
+      "prefix": "public/images/projects/",
+      "widths": [
+        1200,
+        800
+      ],
+      "quality": 68
+    },
+    {
+      "prefix": "public/images/badges/",
+      "widths": [
+        480
+      ],
+      "quality": 88,
+      "alpha": true
+    },
+    {
+      "prefix": "public/images/",
+      "widths": [
+        1200
+      ],
+      "quality": 68
+    }
+  ]
+}

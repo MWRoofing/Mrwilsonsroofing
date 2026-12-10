@@ -1,0 +1,136 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Ranger, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Roofing Services in Ranger, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Ranger, GA for homes, farms and businesses: roof replacement, storm damage claims and standing-seam metal. Free inspection and written estimate.",
+    "image": "/images/og/ranger-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Ranger, GA",
+    "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing provides roofing in Ranger, GA for homes, farms, and businesses that need a roof replaced, repaired, or built new. We are a licensed and insured contractor based in Jasper, with more than 30 years of experience in the construction industry. Every job starts with a free inspection and a written estimate. We typically respond to quote requests within 24 hours. Call us, and we'll schedule a time to get on your roof and show you what we find."
+    ],
+    "points": [
+      "A free inspection and a written estimate",
+      "Photos of what we find",
+      "Quote responses typically within 24 hours",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+    "imageAlt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Ranger, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle residential and commercial roofing, from a single storm-damaged slope to a full tear-off on a large commercial building. Each service below starts with the same step: a free inspection with photos you can review.",
+    "items": [
+      {
+        "slug": "roof-replacement-and-new-installation",
+        "title": "Roof Replacement and New Installation",
+        "paragraphs": [
+          "A roof replacement makes sense when shingles curl, granules collect in the gutters, or leaks return after repairs. We tear off to the deck, replace soft decking, and install new underlayment, flashing, and ventilation before the new roof goes on. We install architectural asphalt shingles and both real and synthetic cedar shake. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor.",
+          "For new construction, we work with builders to keep homes on schedule. Warranties on new-construction roofs transfer to the homeowner. Commercial owners with flat or low-slope roofs can choose TPO membrane, a single-ply system that protects shops, offices, and warehouses. We also install gutters to move water away from the roof and foundation."
+        ],
+        "image": "/images/projects/new-construction-board-and-batten-farmhouse-shingle-roof",
+        "alt": "New construction board-and-batten farmhouse with a newly installed architectural shingle roof",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "storm-damage-repair-and-insurance-claims",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "Hail and wind storms in North Georgia can lift shingles, crack flashing, and dent metal without leaving obvious signs from the ground. We inspect the roof, photograph every damaged area, and give you a written report. When the adjuster visits, we meet them on site and walk the roof together so nothing gets missed. Once the claim is approved, we handle the repair or the full replacement.",
+          "Call soon after a storm. Most insurance policies set a deadline for reporting damage, and early documentation makes the claim easier to support."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal roofing uses raised, interlocking seams with concealed fasteners, so no exposed screws work loose over time. Our crew runs its own roll-forming machine and makes custom-length panels on site. That means a cleaner fit, fewer seams, and fewer places for water to enter. Panels come in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering.",
+          "We also install R-Panel and D-Panel metal systems. These are a strong fit for barns, workshops, and outbuildings common on rural properties in the area."
+        ],
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+        "alt": "New construction home with a black standing seam metal roof in Jasper, GA",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "We make our own metal panels",
+        "text": "Our on-site roll-former produces standing-seam panels cut to the exact length of your roof. You get continuous panels from ridge to eave instead of pieced-together sections."
+      },
+      {
+        "icon": "storm",
+        "title": "We stay with your insurance claim from start to finish",
+        "text": "We document the damage, meet your adjuster on the roof, and complete the work after approval. You don't have to translate roofing terms for your insurance company."
+      },
+      {
+        "icon": "chat",
+        "title": "We give honest, no-pressure estimates",
+        "text": "Inspections and estimates are free, and we explain what needs fixing now and what can wait. Flexible financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers. More than 500 Georgia homeowners have trusted our crew with their roofs."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Ranger, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Ranger, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacement, new installation, storm damage repair, standing-seam metal roofing, and gutter installation for residential and commercial properties in Ranger, GA and surrounding Gordon County areas."
+      },
+      {
+        "q": "How quickly can I get a roofing estimate in Ranger, GA?",
+        "a": "Mr. Wilson's Roofing responds to quote requests within 24 hours. All inspections and written estimates are free, with no pressure to decide. Call (706) 406-6881 to schedule your appointment."
+      },
+      {
+        "q": "Does roofing in Ranger, GA require a licensed contractor?",
+        "a": "Yes, hiring a licensed and insured roofing contractor is essential for quality work and protection. Mr. Wilson's Roofing is fully licensed and insured with over 30 years of construction experience serving the region."
+      },
+      {
+        "q": "What are the benefits of standing-seam metal roofing for homes in Ranger, GA?",
+        "a": "Standing-seam metal roofing features concealed fasteners that prevent loosening, custom-length panels made on-site for a cleaner fit, and durable finishes resistant to fading. It's ideal for both residential homes and rural outbuildings."
+      },
+      {
+        "q": "How does Mr. Wilson's Roofing handle insurance claims after storm damage?",
+        "a": "The team documents damage with photos, meets your insurance adjuster on-site to review findings together, and handles the full repair or replacement after approval. This ensures nothing gets missed in your claim."
+      },
+      {
+        "q": "What roofing warranty options are available in Ranger, GA?",
+        "a": "Architectural asphalt shingle systems carry manufacturer warranties up to 50 years on materials and 15 years on labor. New-construction roof warranties transfer to homeowners. Financing with 0% APR is available for qualified buyers."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Ranger",
+    "text": "Every job starts with a free inspection and a written estimate. We typically respond to quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/ranger-ga/"
+}

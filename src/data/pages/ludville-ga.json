@@ -1,0 +1,135 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Ludville, GA",
+    "type": "Place"
+  },
+  "seo": {
+    "title": "Roofing Services in Ludville, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Ludville, GA: roof replacement, leak and storm repairs, and standing seam metal. Free inspections and estimates. Call (706) 406-6881.",
+    "image": "/images/og/ludville-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Roof Inspections & Estimates",
+    "heading": "Roofing Services in Ludville, GA",
+    "image": "/images/projects/aerial-brick-home-dormers-synthetic-shake-roof",
+    "imageAlt": "Aerial view of a brick home with dormers during a synthetic shake roof replacement",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need roofing in Ludville, GA? Mr. Wilson's Roofing repairs, replaces, and installs roofs on homes and businesses from our office in nearby Jasper. We offer free roof inspections and estimates, and we usually answer quote requests within 24 hours. Our crew brings more than 30 years of construction experience to every job, from a single storm-damaged section to a full standing seam metal roof."
+    ],
+    "points": [
+      "Many roof repairs take one visit",
+      "Metal panels roll-formed on your site",
+      "Insurance adjuster meetings on site",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Ludville, GA",
+    "heading": "Our Roofing Services",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "paragraphs": [
+          "A full roof replacement makes sense when shingles curl, lose granules, or leak in more than one spot. Most asphalt roofs in North Georgia last about 20 to 25 years, and summer heat and heavy pine debris can shorten that life. We remove the old roof down to the deck, replace soft or rotted decking, and install new underlayment, flashing, and ventilation.",
+          "We install architectural asphalt shingles, real and synthetic cedar shake, and metal roofing systems. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+        ],
+        "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+        "alt": "New architectural shingle roof on a large stucco home with multiple gables",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "roof-repair-and-storm-damage-claims",
+        "title": "Roof Repair and Storm Damage Claims",
+        "paragraphs": [
+          "Small problems like a lifted shingle, cracked pipe boot, or failed flashing can cause ceiling stains and rotted decking if you ignore them. We find the source of the leak and fix it with matching materials. Many roof repairs take one visit.",
+          "Spring and summer storms bring hail and high wind to the foothills. After a storm, we inspect your roof, photograph and document hail and wind damage, and meet your insurance adjuster on site. Once the claim is approved, we complete the repair or replacement. Georgia law generally gives homeowners a limited window to file, so call soon after the storm."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/roof-repair/",
+        "linkText": "Our roof repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing Seam Metal Roofing",
+        "paragraphs": [
+          "Standing seam metal roofing can last 40 to 70 years, according to the Metal Roofing Alliance, and it sheds rain, leaves, and snow well on steep mountain roofs. Our crew runs its own standing seam roll-forming machine. We produce custom-length panels on site, which gives a cleaner fit and fewer seams.",
+          "We offer 24- and 26-gauge steel panels with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel metal for barns, shops, and outbuildings. For commercial buildings with flat or low-slope roofs, we install TPO membrane roofing."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view",
+        "alt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "pin",
+        "title": "We are local and close by",
+        "text": "Our office sits on Gateway Drive in Jasper, a short drive from Ludville. We know the steep lots, heavy tree cover, and storm patterns in Pickens County, and we can reach your property quickly for inspections and repairs."
+      },
+      {
+        "icon": "layers",
+        "title": "We control the quality of our metal panels",
+        "text": "Most contractors order metal panels from a distributor. We roll-form standing seam panels on your site, cut to the exact length of your roof. That means fewer seams, fewer leak points, and a cleaner finished look."
+      },
+      {
+        "icon": "chat",
+        "title": "We give honest, no-pressure advice",
+        "text": "Every job starts with a free inspection and a written estimate. If a repair will solve the problem, we tell you that instead of selling a new roof. We are licensed and insured, and we stand behind our work with manufacturer and labor warranties. Warranties on new construction roofs transfer to the homeowner."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Ludville, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Ludville, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacement, repair, and installation for homes and businesses in Ludville, GA. Services include storm damage claims, standing seam metal roofing, asphalt shingles, cedar shake, and TPO membrane roofing. Free inspections and estimates are available."
+      },
+      {
+        "q": "How long do asphalt roofs typically last in North Georgia?",
+        "a": "Most asphalt roofs in North Georgia last 20 to 25 years. Summer heat and heavy pine debris can shorten this lifespan. When shingles curl, lose granules, or leak in multiple spots, a full roof replacement becomes necessary."
+      },
+      {
+        "q": "What are the benefits of standing seam metal roofing?",
+        "a": "Standing seam metal roofing lasts 40 to 70 years and effectively sheds rain, leaves, and snow. Mr. Wilson's Roofing roll-forms custom panels on-site, resulting in fewer seams, fewer leak points, and a cleaner finish compared to ordered panels."
+      },
+      {
+        "q": "How quickly does Mr. Wilson's Roofing respond to roof inspection requests?",
+        "a": "Mr. Wilson's Roofing typically responds to quote requests within 24 hours. The company offers free roof inspections and estimates. Call (706) 406-6881 or email info@mrwilsonsroofing.com to schedule your inspection."
+      },
+      {
+        "q": "Does Mr. Wilson's Roofing handle insurance claims for storm damage?",
+        "a": "Yes. After a storm, Mr. Wilson's Roofing inspects your roof, photographs damage, and meets with your insurance adjuster on-site. They complete repairs or replacements once the claim is approved. Call soon after a storm, as Georgia law limits the filing window."
+      },
+      {
+        "q": "What warranty options are available for roof replacement?",
+        "a": "Qualifying asphalt shingle systems carry manufacturer warranties up to 50 years on materials and 15 years on labor. Warranties on new construction roofs transfer to homeowners. Financing is available through Hearth at rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Free Roof Inspections in Ludville",
+    "text": "Call (706) 406-6881 to schedule your inspection. We usually answer quote requests within 24 hours.",
+    "button": "Request a Free Inspection"
+  },
+  "url": "/service-areas/ludville-ga/"
+}

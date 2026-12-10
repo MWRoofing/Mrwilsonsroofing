@@ -1,0 +1,12 @@
+# 301 redirects, one per line: /old-path  /new-path  301
+# Every row marked "redirect" in tools/url-manifest.csv lives here (playbook §9, §17);
+# build-gates fails the build if one goes missing. Cloudflare Pages serves these at the
+# edge. List both the trailing-slash and bare form: the engine matches exactly.
+
+# WordPress exposes the front page under its post slug as well.
+/home/  /  301
+/home   /  301
+
+# Rank Math sitemap URLs (what Search Console may still have on file) → the new sitemap.
+/sitemap_index.xml  /sitemap-index.xml  301
+/page-sitemap.xml   /sitemap-index.xml  301

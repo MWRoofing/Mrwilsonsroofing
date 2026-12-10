@@ -1,0 +1,10 @@
+url,disposition,target,evidence,status
+/,keep,/,home; Rank Math title and meta carried verbatim; main nav; GBP website link target,built
+/about/,keep,/about/,published page; Rank Math title and meta carried verbatim; main nav,built
+/services/,keep,/services/,published page; Rank Math title and meta carried verbatim; main nav,built
+/portfolio/,keep,/portfolio/,published page; Rank Math title and meta carried verbatim; main nav,built
+/contact/,keep,/contact/,published page; Rank Math title and meta carried verbatim; main nav; form,built
+/leave-review/,keep,/leave-review/,published page; noindex on the old site (rank_math_robots) and kept noindex; linked from footer,built
+/home/,redirect,/,WordPress exposes the front page under its post slug (post_name=home); 301 so an indexed copy consolidates to /,in _redirects
+/sitemap_index.xml,redirect,/sitemap-index.xml,Rank Math sitemap URL likely submitted in Search Console; new sitemap is /sitemap-index.xml,in _redirects
+/page-sitemap.xml,redirect,/sitemap-index.xml,Rank Math child sitemap; same reason,in _redirects

@@ -1,0 +1,160 @@
+---
+// ============================================================
+// The estimate form: our own HTML, posting to Forminit (playbook §16).
+//
+//   <ContactForm button="Submit Request" />
+//
+// THE FIELD NAMES ARE A CONTRACT. DO NOT RENAME THEM. Forminit only accepts
+// fields named fi-{blockType}-{name}:
+//   fi-sender-fullName / fi-sender-email → the "sender" block
+//   fi-text-phone   deliberately a TEXT block: fi-phone-* validates strict
+//                   E.164 and would reject "(706) 406-6881" as people type it
+//   fi-text-service the "Service Needed" select, fi-text-message the details
+// The fields, labels, placeholders and options are the old site's, verbatim.
+//
+// SUBMIT PATH: no JS → plain POST to the ABSOLUTE Forminit URL, then Forminit
+// redirects to the "Redirect to" URL set in its dashboard (/thank-you/).
+// With JS → the same POST via fetch, success shown inline, a dataLayer event
+// for GA4 (§16.3), native submit as the fallback if fetch fails.
+//
+// TURNSTILE: rendered only when client.json carries a site key. With no key
+// the form posts without a challenge, so Forminit's CAPTCHA must stay OFF
+// until the key is set (a secret set in Forminit with no widget here means
+// every submission is silently spam-foldered, §16.1 rule 4). Tokens are
+// single-use: the widget is reset after any failed send.
+// ============================================================
+import client from '../data/client.json';
+interface Props { button?: string; messageLabel?: string; messagePlaceholder?: string; formId?: string }
+const {
+  button = 'Send My Free Quote Request',
+  messageLabel = 'Additional Details',
+  messagePlaceholder = 'Tell us a bit about your roofing needs, your address, or any specific concerns...',
+  formId = client.integrations.forminitContactFormId,
+} = Astro.props;
+const siteKey = client.integrations.turnstileSiteKey;
+const ACTION = `https://forminit.com/f/${formId}`;
+const SERVICES = ['Roof Repair', 'Roof Replacement', 'Storm Damage / Insurance Claim', 'Commercial Roofing', 'Gutter Installation', 'Not Sure, Need Inspection'];
+---
+<form class="cform" action={ACTION} method="POST" data-cform novalidate>
+  <div class="cf-row">
+    <label class="cf-field">
+      <span>Full Name</span>
+      <input type="text" name="fi-sender-fullName" autocomplete="name" placeholder="John Smith" required maxlength="120" />
+    </label>
+    <label class="cf-field">
+      <span>Phone Number</span>
+      <input type="tel" name="fi-text-phone" autocomplete="tel" inputmode="tel" placeholder="(555) 000-0000" maxlength="40" />
+    </label>
+  </div>
+  <div class="cf-row">
+    <label class="cf-field">
+      <span>Email Address</span>
+      <input type="email" name="fi-sender-email" autocomplete="email" inputmode="email" placeholder="john@email.com" required maxlength="200" />
+    </label>
+    <label class="cf-field">
+      <span>Service Needed</span>
+      <select name="fi-text-service">
+        <option value="">Select a service...</option>
+        {SERVICES.map((s) => <option value={s}>{s}</option>)}
+      </select>
+    </label>
+  </div>
+  <label class="cf-field">
+    <span>{messageLabel}</span>
+    <textarea name="fi-text-message" rows="5" maxlength="4000" placeholder={messagePlaceholder}></textarea>
+  </label>
+  <label class="cf-consent">
+    <input type="checkbox" name="fi-text-smsConsent" value="Yes" data-sms-consent />
+    <span>By submitting this form and signing up, you consent to receive notification messages related to your request from {client.displayName} at the number provided. Msg & data rates apply. Msg frequency varies. Unsubscribe at any time by replying STOP. Reply HELP for help. Your mobile information will not be sold or shared with 3rd parties for promotional or marketing purposes. Read our <a href="/privacy-policy/">Privacy Policy</a> & <a href="/terms-of-service/">Terms</a></span>
+  </label>
+  {siteKey && <div class="cf-turnstile" data-turnstile data-sitekey={siteKey} data-theme="light"></div>}
+  <button type="submit" class="btn-g cf-send">{button}</button>
+  <p class="cf-ok" data-cform-ok hidden role="status">
+    <b>Your submission was successful.</b>
+  </p>
+  <p class="cf-err" data-cform-err hidden role="alert">
+    Your submission failed because of an error. Please try again, or call us at
+    <a href={`tel:${client.phone.e164}`}>{client.phone.display}</a>.
+  </p>
+</form>
+
+<script>
+  // Turnstile loads only when a widget is on the page, armed after the load
+  // event (the form can sit above the fold) plus a focusin fallback so a
+  // keyboard user who reaches the form first still gets the challenge.
+  (function () {
+    const el = document.querySelector('[data-turnstile]');
+    if (!el) return;
+    let loaded = false;
+    const load = () => {
+      if (loaded) return; loaded = true;
+      const s = document.createElement('script');
+      s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+      s.async = true; s.defer = true;
+      document.head.appendChild(s);
+    };
+    document.querySelector('[data-cform]')?.addEventListener('focusin', load, { once: true });
+    const arm = () => {
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          if (entries.some((e) => e.isIntersecting)) { io.disconnect(); load(); }
+        }, { rootMargin: '600px 0px' });
+        io.observe(el);
+      } else setTimeout(load, 500);
+    };
+    if (document.readyState === 'complete') arm();
+    else window.addEventListener('load', arm, { once: true });
+  })();
+
+  document.querySelectorAll<HTMLFormElement>('[data-cform]').forEach((form) => {
+    const ok = form.querySelector<HTMLElement>('[data-cform-ok]')!;
+    const err = form.querySelector<HTMLElement>('[data-cform-err]')!;
+    const btn = form.querySelector<HTMLButtonElement>('.cf-send')!;
+    let native = false;
+
+    form.addEventListener('submit', async (e) => {
+      if (native) return;
+      if (!form.checkValidity()) { form.reportValidity?.(); e.preventDefault(); return; }
+
+      const tokenField = () => form.querySelector<HTMLInputElement>('[name="cf-turnstile-response"]');
+      if (form.querySelector('[data-turnstile]') && !tokenField()?.value) {
+        e.preventDefault();
+        btn.disabled = true;
+        const oldLabel = btn.textContent;
+        btn.textContent = 'Verifying…';
+        const t0 = Date.now();
+        while (!tokenField()?.value && Date.now() - t0 < 8000) {
+          await new Promise((r) => setTimeout(r, 200));
+        }
+        btn.disabled = false;
+        btn.textContent = oldLabel;
+        if (tokenField()?.value) form.requestSubmit();
+        else err.hidden = false;
+        return;
+      }
+
+      e.preventDefault();
+      err.hidden = true;
+      btn.disabled = true;
+      const oldLabel = btn.textContent;
+      btn.textContent = 'Sending…';
+      try {
+        // The SMS consent box reaches the submission either way: "Yes" when ticked, an explicit "No" when not.
+        const body = new FormData(form);
+        const sms = form.querySelector<HTMLInputElement>('[data-sms-consent]');
+        if (sms && !sms.checked) body.set(sms.name, 'No');
+        const res = await fetch(form.action, { method: 'POST', body, headers: { Accept: 'application/json' } });
+        if (!res.ok) throw new Error(String(res.status));
+        form.querySelectorAll<HTMLElement>('.cf-row,.cf-field,.cf-send,.cf-turnstile,.cf-consent,.rating').forEach((el) => { el.hidden = true; });
+        ok.hidden = false;
+        (window as any).dataLayer?.push({ event: 'lead_form_submit', form: form.dataset.formName || 'estimate', sms_consent: sms?.checked ? 'Yes' : 'No' });
+      } catch {
+        (window as any).turnstile?.reset?.();
+        btn.disabled = false;
+        btn.textContent = oldLabel;
+        err.hidden = false;
+        native = true;
+      }
+    });
+  });
+</script>

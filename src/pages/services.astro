@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import ImageHero from '../components/ImageHero.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import EstimateCard from '../components/EstimateCard.astro';
+import Feature from '../components/Feature.astro';
+import ServiceAreas from '../components/ServiceAreas.astro';
+import page from '../data/pages/services.json';
+import { serviceNode } from '../lib/schema';
+const { seo, hero, services, why } = page;
+// One Service node per service section, each tied to the business entity (§7).
+const schema = services.items.map((s) => serviceNode(s.title, s.copy, `/services/#${s.slug}`));
+---
+<Base title={seo.title} description={seo.description} image={seo.image} heroImage={hero.image} schema={schema}>
+
+  <ImageHero inner image={hero.image} alt={hero.imageAlt} eyebrow={hero.eyebrow} title={hero.heading}>
+    <p class="sub">{hero.intro}</p>
+  </ImageHero>
+
+  <section><div class="wrap center">
+    <span class="eyebrow">{services.eyebrow}</span>
+    <h2 class="sec">{services.heading}</h2>
+    <div class="cards4" style="text-align:left">
+      {services.items.map((s) => (
+        <ServiceCard id={s.slug} title={s.title} copy={s.copy} image={s.image} alt={s.alt} items={s.items} href={s.href} linkText={s.linkText} />
+      ))}
+      <EstimateCard eyebrow={services.estimate.eyebrow} heading={services.estimate.heading} text={services.estimate.text} button={services.estimate.button} />
+    </div>
+  </div></section>
+
+  <section class="lightband"><div class="wrap center">
+    <span class="eyebrow">{why.eyebrow}</span>
+    <h2 class="sec">{why.heading}</h2>
+    <div class="feats four">
+      {why.items.map((w) => <Feature icon={w.icon} title={w.title} text={w.text} />)}
+    </div>
+  </div></section>
+
+  <ServiceAreas band={false} />
+
+</Base>

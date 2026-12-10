@@ -1,0 +1,167 @@
+{
+  "_about": "Share cards (playbook 18): one 1200x630 JPEG per page under public/images/og/, each a real project photo cover-cropped with nothing drawn on it. Regenerate with node tools/make-social-cards.mjs --force. Every indexable page has its own file and its own photo; thank-you and 404 are noindex and may repeat a photo.",
+  "cards": [
+    {
+      "out": "public/images/og/home.jpg",
+      "photo": "public/images/heroes/white-farmhouse-charcoal-shingle-roof.webp"
+    },
+    {
+      "out": "public/images/og/about.jpg",
+      "photo": "public/images/heroes/new-construction-board-and-batten-farmhouse.webp"
+    },
+    {
+      "out": "public/images/og/services.jpg",
+      "photo": "public/images/heroes/architectural-shingle-roof-stucco-home-gables.webp"
+    },
+    {
+      "out": "public/images/og/portfolio.jpg",
+      "photo": "public/images/heroes/standing-seam-metal-roof-aerial.webp"
+    },
+    {
+      "out": "public/images/og/contact.jpg",
+      "photo": "public/images/heroes/white-ranch-home-charcoal-shingle-roof-aerial.webp"
+    },
+    {
+      "out": "public/images/og/leave-review.jpg",
+      "photo": "public/images/projects/white-farmhouse-new-roof-aerial-drone-still.webp"
+    },
+    {
+      "out": "public/images/og/roof-repair.jpg",
+      "photo": "public/images/projects/storm-damage-roof-restoration-aerial.webp"
+    },
+    {
+      "out": "public/images/og/metal-roofing.jpg",
+      "photo": "public/images/projects/standing-seam-metal-roof-drone-view-second-angle.webp"
+    },
+    {
+      "out": "public/images/og/new-roof-installation.jpg",
+      "photo": "public/images/projects/aerial-large-new-construction-home-dark-architectural-shingles.webp"
+    },
+    {
+      "out": "public/images/og/storm-damage-roof-repair.jpg",
+      "photo": "public/images/projects/before-aging-gray-shingle-roof-stucco-home.webp"
+    },
+    {
+      "out": "public/images/og/roof-inspection.jpg",
+      "photo": "public/images/projects/before-worn-shingle-roof-white-farmhouse.webp"
+    },
+    {
+      "out": "public/images/og/cedar-shake-roofing.jpg",
+      "photo": "public/images/projects/brick-home-dormers-completed-cedar-shake-roof.webp"
+    },
+    {
+      "out": "public/images/og/commercial-roofing.jpg",
+      "photo": "public/images/projects/roofer-installing-white-tpo-membrane-commercial-roof.webp"
+    },
+    {
+      "out": "public/images/og/new-construction-roofing.jpg",
+      "photo": "public/images/heroes/new-construction-board-and-batten-farmhouse.webp"
+    },
+    {
+      "out": "public/images/og/ellijay-ga.jpg",
+      "photo": "public/images/projects/standing-seam-metal-roof-drone-view.webp"
+    },
+    {
+      "out": "public/images/og/talking-rock-ga.jpg",
+      "photo": "public/images/projects/aerial-brick-home-dormers-synthetic-shake-roof.webp"
+    },
+    {
+      "out": "public/images/og/tate-ga.jpg",
+      "photo": "public/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga.webp"
+    },
+    {
+      "out": "public/images/og/ludville-ga.jpg",
+      "photo": "public/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse.webp"
+    },
+    {
+      "out": "public/images/og/blaine-ga.jpg",
+      "photo": "public/images/projects/after-architectural-shingle-roof-stucco-home.webp"
+    },
+    {
+      "out": "public/images/og/blue-ridge-ga.jpg",
+      "photo": "public/images/projects/new-construction-black-standing-seam-metal-roof-mountain-lot.webp",
+      "trim": true
+    },
+    {
+      "out": "public/images/og/whitestone-ga.jpg",
+      "photo": "public/images/projects/new-construction-home-steep-gables-architectural-shingles.webp"
+    },
+    {
+      "out": "public/images/og/dawsonville-ga.jpg",
+      "photo": "public/images/projects/new-construction-board-and-batten-farmhouse-shingle-roof.webp"
+    },
+    {
+      "out": "public/images/og/rydal-ga.jpg",
+      "photo": "public/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home.webp"
+    },
+    {
+      "out": "public/images/og/nelson-ga.jpg",
+      "photo": "public/images/projects/aerial-large-new-construction-home-dark-architectural-shingles.webp"
+    },
+    {
+      "out": "public/images/og/marble-hill-ga.jpg",
+      "photo": "public/images/projects/white-farmhouse-new-roof-aerial-drone-still.webp",
+      "trim": true
+    },
+    {
+      "out": "public/images/og/ball-ground-ga.jpg",
+      "photo": "public/images/projects/roofer-installing-white-tpo-membrane-commercial-roof.webp"
+    },
+    {
+      "out": "public/images/og/waleska-ga.jpg",
+      "photo": "public/images/projects/storm-damage-roof-restoration-aerial.webp"
+    },
+    {
+      "out": "public/images/og/canton-ga.jpg",
+      "photo": "public/images/projects/brick-home-brava-synthetic-cedar-shake-roof.webp"
+    },
+    {
+      "out": "public/images/og/oakman-ga.jpg",
+      "photo": "public/images/projects/after-architectural-shingle-roof-stucco-home.webp"
+    },
+    {
+      "out": "public/images/og/ranger-ga.jpg",
+      "photo": "public/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse.webp"
+    },
+    {
+      "out": "public/images/og/hickory-flat-ga.jpg",
+      "photo": "public/images/projects/standing-seam-metal-roof-drone-view.webp"
+    },
+    {
+      "out": "public/images/og/cumming-ga.jpg",
+      "photo": "public/images/projects/new-construction-board-and-batten-farmhouse-shingle-roof.webp"
+    },
+    {
+      "out": "public/images/og/holly-springs-ga.jpg",
+      "photo": "public/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home.webp"
+    },
+    {
+      "out": "public/images/og/cherry-log-ga.jpg",
+      "photo": "public/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga.webp"
+    },
+    {
+      "out": "public/images/og/white-ga.jpg",
+      "photo": "public/images/projects/aerial-large-new-construction-home-dark-architectural-shingles.webp"
+    },
+    {
+      "out": "public/images/og/privacy-policy.jpg",
+      "photo": "public/images/projects/brick-home-brava-synthetic-cedar-shake-roof.webp"
+    },
+    {
+      "out": "public/images/og/terms-of-service.jpg",
+      "photo": "public/images/heroes/standing-seam-metal-roof-jasper-ga.webp"
+    },
+    {
+      "out": "public/images/og/disclaimer.jpg",
+      "photo": "public/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home.webp"
+    },
+    {
+      "out": "public/images/og/thank-you.jpg",
+      "photo": "public/images/heroes/white-farmhouse-charcoal-shingle-roof.webp"
+    },
+    {
+      "out": "public/images/og/404.jpg",
+      "photo": "public/images/heroes/architectural-shingle-roof-stucco-home-gables.webp"
+    }
+  ]
+}

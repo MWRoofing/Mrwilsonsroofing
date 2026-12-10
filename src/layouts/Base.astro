@@ -1,0 +1,302 @@
+---
+// ============================================================
+// Base layout, every page's shell: SEO head, critical CSS, schema graph,
+// header (transparent over the hero, black once scrolled), mobile menu,
+// sticky phone-width action bar, footer. Fix once, lands everywhere.
+// ============================================================
+import Footer from '../components/Footer.astro';
+import client from '../data/client.json';
+import { businessNode, websiteNode, webPageNode, graph } from '../lib/schema';
+import { svg } from '../lib/icons';
+import { hero } from '../lib/images';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Extra JSON-LD nodes for this page (Service, FAQPage, Person…), from src/lib/schema.ts. */
+  schema?: Record<string, unknown>[];
+  /** 1200x630 JPEG in public/images/og/. Defaults to the home card. */
+  image?: string;
+  /** The hero photo base path (no extension): preloaded from <head> with the
+   *  same srcset the hero uses, so the browser fetches the right width once. */
+  heroImage?: string;
+  /** Keeps the page out of search results (thank-you, leave-review). */
+  noindex?: boolean;
+  /** A video CDN origin to open early on pages with a video hero. */
+  preconnect?: string;
+}
+const { title, description, schema = [], image = '/images/og/home.jpg', heroImage, noindex = false, preconnect } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const path = Astro.url.pathname;
+
+// Social previews need an ABSOLUTE image URL, built from `site` in
+// astro.config.mjs. PUBLIC_OG_ORIGIN overrides it on a preview deployment
+// only (playbook §11); canonical URLs deliberately ignore it.
+const ogOrigin = import.meta.env.PUBLIC_OG_ORIGIN || Astro.site!.origin;
+const ogImage = new URL(image, ogOrigin).href;
+
+// The site-wide graph: one business entity, this page, plus whatever the page
+// passes in. No BreadcrumbList: the site shows no breadcrumbs, and markup never
+// claims what the page doesn't visibly say (§7).
+const jsonld = graph([businessNode(), websiteNode(), webPageNode(path, title, description), ...schema]);
+
+// A `children` list becomes a submenu: a dropdown in the desktop bar (hover,
+// or the chevron button for keyboard and touch) and an indented list in the
+// mobile menu. The parent link still goes to its own page.
+interface NavItem { href: string; label: string; children?: { href: string; label: string }[] }
+const NAV: NavItem[] = [
+  { href: '/', label: 'Home' },
+  { href: '/about/', label: 'About' },
+  { href: '/services/', label: 'Services', children: [
+    { href: '/services/roof-inspection/', label: 'Roof Inspection' },
+    { href: '/services/roof-repair/', label: 'Roof Repair' },
+    { href: '/services/storm-damage-roof-repair/', label: 'Storm Damage Repair' },
+    { href: '/services/new-roof-installation/', label: 'New Roof Installation' },
+    { href: '/services/new-construction-roofing/', label: 'New Construction Roofing' },
+    { href: '/services/metal-roofing/', label: 'Metal Roofing' },
+    { href: '/services/cedar-shake-roofing/', label: 'Cedar Shake Roofing' },
+    { href: '/services/commercial-roofing/', label: 'Commercial Roofing' },
+  ] },
+  { href: '/portfolio/', label: 'Portfolio' },
+  { href: '/contact/', label: 'Contact' },
+];
+const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+// "page" for the page itself; "true" for a parent whose child page is open.
+const current = (href: string) => (path === href ? 'page' : isActive(href) ? 'true' : undefined);
+const { gtmId, trustindexBadgeId } = client.integrations;
+const heroImg = heroImage ? hero(heroImage) : null;
+const tel = `tel:${client.phone.e164}`;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="color-scheme" content="light" />
+  <style is:inline>html{background:#FBFAF8;color:#222222;color-scheme:light}body{background:#FBFAF8;margin:0}a{color:inherit;text-decoration:none}.mnav{opacity:0;visibility:hidden}</style>
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="generator" content="TradeUp OS" />
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex,nofollow" />}
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={client.displayName} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/webp" sizes="192x192" href="/images/icon-192-house.webp" />
+  <link rel="apple-touch-icon" href="/images/icon-192-house.webp" />
+  {preconnect && <link rel="preconnect" href={preconnect} crossorigin />}
+  {heroImg && <link rel="preload" as="image" href={heroImg.src} imagesrcset={heroImg.srcset} imagesizes={heroImg.sizes} fetchpriority="high" />}
+  <link rel="preload" href="/fonts/montserrat-var.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="application/ld+json" set:html={jsonld} />
+
+  {/* ============================================================
+       SITE-WIDE HEAD SCRIPTS. Anything that must run on every page goes here
+       with is:inline so the tag ships exactly as written. Each loader is
+       gated on its ID in client.json → integrations, so nothing third-party
+       is requested until the account exists.
+       ============================================================ */}
+  {gtmId && (
+    /* Google Tag Manager, loaded AFTER the page has painted: dataLayer exists
+       immediately, the container itself arrives at the first of load+idle,
+       any interaction, or a 3.5s backstop (playbook §10, §19). */
+    <script is:inline define:vars={{ gtmId }}>
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      (function (w, d, id) {
+        var loaded = false;
+        var EVENTS = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+        var OPTS = { passive: true, once: true };
+        function load() {
+          if (loaded) return; loaded = true;
+          EVENTS.forEach(function (e) { w.removeEventListener(e, load, OPTS); });
+          var s = d.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
+          d.head.appendChild(s);
+        }
+        EVENTS.forEach(function (e) { w.addEventListener(e, load, OPTS); });
+        function afterPaint() {
+          if ('requestIdleCallback' in w) w.requestIdleCallback(load, { timeout: 3500 });
+          else setTimeout(load, 1200);
+        }
+        if (d.readyState === 'complete') afterPaint();
+        else w.addEventListener('load', afterPaint, { once: true });
+        setTimeout(load, 3500);
+      })(window, document, gtmId);
+    </script>
+  )}
+  {trustindexBadgeId && (
+    /* Trustindex floating badge: desktop only, never requested on a phone
+       where it would cover the action bar (playbook §10). */
+    <script is:inline define:vars={{ trustindexBadgeId }}>
+      if (window.matchMedia('(min-width: 769px)').matches) {
+        var tiBadge = document.createElement('script');
+        tiBadge.src = 'https://cdn.trustindex.io/loader.js?' + trustindexBadgeId;
+        tiBadge.async = true;
+        tiBadge.defer = true;
+        document.head.appendChild(tiBadge);
+      }
+    </script>
+  )}
+</head>
+<body>
+{gtmId && (
+  <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`} height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+)}
+
+<header id="hdr" class="at-top">
+  <a class="logo" href="/" aria-label={`${client.displayName} home`}>
+    <img src="/images/logo-mr-wilsons-roofing-contracting-black-sm.webp" srcset="/images/logo-mr-wilsons-roofing-contracting-black-sm.webp 336w, /images/logo-mr-wilsons-roofing-contracting-black.webp 672w" sizes="156px" alt={client.displayName} width="156" height="84" />
+  </a>
+  <nav class="desktop" aria-label="Main">
+    {NAV.map((item) => item.children ? (
+      <div class="has-sub" data-subnav>
+        <a href={item.href} class={isActive(item.href) ? 'active' : ''} aria-current={current(item.href)}>{item.label}</a>
+        <button type="button" class="sub-btn" aria-expanded="false" aria-controls={`subnav-${item.label.toLowerCase()}`} aria-label={`${item.label} pages`}><Fragment set:html={svg('chevron')} /></button>
+        <ul class="subnav" id={`subnav-${item.label.toLowerCase()}`}>
+          {item.children.map((c) => (
+            <li><a href={c.href} aria-current={current(c.href)}>{c.label}</a></li>
+          ))}
+        </ul>
+      </div>
+    ) : (
+      <a href={item.href} class={isActive(item.href) ? 'active' : ''} aria-current={current(item.href)}>{item.label}</a>
+    ))}
+  </nav>
+  <div class="head-right">
+    <a class="head-phone" href={tel}><Fragment set:html={svg('phone')} /><span>{client.phone.display}</span></a>
+    <a class="btn-g head-cta" href="/contact/">Free Estimate</a>
+  </div>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<nav class="mnav" id="mnav" aria-label="Mobile">
+  <span class="eyebrow">Menu</span>
+  {NAV.map((item) => (
+    <>
+      <a class={`m-link${isActive(item.href) ? ' active' : ''}${item.children ? ' m-parent' : ''}`} href={item.href} aria-current={current(item.href)}>{item.label}</a>
+      {item.children && (
+        <ul class="m-sub">
+          {item.children.map((c) => (
+            <li><a href={c.href} aria-current={current(c.href)}>{c.label}</a></li>
+          ))}
+        </ul>
+      )}
+    </>
+  ))}
+  <div class="m-foot">
+    <a class="btn-g" href="/contact/">Get a Free Estimate</a>
+    <a class="btn-o" href={tel}><Fragment set:html={svg('phone')} />{client.phone.display}</a>
+    <p class="m-hours">{client.hoursSummary}</p>
+  </div>
+</nav>
+
+<main id="main">
+  <slot />
+</main>
+
+<Footer />
+
+{/* Phone-width action bar: the header's phone and CTA collapse into the
+    burger below 920px, so a visitor needs this to call or convert (§10). */}
+<nav class="abar" aria-label="Call or request an estimate">
+  <a class="ab-call" href={tel}><Fragment set:html={svg('phone')} />Call Now</a>
+  <a class="ab-cta" href="/contact/"><Fragment set:html={svg('file')} />Free Estimate</a>
+</nav>
+
+<script>
+  const burger = document.getElementById('burger')!;
+  const closeMenu = () => {
+    document.body.classList.remove('menu-open');
+    burger.setAttribute('aria-expanded', 'false');
+  };
+  burger.addEventListener('click', () => {
+    const open = document.body.classList.toggle('menu-open');
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  document.getElementById('mnav')!.addEventListener('click', (e) => {
+    if ((e.target as HTMLElement).closest('a')) closeMenu();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && document.body.classList.contains('menu-open')) closeMenu();
+  });
+
+  // Desktop submenu: hover opens it for a mouse (CSS); the chevron button
+  // opens it for keyboard and touch. Escape, a click elsewhere or tabbing
+  // out closes it, and aria-expanded follows the button's state.
+  document.querySelectorAll<HTMLElement>('[data-subnav]').forEach((wrap) => {
+    const btn = wrap.querySelector<HTMLButtonElement>('.sub-btn')!;
+    const setOpen = (open: boolean) => {
+      wrap.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', String(open));
+    };
+    btn.addEventListener('click', () => setOpen(!wrap.classList.contains('open')));
+    wrap.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && wrap.classList.contains('open')) { setOpen(false); btn.focus(); }
+    });
+    wrap.addEventListener('focusout', (e) => {
+      if (!wrap.contains(e.relatedTarget as Node | null)) setOpen(false);
+    });
+    document.addEventListener('click', (e) => {
+      if (!wrap.contains(e.target as Node)) setOpen(false);
+    });
+  });
+
+  // Header: transparent only while the page is at the very top, solid black
+  // the moment the visitor scrolls (header / header.at-top in global.css).
+  const hdr = document.getElementById('hdr')!;
+  const syncHdr = () => hdr.classList.toggle('at-top', window.scrollY < 8);
+  syncHdr();
+  addEventListener('scroll', syncHdr, { passive: true });
+
+  // Background-video pause control (WCAG 2.2.2). The label follows the
+  // element's own play/pause events, never what was asked for, and a visitor
+  // who prefers reduced motion starts paused with nothing fetched.
+  document.querySelectorAll<HTMLButtonElement>('[data-vhero-toggle]').forEach((btn) => {
+    const wrap = btn.parentElement!;
+    const video = wrap.querySelector<HTMLVideoElement>('[data-vhero-video]');
+    if (!video) { btn.remove(); return; }
+    const iconPause = btn.querySelector<SVGElement>('.vhero-icon-pause')!;
+    const iconPlay = btn.querySelector<SVGElement>('.vhero-icon-play')!;
+    const label = btn.querySelector<HTMLElement>('.vhero-toggle-text')!;
+    const setState = (playing: boolean) => {
+      btn.setAttribute('aria-label', playing ? 'Pause background video' : 'Play background video');
+      label.textContent = playing ? 'Pause' : 'Play';
+      iconPause.toggleAttribute('hidden', !playing);
+      iconPlay.toggleAttribute('hidden', playing);
+    };
+    const remember = (v: 'play' | 'pause') => { try { sessionStorage.setItem('vhero-motion', v); } catch {} };
+    let stored: string | null = null;
+    try { stored = sessionStorage.getItem('vhero-motion'); } catch {}
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const shouldPlay = stored ? stored === 'play' : !reduced;
+    if (!shouldPlay) { video.dataset.paused = '1'; }
+    setState(false);
+    video.addEventListener('playing', () => setState(true));
+    video.addEventListener('pause', () => setState(false));
+    video.addEventListener('emptied', () => setState(false));
+    btn.addEventListener('click', () => {
+      if (!video.paused) { video.pause(); remember('pause'); return; }
+      delete video.dataset.paused; remember('play');
+      const start = (video as any).__vheroStart;
+      if (start) start(); else video.play().catch(() => setState(false));
+    });
+  });
+</script>
+</body>
+</html>

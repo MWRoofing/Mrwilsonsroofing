@@ -1,0 +1,129 @@
+{
+  "service": "Metal Roofing",
+  "seo": {
+    "title": "Metal Roofing Contractors in Jasper, GA | Mr. Wilson's Roofing",
+    "description": "Metal roofing contractors in Jasper, GA. Standing-seam panels roll-formed on site to exact length, plus R-Panel and D-Panel systems. Free inspections.",
+    "image": "/images/og/metal-roofing.jpg"
+  },
+  "hero": {
+    "eyebrow": "Panels Roll-Formed On Site",
+    "heading": "Metal Roofing Contractors in Jasper, GA",
+    "image": "/images/heroes/standing-seam-metal-roof-aerial",
+    "imageAlt": "Aerial view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Looking for metal roofing contractors in Jasper, GA who make the panels themselves? Mr. Wilson's Roofing installs, replaces, and repairs metal roofs on homes and commercial buildings across North Georgia. Our crew runs its own standing-seam roll-forming machine, so we cut panels to exact length on your property. Call for a free inspection, and we typically respond to quote requests within 24 hours."
+    ],
+    "points": [
+      "Standing seam, R-Panel, and D-Panel systems",
+      "24- and 26-gauge steel with a Kynar PVDF finish",
+      "Panels formed to the full length of your roof slope",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/heroes/standing-seam-metal-roof-jasper-ga",
+    "imageAlt": "White farmhouse with a silver standing seam metal roof and a wraparound porch in Jasper, GA",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Standing Seam \u00b7 R-Panel \u00b7 D-Panel",
+    "heading": "Our Metal Roofing Services",
+    "items": [
+      {
+        "slug": "standing-seam-installation",
+        "title": "Standing-Seam Metal Roof Installation",
+        "paragraphs": [
+          "Standing seam is our most requested metal roof. The fasteners sit under raised seams, so no exposed screws face the sun and rain. We roll-form each panel on site to the full length of your roof slope. A single continuous panel means fewer seams, fewer leak points, and a cleaner look.",
+          "On-site forming also avoids shipping damage from long panels. This matters on steep mountain lots, where delivery trucks struggle to reach the house."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home"
+      },
+      {
+        "slug": "metal-roof-replacement",
+        "title": "Metal Roof Replacement",
+        "paragraphs": [
+          "We replace worn shingle roofs and aging metal roofs with new metal systems. First, we inspect the decking, flashing, and ventilation. Then we give you a written estimate that lists panel type, gauge, color, and trim.",
+          "We tear off the old roof, repair any soft decking, install new underlayment, and set the panels. For budget-focused barns, shops, and outbuildings, R-Panel and D-Panel give strong protection at a lower cost than standing seam. Flexible financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+        ],
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+        "alt": "New construction home with a black standing seam metal roof in Jasper, GA",
+        "href": "/services/new-roof-installation/",
+        "linkText": "New roof installation in Jasper, GA"
+      },
+      {
+        "slug": "storm-damage-repair",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "North Georgia storms bring hail and high wind. Hail can dent panels, and wind can lift trim and ridge caps. We inspect the roof, photograph every point of damage, and write a clear report.",
+          "We meet your insurance adjuster on site and walk the roof with them. Once the claim is approved, we handle the repair or full replacement. You deal with one contractor from the first call to the final cleanup."
+        ],
+        "image": "/images/projects/storm-damage-roof-restoration-aerial",
+        "alt": "Aerial view of a ranch home with a new gray architectural shingle roof after storm damage restoration",
+        "href": "/services/roof-repair/",
+        "linkText": "Roof repair in Jasper, GA"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "We make our own panels",
+        "text": "Most contractors order metal panels from a supplier and wait. Mr. Wilson's Roofing owns a standing-seam roll-former, so we control panel length, fit, and scheduling. That cuts delays and gives you a tighter installation."
+      },
+      {
+        "icon": "award",
+        "title": "We bring decades of construction experience",
+        "text": "Our team has more than 30 years in the construction industry. We are licensed and insured, and more than 500 Georgia homeowners have trusted us with their roofs."
+      },
+      {
+        "icon": "chat",
+        "title": "We give straight answers",
+        "text": "Inspections and estimates are free. We explain what your roof needs, what it costs, and which option fits your budget. You get no pressure and no surprise line items."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Metal Roofing in Jasper, GA",
+    "items": [
+      {
+        "q": "What types of metal roofing systems do you install in Jasper, GA?",
+        "a": "We install standing seam, R-Panel, and D-Panel systems in 24- and 26-gauge steel with Kynar PVDF finishes. Standing seam is our most popular choice for residential homes, while R-Panel and D-Panel offer cost-effective protection for barns and commercial buildings."
+      },
+      {
+        "q": "How long does a metal roof last?",
+        "a": "Metal roofs with proper installation and maintenance typically last 40-70 years or more, significantly longer than asphalt shingles. The Kynar PVDF finish on our panels resists fading, chalking, and weathering to extend the roof's lifespan."
+      },
+      {
+        "q": "Why does Mr. Wilson's Roofing make panels on-site?",
+        "a": "On-site roll-forming allows us to cut panels to the exact length of your roof slope, creating fewer seams and leak points. This also eliminates shipping damage, which is especially important for steep mountain properties in North Georgia where delivery is challenging."
+      },
+      {
+        "q": "Do you handle insurance claims for storm-damaged metal roofs?",
+        "a": "Yes. We inspect the damage, photograph every detail, and provide a written report. We meet your insurance adjuster on-site to walk the roof and handle the repair or replacement once approved, giving you single-contractor convenience."
+      },
+      {
+        "q": "What financing options are available for metal roof installation?",
+        "a": "We offer flexible financing through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers. This makes metal roofing more accessible for both residential and commercial projects."
+      },
+      {
+        "q": "How quickly can you provide an estimate for metal roofing contractors in Jasper?",
+        "a": "We respond to free inspection and quote requests typically within 24 hours. We visit your property, measure the roof, and provide a written estimate with panel type, gauge, color, and trim details at no obligation."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Get a Free Metal Roof Estimate",
+    "text": "We visit your property, measure the roof, and give you a written estimate with panel type, gauge, color, and trim. No obligation.",
+    "button": "Request a Free Estimate"
+  },
+  "url": "/services/metal-roofing/"
+}

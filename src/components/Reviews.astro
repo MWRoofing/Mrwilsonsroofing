@@ -1,0 +1,36 @@
+---
+// Trustindex in-page review list. Renders nothing until the widget ID is in
+// client.json → integrations.trustindexReviewsId; then the loader is
+// injected when the visitor scrolls within ~900px (never on first paint).
+import client from '../data/client.json';
+const id = client.integrations.trustindexReviewsId;
+---
+{id && (
+  <div class="ti-reviews" data-reviews data-ti={id}></div>
+)}
+{id && (
+  <script is:inline>
+    (function () {
+      var loaded = false;
+      function load() {
+        if (loaded) return; loaded = true;
+        document.querySelectorAll('[data-reviews]').forEach(function (box) {
+          var s = document.createElement('script');
+          s.src = 'https://cdn.trustindex.io/loader.js?' + box.getAttribute('data-ti');
+          s.defer = true; s.async = true;
+          box.appendChild(s);
+          box.classList.add('ti-ready');
+        });
+      }
+      var el = document.querySelector('[data-reviews]');
+      if (el && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); }
+        }, { rootMargin: '900px 0px' });
+        io.observe(el);
+      } else {
+        window.addEventListener('load', function () { setTimeout(load, 500); }, { once: true });
+      }
+    })();
+  </script>
+)}

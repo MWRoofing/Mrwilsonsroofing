@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import ImageHero from '../components/ImageHero.astro';
+import BeforeAfter from '../components/BeforeAfter.astro';
+import Gallery from '../components/Gallery.astro';
+import CtaBand from '../components/CtaBand.astro';
+import page from '../data/pages/portfolio.json';
+const { seo, hero, pairs, gallery, cta } = page;
+// A gallery photo that lives in /images/heroes/ has 1920/1200 renditions, not
+// 1200/800: point the gallery at the 1200 file (the helper then finds no
+// smaller rendition and references that one file).
+const photos = gallery.photos.map((p) => (p.hero ? { ...p, image: `${p.image}-1200` } : p));
+---
+<Base title={seo.title} description={seo.description} image={seo.image} heroImage={hero.image}>
+
+  <ImageHero inner image={hero.image} alt={hero.imageAlt} eyebrow={hero.eyebrow} title={hero.heading}>
+    <p class="sub">{hero.intro}</p>
+  </ImageHero>
+
+  <section><div class="wrap">
+    <div class="ba-grid">
+      {pairs.items.map((p) => (
+        <article class="ba-card">
+          <BeforeAfter before={p.before} after={p.after} />
+          <div class="ba-body">
+            <span class="eyebrow">{p.cat}</span>
+            <h2>{p.title}</h2>
+            <p>{p.text}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div></section>
+
+  <section class="lightband"><div class="wrap center">
+    <Gallery photos={photos} categories={gallery.categories} />
+  </div></section>
+
+  <CtaBand heading={cta.heading} text={cta.text} button={cta.button} />
+</Base>

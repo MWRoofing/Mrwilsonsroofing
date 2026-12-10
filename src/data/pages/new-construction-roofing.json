@@ -1,0 +1,132 @@
+{
+  "service": "New Construction Roofing",
+  "seo": {
+    "title": "New Construction Roofing in Jasper, GA | Mr. Wilson's Roofing",
+    "description": "New construction roofing in Jasper, GA for custom homes, spec builds and commercial projects: shingle, cedar shake, standing-seam metal and TPO. Free estimate.",
+    "image": "/images/og/new-construction-roofing.jpg"
+  },
+  "hero": {
+    "eyebrow": "Custom Homes · Spec Builds · Commercial",
+    "heading": "New Construction Roofing in Jasper, GA",
+    "image": "/images/heroes/new-construction-board-and-batten-farmhouse",
+    "imageAlt": "New construction board-and-batten farmhouse with a newly installed architectural shingle roof",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Mr. Wilson's Roofing installs new construction roofing in Jasper, GA for custom homes, spec builds, and commercial projects. We work from your plans, coordinate with your builder, and finish the roof on schedule so the next trades can move in. Our crew installs architectural shingles, cedar shake, standing seam metal, and TPO membrane. Call for a free estimate, and we'll typically get you a quote within 24 hours."
+    ],
+    "points": [
+      "Free estimates, quotes typically within 24 hours",
+      "Built from your plans, on your schedule",
+      "Warranties that transfer to the homeowner",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+    "imageAlt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Shingle · Cedar · Metal · TPO",
+    "heading": "Our New Construction Roofing Services",
+    "intro": "Every new roof starts with a plan. We check pitch, valleys, penetrations, and ventilation needs before we order material, so the roof matches the house and the budget.",
+    "items": [
+      {
+        "slug": "residential-new-build-roofing",
+        "title": "Residential New Build Roofing",
+        "paragraphs": [
+          "We roof new homes from dry-in to final inspection. Our crew installs synthetic underlayment, ice and water shield in valleys and around penetrations, drip edge, and ridge ventilation before the roof goes on.",
+          "Homeowners choose from architectural asphalt shingles, real or synthetic cedar shake, and metal. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor, and the warranty transfers to the homeowner."
+        ],
+        "image": "/images/projects/aerial-large-new-construction-home-dark-architectural-shingles",
+        "alt": "Aerial view of a large new construction home with a new dark architectural shingle roof",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "custom-standing-seam-metal-roofing",
+        "title": "Custom Standing Seam Metal Roofing",
+        "paragraphs": [
+          "We own and run a standing seam roll-forming machine, so we form panels on site to the exact length of each roof plane. Custom lengths mean fewer seams, fewer cut ends, and a cleaner fit on long runs and steep mountain pitches.",
+          "Panels come in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel for barns, workshops, and outbuildings."
+        ],
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+        "alt": "New construction home with a black standing seam metal roof in Jasper, GA",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      },
+      {
+        "slug": "builder-and-contractor-roofing-partnerships",
+        "title": "Builder and Contractor Roofing Partnerships",
+        "paragraphs": [
+          "We work with general contractors and builders who need a roofer that shows up when the schedule says. We coordinate with framers and other trades, keep the site clean, and leave a roof that is ready for inspection.",
+          "For commercial and light commercial builds, we install TPO membrane on flat and low-slope roofs. Builders get one point of contact and fast quote turnaround on every new project."
+        ],
+        "image": "/images/projects/roofer-installing-white-tpo-membrane-commercial-roof",
+        "alt": "Roofer rolling out white TPO membrane on a low-slope commercial roof",
+        "href": "/services/commercial-roofing/",
+        "linkText": "Our commercial roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Builders and Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "hammer",
+        "title": "Construction experience",
+        "text": "We are a licensed and insured roofing contractor backed by more than 30 years in the construction industry. We understand build schedules, inspections, and how the roof fits with the rest of the house."
+      },
+      {
+        "icon": "file",
+        "title": "Fast, honest quotes",
+        "text": "We provide free estimates and typically respond to quote requests within 24 hours. You get clear pricing with no pressure and no surprise line items."
+      },
+      {
+        "icon": "shield",
+        "title": "Warranties and financing that hold up",
+        "text": "New construction roof warranties transfer to the homeowner, which helps builders sell and buyers trust the home. Homeowners can also finance through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers. More than 500 Georgia homeowners have trusted us with their roofs."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About New Construction Roofing in Jasper, GA",
+    "items": [
+      {
+        "q": "What roofing materials does Mr. Wilson's Roofing install for new construction in Jasper, GA?",
+        "a": "Mr. Wilson's Roofing installs architectural shingles, cedar shake (real or synthetic), standing seam metal, TPO membrane, and R-Panel and D-Panel for outbuildings. Custom standing seam panels are formed on-site to exact roof dimensions for a cleaner fit and fewer seams."
+      },
+      {
+        "q": "How long does it typically take to get a roofing quote for new construction?",
+        "a": "Mr. Wilson's Roofing provides free estimates and typically delivers a written quote within 24 hours of receiving your plans or request. They review drawings, visit the site if needed, and provide clear pricing with no surprise line items."
+      },
+      {
+        "q": "Do new construction roof warranties transfer to homeowners?",
+        "a": "Yes. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. These warranties transfer to the homeowner, which helps builders sell homes and gives buyers added confidence and protection."
+      },
+      {
+        "q": "What areas does Mr. Wilson's Roofing serve for new construction projects?",
+        "a": "Based in Jasper, GA, they serve Pickens County and surrounding areas including Bent Tree, Big Canoe, Talking Rock, Tate, Nelson, Ball Ground, Marble Hill, and Ellijay. They handle mountain lots, steep driveways, and tight build sites routinely."
+      },
+      {
+        "q": "How can I finance a new construction roof in Jasper, GA?",
+        "a": "Homeowners can finance through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers. More than 500 Georgia homeowners have trusted Mr. Wilson's Roofing with their roofs."
+      },
+      {
+        "q": "Why is standing seam metal roofing better for new construction?",
+        "a": "Custom standing seam panels are formed on-site to exact roof lengths, reducing seams and cut ends for a cleaner fit. The 24- or 26-gauge steel with Kynar PVDF finish resists fading and weathering, making it ideal for long runs and steep mountain pitches."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Get a Quote for Your New Build",
+    "text": "Send your plans or call for a free estimate, and we'll typically get you a quote within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/services/new-construction-roofing/"
+}

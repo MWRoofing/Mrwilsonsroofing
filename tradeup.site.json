@@ -1,0 +1,33 @@
+{
+  "contract": 1,
+  "playbook": "3.5",
+  "site": {
+    "name": "Mr. Wilson's Roofing",
+    "domain": "mrwilsonsroofing.com",
+    "productionBranch": "main"
+  },
+  "paths": {
+    "clientData": "src/data/client.json",
+    "pageData": "src/data/pages",
+    "media": "public/images",
+    "lock": "tools/content-lock.json",
+    "redirects": "public/_redirects"
+  },
+  "pageTypes": {
+    "standard": {
+      "dataPath": "src/data/pages/{slug}.json",
+      "creatable": false,
+      "schema": "schemas/standard.json",
+      "imageSlots": {
+        "hero": 1920
+      },
+      "urlField": "url"
+    }
+  },
+  "contentPaths": [
+    "src/data/pages/**",
+    "src/data/client.json",
+    "public/images/**",
+    "tools/content-lock.json"
+  ]
+}

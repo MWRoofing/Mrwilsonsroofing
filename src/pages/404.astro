@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import ImageHero from '../components/ImageHero.astro';
+---
+<Base image="/images/og/404.jpg" title="Page Not Found | Mr. Wilson's Roofing" description="That page doesn't exist or has moved. Find our roofing services, project gallery, and contact details from here.">
+  <ImageHero inner image="/images/heroes/standing-seam-metal-roof-aerial" alt="Aerial view of a standing seam metal roof installed by Mr. Wilson's Roofing" eyebrow="Error 404" title="Wrong turn." minH="70vh">
+    <p class="sub">That page doesn't exist or has moved. Try one of these instead:</p>
+    <div class="btn-row">
+      <a class="btn-g" href="/">Home</a>
+      <a class="btn-o light" href="/services/">Roofing Services</a>
+      <a class="btn-o light" href="/portfolio/">Project Gallery</a>
+      <a class="btn-o light" href="/contact/">Contact</a>
+    </div>
+  </ImageHero>
+</Base>

@@ -1,0 +1,22 @@
+# AI crawlers are explicitly welcome (playbook §6a: for a lead-gen trade business,
+# being the roofer an answer engine names is pure upside). The explicit groups make
+# the policy a decision on record rather than an accident of the wildcard.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mrwilsonsroofing.com/sitemap-index.xml

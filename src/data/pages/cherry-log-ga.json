@@ -1,0 +1,137 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Cherry Log, GA",
+    "type": "Place"
+  },
+  "seo": {
+    "title": "Roofing Services in Cherry Log, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Cherry Log, GA: roof replacement, standing-seam metal for mountain homes and cabins, and storm damage claims. Free inspection and written estimate.",
+    "image": "/images/og/cherry-log-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Cherry Log, GA",
+    "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+    "imageAlt": "New construction home with a black standing seam metal roof in Jasper, GA",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need a roof replaced, a storm leak fixed, or a metal roof on your mountain cabin? Mr. Wilson's Roofing provides roofing in Cherry Log, GA for homeowners, builders, and business owners. We start with a free inspection, show you what we find, and give you a written estimate. Most quote requests get a response within 24 hours, so you won't wait days for answers."
+    ],
+    "points": [
+      "A free inspection and a written estimate",
+      "Photos of what we find",
+      "Quote responses usually within 24 hours",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/standing-seam-metal-roof-drone-view",
+    "imageAlt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Cherry Log, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle residential and commercial roofs across North Georgia. Our crews install architectural asphalt shingles, real and synthetic cedar shake, standing-seam and exposed-fastener metal, and TPO membrane for flat and low-slope commercial roofs. We also handle new construction roofing, roof repairs, and gutter installation.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "paragraphs": [
+          "A full replacement makes sense when shingles are curling, granules fill the gutters, or leaks keep coming back after repairs. We tear off the old roof down to the deck, replace any soft or rotted decking, and install new underlayment, flashing, and roofing. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor.",
+          "Cost depends on roof size, pitch, and material, so we price every job after we measure it in person. Financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers. Late fall and winter often bring more open scheduling than the busy spring storm season."
+        ],
+        "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+        "alt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal is a strong fit for mountain homes and cabins. The raised seams hide the fasteners, shed snow and leaf debris, and hold up well on steep pitches. We run our own roll-forming machine on site, so each panel is cut to the exact length of your roof with fewer seams.",
+          "We offer 24- and 26-gauge steel panels with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel for barns, shops, and outbuildings."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view-second-angle",
+        "alt": "Aerial view of a silver standing seam metal roof installation on a new home",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      },
+      {
+        "slug": "storm-damage-repair-and-insurance-claims",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "Hail, high wind, and falling limbs cause most of the roof damage we see in the mountains. After a storm, we inspect your roof and photograph every damaged area. We meet your insurance adjuster on site so nothing gets missed.",
+          "Once the claim is approved, we complete the repair or full replacement. If a leak is active, call us first so we can limit water damage inside the home.",
+          "Not sure if your damage qualifies? Our free inspection gives you a clear answer before you file a claim."
+        ],
+        "image": "/images/projects/aerial-brick-home-dormers-synthetic-shake-roof",
+        "alt": "Aerial view of a brick home with dormers during a synthetic shake roof replacement",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "award",
+        "title": "Experience you can check",
+        "text": "Our team brings more than 30 years of construction experience. We are licensed and insured, and more than 500 Georgia homeowners have trusted us with their roofs."
+      },
+      {
+        "icon": "home",
+        "title": "We build for the mountains",
+        "text": "Steep cabin roofs, wooded lots, heavy leaf fall, and winter ice demand the right materials and flashing details. We install metal panels cut to length on site and use manufacturer-approved shingle systems, so warranties stay valid."
+      },
+      {
+        "icon": "chat",
+        "title": "Straight answers, no pressure",
+        "text": "Every inspection and estimate is free. We show you photos of what we find and explain your options, from a simple repair to a full replacement. If a repair will solve the problem, we tell you. Our Jasper office sits about a half-hour drive down GA-515, so we reach your property quickly."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Cherry Log, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Cherry Log, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacements, repairs, standing-seam metal roofing, storm damage repairs, insurance claim assistance, and gutter installation for residential and commercial properties throughout Cherry Log and North Georgia."
+      },
+      {
+        "q": "How much does roof replacement cost in Cherry Log, GA?",
+        "a": "Roof replacement costs vary based on roof size, pitch, and material type. Mr. Wilson's Roofing provides free inspections and personalized written estimates within 24 hours. Financing is available through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      },
+      {
+        "q": "Why is standing-seam metal roofing ideal for mountain homes?",
+        "a": "Standing-seam metal roofing is perfect for steep cabin roofs because raised seams hide fasteners, shed snow and debris effectively, and perform well on steep pitches. Mr. Wilson's on-site roll-forming machine cuts panels to exact roof length, minimizing seams."
+      },
+      {
+        "q": "How do I file a roof damage insurance claim in Cherry Log?",
+        "a": "Contact Mr. Wilson's Roofing for a free inspection documenting damage with photos. We meet your insurance adjuster on site to ensure all damage is documented. Once approved, we complete repairs or full replacement. Call (706) 406-6881 for immediate assistance with active leaks."
+      },
+      {
+        "q": "What areas near Cherry Log does Mr. Wilson's Roofing serve?",
+        "a": "Mr. Wilson's Roofing serves Cherry Log, GA and nearby Gilmer County communities including Ellijay, Blue Ridge, Talking Rock, Jasper, and surrounding Gilmer, Fannin, and Pickens counties. Contact us to confirm service availability for your location."
+      },
+      {
+        "q": "What roofing materials are best for North Georgia weather?",
+        "a": "North Georgia's steep terrain and heavy precipitation favor architectural asphalt shingles with 50-year warranties, standing-seam metal roofing for mountain properties, and TPO membrane for commercial flat roofs. Mr. Wilson's uses manufacturer-approved systems designed for local conditions."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Cherry Log",
+    "text": "We start with a free inspection, show you what we find, and give you a written estimate. Most quote requests get a response within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/cherry-log-ga/"
+}

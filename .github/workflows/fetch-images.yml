@@ -1,0 +1,147 @@
+name: Fetch images
+
+# The image robot (playbook §14). Reads tools/image-manifest.txt, one "source URL | destination" per
+# line, downloads what is not already in the repository, rejects anything that turns out to be a web
+# page, converts the downloads to WebP at display size (tools/optimize-images.mjs) and composes the
+# social cards (tools/make-social-cards.mjs), then commits the result as TradeUp OS to the branch
+# the run was started on. Conversion happens BEFORE the commit so a multi-megabyte original never
+# enters the repository's history; if the conversion step fails, the originals are committed as a
+# fallback and the run is marked failed so somebody looks.
+#
+# It runs on its own when a push to a working branch changes the manifest (or this file), and on
+# demand from Actions -> Fetch images -> Run workflow. It never runs on the production branch (main
+# accepts pull requests only, playbook §3): the branch list below and the guard step both refuse.
+# The push trigger lists the working branches (any namespaced branch such as team/change, plus dev)
+# instead of using branches-ignore: the dashboard's readiness check (spec 9.4) reads a push trigger
+# without an explicit branches list as running on every branch, the production branch included, and
+# keeps publishing locked. The production branch has no slash, so the list never matches it.
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-download files that already exist (true/false)"
+        required: false
+        default: "false"
+  push:
+    branches:
+      - "*/**"
+      - "dev"
+    paths:
+      - tools/image-manifest.txt
+      - .github/workflows/fetch-images.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-images-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Refuse to run on the production branch
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          PROD="$(node -e 'try{const c=require("./tradeup.site.json");console.log((c.site&&c.site.productionBranch)||"main")}catch{console.log("main")}')"
+          if [ "$BRANCH" = "$PROD" ]; then
+            echo "::error::Fetch images must run on a working branch, not on $PROD. $PROD accepts pull requests only; start the run again and choose the branch you are working on."
+            exit 1
+          fi
+          case "$BRANCH" in dash/*) echo "::error::$BRANCH is a dashboard branch; TradeUp Web commits its own images there."; exit 1;; esac
+          echo "working branch: $BRANCH (production: $PROD)"
+
+      - name: Commit as the TradeUp OS identity
+        run: |
+          git config user.name "$(node -e 'console.log(require("./tools/identity/identity.json").name)')"
+          git config user.email "$(node -e 'console.log(require("./tools/identity/identity.json").email)')"
+          git config commit.gpgsign false
+
+      - name: Download manifest images
+        id: download
+        env:
+          FORCE: ${{ github.event.inputs.force }}
+        run: |
+          set -u
+          ok=0; skipped=0; failed=0; rejected=0
+          : > /tmp/fetch-report.txt
+          [ -f tools/image-manifest.txt ] || { echo "no tools/image-manifest.txt; nothing to fetch"; echo "failed=0" >> "$GITHUB_OUTPUT"; exit 0; }
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
+          while IFS= read -r line || [ -n "$line" ]; do
+            case "$line" in ''|\#*) continue ;; esac
+            src="$(printf '%s' "$line" | cut -d'|' -f1 | xargs)"
+            dest="$(printf '%s' "$line" | cut -d'|' -f2- | xargs)"
+            if [ -z "$src" ] || [ -z "$dest" ]; then continue; fi
+            case "$dest" in public/*) ;; *) echo "REJECT destination outside public/: $dest" | tee -a /tmp/fetch-report.txt; rejected=$((rejected+1)); continue ;; esac
+            case "$dest" in *..*) echo "REJECT destination with ..: $dest" | tee -a /tmp/fetch-report.txt; rejected=$((rejected+1)); continue ;; esac
+            webp="${dest%.*}.webp"
+            if [ "$FORCE" != "true" ] && { [ -s "$dest" ] || [ -s "$webp" ]; }; then skipped=$((skipped+1)); continue; fi
+            mkdir -p "$(dirname "$dest")"
+            tmp="$(mktemp)"
+            origin="$(printf '%s' "$src" | sed -E 's#^(https?://[^/]+).*#\1/#')"
+            code="$(curl -sS -L --compressed --retry 3 --retry-delay 3 --retry-all-errors --max-time 120 \
+                     -A "$UA" -H "Referer: $origin" -H 'Accept: image/avif,image/webp,image/*,*/*;q=0.8' \
+                     -w '%{http_code}' -o "$tmp" "$src" 2>>/tmp/curl-errors.txt || echo 000)"
+            if [ "$code" != "200" ]; then
+              echo "FAIL $code  $src" | tee -a /tmp/fetch-report.txt; rm -f "$tmp"; failed=$((failed+1)); continue
+            fi
+            mime="$(file -b --mime-type "$tmp")"
+            case "$dest" in
+              *.svg)      case "$mime" in image/svg+xml|text/xml|text/plain|application/xml) ;; *) echo "REJECT $mime  $src" | tee -a /tmp/fetch-report.txt; rm -f "$tmp"; rejected=$((rejected+1)); continue ;; esac ;;
+              *.mov|*.mp4) case "$mime" in video/*|application/octet-stream) ;; *) echo "REJECT $mime  $src" | tee -a /tmp/fetch-report.txt; rm -f "$tmp"; rejected=$((rejected+1)); continue ;; esac ;;
+              *)          case "$mime" in image/*|application/octet-stream) ;; *) echo "REJECT $mime  $src" | tee -a /tmp/fetch-report.txt; rm -f "$tmp"; rejected=$((rejected+1)); continue ;; esac ;;
+            esac
+            mv "$tmp" "$dest"; ok=$((ok+1)); echo "OK    $dest ($mime)"
+          done < tools/image-manifest.txt
+          echo "----"; echo "downloaded=$ok skipped=$skipped failed=$failed rejected=$rejected"
+          {
+            echo "## Fetch images"; echo; echo "downloaded=$ok · skipped=$skipped · failed=$failed · rejected=$rejected"
+            if [ -s /tmp/fetch-report.txt ]; then echo; echo '```'; cat /tmp/fetch-report.txt; echo '```'; fi
+            if [ -s /tmp/curl-errors.txt ]; then echo; echo '<details><summary>download errors</summary>'; echo; echo '```'; sort -u /tmp/curl-errors.txt | head -50; echo '```'; echo '</details>'; fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "failed=$((failed+rejected))" >> "$GITHUB_OUTPUT"
+
+      - name: Convert to WebP at display size and compose the social cards
+        id: optimize
+        continue-on-error: true
+        run: |
+          if [ -f tools/optimize-images.mjs ]; then
+            npm ci
+            npm i --no-save sharp@0.33.5
+            node tools/optimize-images.mjs
+            [ -f tools/make-social-cards.mjs ] && node tools/make-social-cards.mjs
+          else
+            echo "no tools/optimize-images.mjs; files are committed as downloaded"
+          fi
+
+      - name: Commit images to the working branch
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          mkdir -p public/images
+          git add -A public/images
+          [ -d public/video ] && git add -A public/video || true
+          if git diff --cached --quiet; then echo "nothing new to commit"; else
+            git commit -m "Fetch images from manifest"
+            git push origin "HEAD:$BRANCH"
+          fi
+
+      - name: Report
+        env:
+          FAILED: ${{ steps.download.outputs.failed }}
+          OPT: ${{ steps.optimize.outcome }}
+        run: |
+          if [ "$OPT" != "success" ]; then echo "::error::the conversion step failed; downloads were committed unconverted, see the step log"; fi
+          if [ "${FAILED:-0}" != "0" ]; then echo "::error::$FAILED manifest file(s) failed or were rejected, see the run summary"; exit 1; fi
+          if [ "$OPT" != "success" ]; then exit 1; fi
+          echo "Images are on the branch; the media gate reviews them on the pull request."

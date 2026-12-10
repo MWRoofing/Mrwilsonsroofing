@@ -1,0 +1,136 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Holly Springs, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Roofing Services in Holly Springs, GA | Mr. Wilson's Roofing",
+    "description": "Roofing in Holly Springs, GA: roof replacement, storm damage repair and standing-seam metal. Free inspection and a clear written estimate. Call today.",
+    "image": "/images/og/holly-springs-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Free Inspections · Written Estimates",
+    "heading": "Roofing Services in Holly Springs, GA",
+    "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+    "imageAlt": "Brava synthetic cedar shake roof replacement on a brick home in North Georgia after storm damage",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need dependable roofing in Holly Springs, GA? Mr. Wilson's Roofing replaces worn roofs, repairs storm damage, and installs standing-seam metal for homes and businesses across Cherokee County. We start every job with a free inspection and a clear written estimate. We typically answer quote requests within 24 hours, so you know your roof's condition and your options fast."
+    ],
+    "points": [
+      "A free inspection on every job",
+      "A clear written estimate",
+      "Quote responses typically within 24 hours",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+    "imageAlt": "New architectural shingle roof on a large stucco home with multiple gables",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Holly Springs, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle residential and commercial roofs from tear-off to final cleanup. For flat and low-slope commercial roofs, we install TPO membrane systems.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "paragraphs": [
+          "A roof replacement makes sense when shingles curl, granules wash into the gutters, or leaks keep coming back. We remove the old roof down to the decking, replace any rotted wood, and install new underlayment, flashing, and ventilation.",
+          "We install architectural asphalt shingles plus real and synthetic cedar shake. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor."
+        ],
+        "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+        "alt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "roof-repair-and-storm-damage-claims",
+        "title": "Roof Repair and Storm Damage Claims",
+        "paragraphs": [
+          "Spring hail and summer thunderstorms in Cherokee County can crack shingles, lift flashing, and dent metal. We inspect your roof, photograph and document hail and wind damage, and meet your insurance adjuster on site.",
+          "Once the claim is approved, we complete the repair or full replacement. For smaller problems, such as a leaking pipe boot or missing shingles, we make targeted repairs without selling you a new roof."
+        ],
+        "image": "/images/projects/brick-home-brava-synthetic-cedar-shake-roof",
+        "alt": "Brick home with a completed Brava synthetic cedar shake roof replacement",
+        "href": "/services/roof-repair/",
+        "linkText": "Our roof repair service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Standing-seam metal roofing resists wind, sheds heavy rain, and holds up for decades. Our crew runs its own roll-forming machine and cuts custom-length panels on site, which means a cleaner fit and fewer seams.",
+          "We offer 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel metal systems for barns, shops, and commercial buildings."
+        ],
+        "image": "/images/projects/new-construction-black-standing-seam-metal-roof-jasper-ga",
+        "alt": "New construction home with a black standing seam metal roof in Jasper, GA",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "award",
+        "title": "Experience you can check",
+        "text": "Mr. Wilson's Roofing is a licensed and insured contractor backed by more than 30 years in the construction industry. More than 500 Georgia homeowners have trusted us with their roofs. Ask for proof of license and insurance from any roofer you consider, and we'll gladly show you ours."
+      },
+      {
+        "icon": "chat",
+        "title": "Honest, no-pressure estimates",
+        "text": "Your free inspection covers shingles, flashing, decking, and ventilation. We show you photos of what we find and explain whether repair or replacement makes more sense."
+      },
+      {
+        "icon": "shield",
+        "title": "Options that fit your budget",
+        "text": "We offer flexible financing through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers. Warranties on new construction roofs transfer to the homeowner, which adds value if you sell."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Holly Springs, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Holly Springs, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacement, repairs, storm damage restoration, and standing-seam metal roofing installation for residential and commercial properties throughout Holly Springs and Cherokee County. All services begin with a free inspection and written estimate."
+      },
+      {
+        "q": "When should I replace my roof instead of repairing it?",
+        "a": "Consider roof replacement when shingles curl, granules wash into gutters, or leaks persist. Mr. Wilson's Roofing inspects your roof and provides honest recommendations on whether repair or full replacement makes the most sense for your situation."
+      },
+      {
+        "q": "How does Mr. Wilson's Roofing handle storm damage claims?",
+        "a": "We inspect your roof, photograph and document hail and wind damage, then meet your insurance adjuster on-site. Once approved, we complete the repair or replacement. We guide you through the insurance claim process step by step."
+      },
+      {
+        "q": "What are the advantages of standing-seam metal roofing?",
+        "a": "Standing-seam metal roofing resists wind, sheds heavy rain, and lasts for decades. Mr. Wilson's uses custom-cut panels with fewer seams, Kynar PVDF finishes that resist fading, and 24- or 26-gauge steel for superior durability and weather protection."
+      },
+      {
+        "q": "How long does a typical roof replacement take?",
+        "a": "While exact timelines depend on roof size and weather, Mr. Wilson's Roofing works efficiently from tear-off to final cleanup. Most residential replacements complete within a few days. Contact us at (706) 406-6881 for a specific estimate based on your project."
+      },
+      {
+        "q": "What warranties come with a new roof installation?",
+        "a": "Architectural asphalt shingles and cedar shake systems carry manufacturer warranties up to 50 years on materials and 15 years on labor. Warranties transfer to homeowners if you sell, adding resale value to your property."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Schedule Your Free Roof Inspection in Holly Springs",
+    "text": "We start every job with a free inspection and a clear written estimate. We typically answer quote requests within 24 hours.",
+    "button": "Get a Free Estimate"
+  },
+  "url": "/service-areas/holly-springs-ga/"
+}

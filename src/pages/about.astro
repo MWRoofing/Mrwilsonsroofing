@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import ImageHero from '../components/ImageHero.astro';
+import Feature from '../components/Feature.astro';
+import CtaBand from '../components/CtaBand.astro';
+import page from '../data/pages/about.json';
+import { personNodes } from '../lib/schema';
+import { svg } from '../lib/icons';
+import { photo } from '../lib/images';
+const { seo, hero, founder, values, warranty, cta } = page;
+---
+<Base title={seo.title} description={seo.description} image={seo.image} heroImage={hero.image} schema={personNodes()}>
+
+  <ImageHero inner image={hero.image} alt={hero.imageAlt} eyebrow={hero.eyebrow} title={hero.heading}>
+    <p class="sub">{hero.intro}</p>
+  </ImageHero>
+
+  {/* ===== FOUNDER ===== */}
+  <section><div class="wrap split">
+    <div class="s-photo">
+      <img {...photo(founder.image, '(max-width:960px) 100vw, 620px')} alt={founder.imageAlt} width="1200" height="900" loading="lazy" decoding="async" />
+      <div class="years"><b>{founder.years.value}</b><span>{founder.years.label}</span></div>
+    </div>
+    <div id="david-wilson">
+      <span class="eyebrow">{founder.eyebrow}</span>
+      <h2 class="sec">{founder.heading}</h2>
+      <div class="prose" style="margin-top:18px">
+        {founder.paragraphs.map((p) => <p>{p}</p>)}
+        <blockquote>“{founder.quote}”</blockquote>
+      </div>
+      <div class="warranty">
+        {founder.warranties.map((w) => (
+          <div class="wcard"><Fragment set:html={svg('award')} /><div><b>{w.title}</b>{w.lines.map((l) => <span>{l}</span>)}</div></div>
+        ))}
+      </div>
+    </div>
+  </div></section>
+
+  {/* ===== CORE VALUES ===== */}
+  <section class="lightband"><div class="wrap center">
+    <span class="eyebrow">{values.eyebrow}</span>
+    <h2 class="sec">{values.heading}</h2>
+    <div class="feats">
+      {values.items.map((v) => <Feature icon={v.icon} title={v.title} text={v.text} />)}
+    </div>
+  </div></section>
+
+  {/* ===== WARRANTY COMMITMENT ===== */}
+  <section class="on-dark"><div class="wrap center">
+    <span class="eyebrow">{warranty.eyebrow}</span>
+    <h2 class="sec">{warranty.heading}</h2>
+    <p class="sub">{warranty.intro}</p>
+    <div class="feats">
+      {warranty.items.map((w) => <Feature icon={w.icon} title={`${w.title}<br /><span style="font-weight:500;font-size:16px;display:block;margin-top:4px">${w.sub}</span>`} text={w.text} />)}
+    </div>
+  </div></section>
+
+  <CtaBand heading={cta.heading} text={cta.text} button={cta.button} />
+</Base>

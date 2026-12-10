@@ -1,0 +1,114 @@
+---
+// Home. Copy lives in src/data/pages/home.json, carried verbatim from the
+// migrated site (title and meta included). Images from the Fetch images
+// workflow; facts from client.json.
+import Base from '../layouts/Base.astro';
+import VideoHero from '../components/VideoHero.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import EstimateCard from '../components/EstimateCard.astro';
+import BeforeAfter from '../components/BeforeAfter.astro';
+import Faq from '../components/Faq.astro';
+import ContactForm from '../components/ContactForm.astro';
+import ContactPanel from '../components/ContactPanel.astro';
+import Reviews from '../components/Reviews.astro';
+import page from '../data/pages/home.json';
+import { faqNode } from '../lib/schema';
+import { svg } from '../lib/icons';
+import { photo } from '../lib/images';
+const { seo, hero, trust, services, beforeAfter, story, faq, estimate } = page;
+---
+<Base title={seo.title} description={seo.description} image={seo.image} heroImage={hero.image} preconnect="https://vz-1a78f480-85f.b-cdn.net" schema={[faqNode(faq.items)]}>
+
+  <VideoHero mp4={hero.video} image={hero.image} alt={hero.imageAlt} eyebrow={hero.eyebrow} stars title={hero.heading} minH="92svh">
+    <div class="btn-row">
+      <a class="btn-g" href="/contact/">{hero.primary_cta}<Fragment set:html={svg('arrow')} /></a>
+      <a class="btn-o light" href="/portfolio/">{hero.secondary_cta}</a>
+    </div>
+  </VideoHero>
+
+  {/* ===== FINANCING + CERTIFICATION STRIP ===== */}
+  <div class="trust"><div class="wrap">
+    <img class="t-badge" src="/images/badges/hearth-financing-partner.webp" alt={trust.hearthAlt} width="150" height="52" loading="lazy" />
+    <div class="t-copy">
+      <p>{trust.financing}</p>
+      <p>{trust.certified}</p>
+    </div>
+    <img class="t-badge gaf" src="/images/badges/gaf-certified-contractor-silver.webp" alt={trust.gafAlt} width="120" height="120" loading="lazy" />
+  </div></div>
+
+  {/* ===== SERVICES ===== */}
+  <section id="services"><div class="wrap center">
+    <span class="eyebrow">{services.eyebrow}</span>
+    <h2 class="sec">{services.heading}</h2>
+    <p class="sub">{services.intro}</p>
+    <div class="cards4" style="text-align:left">
+      {services.items.map((s) => (
+        <ServiceCard title={s.title} copy={s.copy} image={s.image} alt={s.alt} href={s.href} linkText={s.linkText} />
+      ))}
+      <EstimateCard eyebrow={services.estimate.eyebrow} heading={services.estimate.heading} text={services.estimate.text} button={services.estimate.button} />
+    </div>
+  </div></section>
+
+  {/* ===== BEFORE & AFTER ===== */}
+  <section class="lightband"><div class="wrap center">
+    <h2 class="sec">{beforeAfter.heading}</h2>
+    <p class="sub">{beforeAfter.intro}</p>
+    <div class="ba-grid">
+      {beforeAfter.pairs.map((p) => (
+        <div class="ba-card"><BeforeAfter before={p.before} after={p.after} /></div>
+      ))}
+    </div>
+  </div></section>
+
+  {/* ===== OUR STORY ===== */}
+  <section><div class="wrap split">
+    <div class="s-photo">
+      <img {...photo(story.image, '(max-width:960px) 100vw, 620px')} alt={story.imageAlt} width="1200" height="900" loading="lazy" decoding="async" />
+      <div class="years"><b>{story.years.value}</b><span>{story.years.label}</span></div>
+    </div>
+    <div>
+      <h2 class="sec">{story.heading}</h2>
+      <div class="prose" style="margin-top:20px">
+        {story.paragraphs.map((p) => <p>{p}</p>)}
+        <blockquote>“{story.quote}”</blockquote>
+      </div>
+      <ul class="checks">
+        {story.points.map((p) => <li><Fragment set:html={svg('check')} />{p}</li>)}
+      </ul>
+      <div class="warranty">
+        {story.warranties.map((w) => (
+          <div class="wcard"><Fragment set:html={svg('award')} /><div><b>{w.title}</b>{w.lines.map((l) => <span>{l}</span>)}</div></div>
+        ))}
+      </div>
+    </div>
+  </div></section>
+
+  {/* ===== FAQ ===== */}
+  <section class="lightband"><div class="wrap" style="max-width:960px">
+    <div class="center">
+      <h2 class="sec">{faq.heading}</h2>
+    </div>
+    <Faq items={faq.items} />
+  </div></section>
+
+  {/* ===== LIVE GOOGLE REVIEWS (renders once the Trustindex widget ID is set) ===== */}
+  <Reviews />
+
+  {/* ===== FREE ESTIMATE ===== */}
+  <section id="estimate"><div class="wrap">
+    <div class="center">
+      <span class="eyebrow">{estimate.eyebrow}</span>
+      <h2 class="sec">{estimate.heading}</h2>
+      <p class="sub">{estimate.intro}</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <ContactPanel heading={estimate.panel.heading} text={estimate.panel.text} />
+      </div>
+      <div class="fpanel">
+        <ContactForm button={estimate.button} />
+        <p class="f-note">{estimate.note}</p>
+      </div>
+    </div>
+  </div></section>
+</Base>

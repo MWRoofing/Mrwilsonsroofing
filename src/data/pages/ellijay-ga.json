@@ -1,0 +1,136 @@
+{
+  "service": "Roofing Services",
+  "area": {
+    "name": "Ellijay, GA",
+    "type": "City"
+  },
+  "seo": {
+    "title": "Trusted Roofing Company in Ellijay, GA | Mr. Wilson's",
+    "description": "Trusted roofing company for Ellijay, GA: roof replacement, storm damage claims and standing-seam metal. Free inspection and a written price. Call today.",
+    "image": "/images/og/ellijay-ga.jpg"
+  },
+  "hero": {
+    "eyebrow": "Licensed & Insured \u00b7 Free Inspections",
+    "heading": "Roofing Services in Ellijay, GA",
+    "image": "/images/heroes/new-construction-board-and-batten-farmhouse",
+    "imageAlt": "New construction board-and-batten farmhouse with a newly installed architectural shingle roof",
+    "primary_cta": "Schedule a Free Inspection"
+  },
+  "intro": {
+    "paragraphs": [
+      "Need reliable roofing in Ellijay, GA? Mr. Wilson's Roofing replaces, repairs, and installs roofs for homes and businesses across Gilmer County. Our licensed and insured crew brings more than 30 years of construction experience to every job, from mountain cabins along the Cartecay River to shops near the downtown square. We offer free roof inspections and usually respond to quote requests within 24 hours."
+    ],
+    "points": [
+      "Free roof inspections",
+      "A written report of what we find",
+      "Shingle, cedar shake, metal and TPO roofs",
+      "Financing through Hearth for qualified buyers"
+    ],
+    "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    }
+  },
+  "services": {
+    "eyebrow": "Serving Ellijay, GA",
+    "heading": "Our Roofing Services",
+    "intro": "We handle residential and commercial roofs, from first inspection to final cleanup. Mountain weather in North Georgia brings hail, high wind, and heavy leaf and pine debris. Each service below addresses those conditions.",
+    "items": [
+      {
+        "slug": "roof-replacement-and-new-installation",
+        "title": "Roof Replacement and New Installation",
+        "paragraphs": [
+          "An aging roof often shows curled shingles, granule loss in the gutters, or soft spots on the decking. We remove the old layers down to the deck, replace damaged wood, and install new underlayment, flashing, and ventilation before the finished roof goes on. Material options include architectural asphalt shingles and real or synthetic cedar shake.",
+          "For builders, we install roofs on new construction, and those warranties transfer to the homeowner. Qualifying shingle systems carry manufacturer warranties of up to 50 years on materials and 15 years on labor. For commercial buildings with flat or low-slope roofs, we install TPO membrane systems."
+        ],
+        "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+        "alt": "New architectural shingle roof on a large stucco home with multiple gables",
+        "href": "/services/new-roof-installation/",
+        "linkText": "Our new roof installation service"
+      },
+      {
+        "slug": "standing-seam-metal-roofing",
+        "title": "Standing-Seam Metal Roofing",
+        "paragraphs": [
+          "Metal roofing suits mountain homes because it sheds snow, rain, and debris well. Our crew runs its own standing-seam roll-forming machine and produces custom-length panels on site. Continuous panels mean fewer seams and fewer places for water to enter.",
+          "We offer panels in 24- and 26-gauge steel with a Kynar PVDF finish that resists fading and weathering. We also install R-Panel and D-Panel systems for barns, shops, and outbuildings."
+        ],
+        "image": "/images/projects/standing-seam-metal-roof-drone-view",
+        "alt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+        "href": "/services/metal-roofing/",
+        "linkText": "Our metal roofing service"
+      },
+      {
+        "slug": "storm-damage-repair",
+        "title": "Storm Damage Repair and Insurance Claims",
+        "paragraphs": [
+          "After hail or wind, damage is not always visible from the ground. We inspect the roof, photograph and document every problem, and give you a written report. Then we meet your insurance adjuster on site so nothing gets missed.",
+          "Once the claim is approved, we complete the repairs or full replacement. If you are unsure whether you have damage, schedule a free inspection before the claim deadline on your policy."
+        ],
+        "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+        "alt": "Brava synthetic cedar shake roof replacement on a brick home in North Georgia after storm damage",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Our storm damage repair service"
+      }
+    ],
+    "more": "See All Roofing Services"
+  },
+  "why": {
+    "eyebrow": "Why Mr. Wilson's",
+    "heading": "Why Homeowners Choose Mr. Wilson's Roofing",
+    "items": [
+      {
+        "icon": "award",
+        "title": "Experience you can check",
+        "text": "Our team has more than 30 years in the construction industry and has served more than 500 Georgia homeowners. We are licensed and insured, and we show you proof before work starts."
+      },
+      {
+        "icon": "chat",
+        "title": "Honest, no-pressure estimates",
+        "text": "We inspect first, then explain what the roof needs and why. If a repair will solve the problem, we tell you that instead of selling a full replacement."
+      },
+      {
+        "icon": "shield",
+        "title": "Warranties and financing that help",
+        "text": "Qualifying shingle systems carry up to 50-year material and 15-year labor warranties. Flexible financing is available through Hearth, with promotional rates as low as 0% APR for up to 24 months for qualified buyers."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions About Roofing in Ellijay, GA",
+    "items": [
+      {
+        "q": "What roofing services does Mr. Wilson's Roofing offer in Ellijay, GA?",
+        "a": "Mr. Wilson's Roofing provides roof replacement, new installation, standing-seam metal roofing, storm damage repair, and insurance claims assistance. We serve residential and commercial properties across Gilmer County with over 30 years of experience."
+      },
+      {
+        "q": "How long does a roof typically last in North Georgia's mountain climate?",
+        "a": "Quality asphalt shingle roofs last 15\u201325 years, while metal roofing can last 40\u201370 years. Mountain weather with hail, wind, and heavy debris impacts durability. Regular inspections and maintenance extend roof life."
+      },
+      {
+        "q": "Do you offer free roof inspections in Ellijay?",
+        "a": "Yes. Mr. Wilson's Roofing provides free roof inspections to assess condition and damage. We document findings in a written report and usually respond to inspection requests within 24 hours."
+      },
+      {
+        "q": "What are the warranty options for new roofs?",
+        "a": "Qualifying asphalt shingle systems carry manufacturer warranties up to 50 years on materials and 15 years on labor. Metal roofing offers extended durability. Warranties vary by material and manufacturer specifications."
+      },
+      {
+        "q": "How does Mr. Wilson's Roofing handle storm damage and insurance claims?",
+        "a": "We inspect the roof, photograph damage, and provide a written report. We meet with your insurance adjuster on site to ensure nothing is missed, then complete repairs or replacement once the claim is approved."
+      },
+      {
+        "q": "What financing options are available for roofing projects?",
+        "a": "Mr. Wilson's Roofing offers flexible financing through Hearth with promotional rates as low as 0% APR for up to 24 months for qualified buyers. Contact us for specific terms and eligibility."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Get a Straight Answer on Your Roof",
+    "text": "Book a free inspection and get the price in writing. We usually answer quote requests within 24 hours.",
+    "button": "Request a Free Inspection"
+  },
+  "url": "/service-areas/ellijay-ga/"
+}

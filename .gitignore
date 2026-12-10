@@ -1,0 +1,10 @@
+# Build output and generated types — Cloudflare Pages builds from source.
+dist/
+.astro/
+node_modules/
+# Local env files. Public values live in the Cloudflare/CloudCannon dashboards.
+.env
+.env.*
+# OS / editor noise
+.DS_Store
+Thumbs.db

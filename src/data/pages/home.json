@@ -1,0 +1,217 @@
+{
+  "seo": {
+    "title": "Certified Roofing Contractor in Jasper, GA | Mr. Wilson's",
+    "description": "Certified roofing contractor in Jasper, GA. Roof replacement, metal roofing, roof repair and storm damage insurance claims across North Georgia. Free estimates.",
+    "image": "/images/og/home.jpg"
+  },
+  "hero": {
+    "eyebrow": "Trusted by 500+ Georgia Homeowners",
+    "heading": "Mr. Wilson's Roofing",
+    "image": "/images/heroes/white-farmhouse-charcoal-shingle-roof",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch, installed by Mr. Wilson's Roofing",
+    "primary_cta": "Get a Free Estimate",
+    "secondary_cta": "See Our Work",
+    "video": "https://vz-1a78f480-85f.b-cdn.net/3b1aba2b-28fc-46ad-b5c7-4f49306e4769/play_1080p.mp4"
+  },
+  "trust": {
+    "financing": "We offer financing through our partner, Hearth, with promotional rates as low as 0% APR for up to 24 months, subject to credit approval and program terms.",
+    "certified": "We are a certified roofing contractor in North GA, offering manufacturer-backed warranties on qualifying shingle roofing systems, providing 50 years of manufacturer material coverage and 15 years of manufacturer-backed labor coverage.",
+    "hearthAlt": "Hearth financing partner badge - roofing payment plans from 0% APR",
+    "gafAlt": "Certified roofing contractor warranty badge"
+  },
+  "services": {
+    "eyebrow": "What We Do",
+    "heading": "Your Certified Roofing Contractor",
+    "intro": "Every project reflects over 30 years of experience, precision craftsmanship, and a commitment to doing things the right way.",
+    "items": [
+      {
+        "slug": "roof-replacement",
+        "title": "Roof Replacement",
+        "copy": "We deliver seamless, high-quality roof replacements using premium materials and proven installation methods. The result is a durable, efficient roofing system with a clean, elevated finish.",
+        "image": "/images/projects/aerial-architectural-shingle-roof-replacement-two-story-home",
+        "alt": "Aerial view of a completed architectural shingle roof replacement on a two-story North Georgia home",
+        "href": "/services/new-roof-installation/",
+        "linkText": "New roof installation in Jasper, GA"
+      },
+      {
+        "slug": "metal-roofs",
+        "title": "Metal Roofs",
+        "copy": "We offer all types of metal roofing, including Standing Seam, R-Panel, and D-Panel. We also have our own Standing Seam roll-forming machine for on-site custom length panel production.",
+        "image": "/images/projects/standing-seam-metal-roof-drone-view",
+        "alt": "Drone view of a standing seam metal roof installed by Mr. Wilson's Roofing",
+        "href": "/services/metal-roofing/",
+        "linkText": "Metal roofing in Jasper, GA"
+      },
+      {
+        "slug": "storm-damage-insurance",
+        "title": "Storm Damage & Insurance Claims",
+        "copy": "When severe weather hits, we provide more than just repairs. We guide you through the entire insurance process. Our team thoroughly documents damage, meets with adjusters, and advocates on your behalf to help ensure you receive the full coverage you're entitled to.",
+        "image": "/images/projects/brick-home-brava-synthetic-cedar-shake-roof",
+        "alt": "Brick home with a completed Brava synthetic cedar shake roof replacement",
+        "href": "/services/storm-damage-roof-repair/",
+        "linkText": "Storm damage roof repair in Jasper, GA"
+      },
+      {
+        "slug": "new-construction",
+        "title": "New Construction",
+        "copy": "Complete roofing installation services for new construction projects, delivered with quality craftsmanship and long-lasting materials.",
+        "image": "/images/projects/new-construction-home-steep-gables-architectural-shingles",
+        "alt": "New construction home with steep gables and a freshly installed architectural shingle roof",
+        "href": "/services/new-construction-roofing/",
+        "linkText": "New construction roofing in Jasper, GA"
+      },
+      {
+        "slug": "roof-repair",
+        "title": "Roof Repairs",
+        "copy": "Reliable roof repairs for leaks, storm damage, and everyday wear, keeping your home protected and your roof performing its best.",
+        "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+        "alt": "After: new charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+        "href": "/services/roof-repair/",
+        "linkText": "Roof repair in Jasper, GA"
+      },
+      {
+        "slug": "cedar-shake",
+        "title": "Cedar Shake",
+        "copy": "We offer both real and synthetic cedar shake roofing that adds natural character, timeless style, and reliable protection to your home.",
+        "image": "/images/projects/aerial-brick-home-dormers-synthetic-shake-roof",
+        "alt": "Aerial view of a brick home with dormers during a synthetic shake roof replacement",
+        "href": "/services/cedar-shake-roofing/",
+        "linkText": "Cedar shake roofing in Jasper, GA"
+      },
+      {
+        "slug": "commercial-roofing",
+        "title": "Commercial Roofing",
+        "copy": "Our commercial roofing services are built around reliability, efficiency, and minimal disruption. We provide solutions that meet performance demands while protecting your long-term investment.",
+        "image": "/images/projects/roofer-installing-white-tpo-membrane-commercial-roof",
+        "alt": "Roofer rolling out white TPO membrane on a low-slope commercial roof",
+        "href": "/services/commercial-roofing/",
+        "linkText": "Commercial roofing in Jasper, GA"
+      }
+    ],
+    "estimate": {
+      "eyebrow": "Free Estimate",
+      "heading": "Get a Quote Today",
+      "text": "No pressure. No obligation. Just honest expertise and a clear path forward.",
+      "button": "Request a Quote"
+    }
+  },
+  "beforeAfter": {
+    "heading": "Before & After Roof Replacements",
+    "intro": "We don't just install roofs. We deliver lasting protection, elevated standards, and peace of mind.",
+    "pairs": [
+      {
+        "before": {
+          "image": "/images/projects/before-worn-shingle-roof-white-farmhouse",
+          "alt": "Before: worn, faded shingle roof on a white farmhouse with a wraparound porch in North Georgia"
+        },
+        "after": {
+          "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+          "alt": "After: new charcoal architectural shingle roof on a white farmhouse with a wraparound porch"
+        }
+      },
+      {
+        "before": {
+          "image": "/images/projects/before-weathered-cedar-shake-roof-brick-home",
+          "alt": "Before: heavily weathered cedar shake roof on a brick home in a wooded North Georgia neighborhood"
+        },
+        "after": {
+          "image": "/images/projects/after-brava-synthetic-cedar-shake-roof-brick-home",
+          "alt": "After: Brava synthetic cedar shake roof replacement on a brick home in North Georgia"
+        }
+      },
+      {
+        "before": {
+          "image": "/images/projects/before-aging-gray-shingle-roof-stucco-home",
+          "alt": "Before: aging gray shingle roof on a large stucco home with multiple gables"
+        },
+        "after": {
+          "image": "/images/projects/after-architectural-shingle-roof-stucco-home",
+          "alt": "After: new architectural shingle roof on a large stucco home with multiple gables"
+        }
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "",
+    "heading": "Our Story",
+    "paragraphs": [
+      "With more than three decades of experience, Mr. Wilson's Roofing is built on a legacy of craftsmanship, integrity, and proven performance. Our owner, David, founded Southern Residential Installations and led its growth into a highly respected company before its acquisition by TopBuild in 2022.",
+      "Retaining the roofing division, he re-established it as Mr. Wilson's Roofing, bringing the same leadership, expertise, and commitment to excellence under a more focused vision. Today, we specialize in delivering high-quality roofing systems with an emphasis on precision, durability, and long-term value.",
+      "Every project is executed with meticulous attention to detail, that reflects our confidence in both our process and our people. Your selected roofing system determines which manufacturer warranty applies, and our team will guide you through each option to ensure the best fit for your home and budget."
+    ],
+    "quote": "At Mr. Wilson's Roofing, we don't just install roofs. We deliver lasting protection, elevated standards, and peace of mind.",
+    "points": [
+      "30+ years of industry leadership",
+      "Founder sold Southern Residential Installations to TopBuild in 2022",
+      "Retained roofing division, rebranded as Mr. Wilson's Roofing",
+      "Meticulous precision on every single project"
+    ],
+    "years": {
+      "value": "30+",
+      "label": "Years of Experience"
+    },
+    "image": "/images/projects/after-charcoal-architectural-shingle-roof-white-farmhouse",
+    "imageAlt": "New charcoal architectural shingle roof on a white farmhouse with a wraparound porch",
+    "warranties": [
+      {
+        "title": "Extended Coverage\u00ae Warranty",
+        "lines": [
+          "15 year labor warranty",
+          "50 year material warranty"
+        ]
+      },
+      {
+        "title": "Standard Coverage\u00ae Warranty",
+        "lines": [
+          "10 year labor warranty",
+          "30 year material warranty"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "How much does a new roof cost?",
+        "a": "Roof costs vary based on the size, pitch, material, and complexity of the roof. We provide a free inspection and detailed estimate so you know exactly what your roof will cost with no surprises."
+      },
+      {
+        "q": "Do you offer financing?",
+        "a": "We offer financing through our partner, Hearth, with promotional rates as low as 0% APR for up to 24 months, subject to credit approval and program terms."
+      },
+      {
+        "q": "Do you handle insurance claims for storm damage?",
+        "a": "Yes, and we do more than file paperwork. We document the damage thoroughly, meet your adjuster on site, and advocate on your behalf so you receive the full coverage you are entitled to."
+      },
+      {
+        "q": "What gauges, materials, and panel profiles do you offer for standing seam metal roofing?",
+        "a": "We offer 24 and 26-gauge standing seam metal roofing with a durable Kynar\u00ae PVDF coating. Panel profiles are available in flat, double-ribbed, and striated finishes"
+      },
+      {
+        "q": "Do you really have your own roll forming machine for standing seam metal?",
+        "a": "Yes. We have our own standing seam roll-forming machine, allowing us to form panels on-site to the exact length needed. This reduces unnecessary seams and gives your roof a cleaner, more precise installation."
+      },
+      {
+        "q": "What type of roofing do you install?",
+        "a": "Architectural asphalt shingles, standing seam and exposed-fastener metal, natural and synthetic cedar shake, and TPO membrane for flat and low-slope commercial roofs. We run our own standing seam roll-forming machine, so metal panels are cut to exact length on site."
+      },
+      {
+        "q": "What warranty comes with my roof?",
+        "a": "Warranty depends on the type of material you use. Qualifying shingle systems can be covered up to 15 years on labor and 50 years on materials if you choose a GAF shingle. On new construction the manufacturer warranty is transferrable to the homeowner as well."
+      }
+    ]
+  },
+  "estimate": {
+    "eyebrow": "Free Estimate",
+    "heading": "Request Your Free Quote",
+    "intro": "Fill out the form below and our team will get back to you within 24 hours with a no-obligation estimate.",
+    "panel": {
+      "heading": "Get in Touch",
+      "text": "Prefer to talk? Call us directly or send a message and we'll respond promptly."
+    },
+    "button": "Send My Free Quote Request",
+    "note": "No obligation. We typically respond within 24 hours."
+  },
+  "url": "/"
+}
